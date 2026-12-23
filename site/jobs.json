@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T15:38:34+00:00",
+"updated": "2026-12-23T16:53:49+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 727,
+"count": 725,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 15,
+"count": 13,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -197,6 +197,375 @@
 },
 "jobs": [
 {
+"id": "fa08c070ae5210",
+"title": "Senior Business/System Analyst",
+"company": "MRIT-01",
+"location": "Ташкент",
+"salary": "от 1 000 до 1 500 $",
+"url": "https://hh.ru/vacancy/140644552",
+"date": "2026-12-23T16:34:55+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный",
+"Бизнес"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-23T16:53:49+00:00",
+"sent": false
+},
+{
+"id": "ecb672fabe99b4",
+"title": "Менеджер по закупкам и ассортиментной аналитике",
+"company": "RangeDay",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141058413",
+"date": "2026-12-23T16:30:59+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-23T16:53:49+00:00",
+"sent": true
+},
+{
+"id": "1aa971ac240603",
+"title": "Финансовый аналитик",
+"company": "ТоМеЗ",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/141058369",
+"date": "2026-12-23T16:19:14+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-23T16:53:49+00:00",
+"sent": true
+},
+{
+"id": "1b2325c7d6c689",
+"title": "Ведущий специалист Отдела по управлению и аналитике запасов",
+"company": "Удмуртнефть имени В.И. Кудинова",
+"location": "Ижевск",
+"salary": "от 58 900 до 78 400 ₽",
+"url": "https://hh.ru/vacancy/140867192",
+"date": "2026-12-23T16:18:57+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-23T16:53:49+00:00",
+"sent": false
+},
+{
+"id": "728a47f0aaca39",
+"title": "Аналитик 1С ERP (В команду сопровождения и развития)",
+"company": "Квадрат-С",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/138983213",
+"date": "2026-12-23T16:04:22+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-23T16:53:49+00:00",
+"sent": false
+},
+{
+"id": "b88f7664812056",
+"title": "Data Analyst / Аналитик данных",
+"company": "Центр экологической безопасности гражданской авиации",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140411116",
+"date": "2026-12-23T16:02:48+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-23T16:53:49+00:00",
+"sent": true
+},
+{
+"id": "78e91de1742cb6",
+"title": "Customer Success Analyst (F/H)",
+"company": "SAS KOALA INTERACTIVE",
+"location": "Levallois-Perret",
+"salary": "",
+"url": "https://www.arbeitnow.fr/jobs/companies/sas-koala-interactive/customer-success-analyst-f-h-levallois-perret-66257",
+"date": "2026-12-23T16:00:58+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-23T16:53:49+00:00",
+"sent": false
+},
+{
+"id": "0804f0084dc4ae",
+"title": "Senior Solutions Analyst - Performance",
+"company": "Stackadapt",
+"location": "Европа",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/stackadapt/senior-solutions-analyst-performance-371505",
+"date": "2026-12-23T15:55:26+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-23T16:53:49+00:00",
+"sent": false
+},
+{
+"id": "e9ee4c8f0b90d6",
+"title": "Системный аналитик (Senior)",
+"company": "Продамус",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141058159",
+"date": "2026-12-23T15:53:33+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-23T16:53:49+00:00",
+"sent": false
+},
+{
+"id": "d55871296fe1e2",
+"title": "Системный аналитик (мобильный сервис продажи билетов)",
+"company": "Спутник",
+"location": "Москва",
+"salary": "от 200 000 до 285 000 ₽",
+"url": "https://hh.ru/vacancy/139766848",
+"date": "2026-12-23T15:51:10+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-23T16:53:49+00:00",
+"sent": false
+},
+{
+"id": "16a33087216b64",
+"title": "Analytics Engineering Manager",
+"company": "Deliveroo",
+"location": "London, England, United Kingdom",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/analytics-engineering-manager-london-321482",
+"date": "2026-12-23T15:45:24+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-23T16:53:49+00:00",
+"sent": false
+},
+{
+"id": "df7c3a351a0bfb",
+"title": "Commercial Analyst – Unit Economics & Pricing",
+"company": "M Kopa",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/m-kopa/commercial-analyst-unit-economics-pricing-london-110254",
+"date": "2026-12-23T15:40:19+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-23T16:53:49+00:00",
+"sent": false
+},
+{
+"id": "da34c1d9240923",
+"title": "Аналитик методологии кредитных рисков",
+"company": "ОТП Банк. Бизнес",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139889439",
+"date": "2026-12-23T15:39:35+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-23T16:53:49+00:00",
+"sent": true
+},
+{
+"id": "ea4c71b5468b05",
+"title": "Финансовый аналитик",
+"company": "ОТП Банк. Бизнес",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/137902646",
+"date": "2026-12-23T15:39:32+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-23T16:53:49+00:00",
+"sent": true
+},
+{
+"id": "a6f38e8c657579",
+"title": "(Senior) Technical Business Analyst Banking & Finance",
+"company": "Oepfelbaum IT Management AG",
+"location": "Zürich, Zürich, Schweiz",
+"salary": "",
+"url": "https://www.arbeitnow.ch/jobs/companies/oepfelbaum-it-management-ag/senior-technical-business-analyst-banking-finance-zurich-36558",
+"date": "2026-12-23T15:31:34+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Бизнес"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-23T16:53:49+00:00",
+"sent": false
+},
+{
+"id": "aacec573be028d",
+"title": "Senior Business Analyst",
+"company": "Coopers Group AG",
+"location": "Bern",
+"salary": "",
+"url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-business-analyst-bern-232142",
+"date": "2026-12-23T15:30:57+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Бизнес"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-23T16:53:49+00:00",
+"sent": false
+},
+{
+"id": "c452b53bf6da00",
+"title": "Аналитик (B2C, Utilites)",
+"company": "BMGM",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140275339",
+"date": "2026-12-23T15:28:29+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-23T16:53:49+00:00",
+"sent": false
+},
+{
 "id": "f77e849ccdb12a",
 "title": "Инженер-методолог / Инженер-аналитик строительного ПО (работа с отчетами США)",
 "company": "ТехКон",
@@ -238,6 +607,28 @@
 "small": false,
 "exp": "3–6 лет",
 "found": "2026-12-23T15:32:30+00:00",
+"sent": false
+},
+{
+"id": "eb280574ba208f",
+"title": "Финансовый аналитик/Аналитик данных (EPM)",
+"company": "СИТЕК МТ",
+"location": "Минск",
+"salary": "",
+"url": "https://hh.ru/vacancy/140633675",
+"date": "2026-12-23T15:18:58+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-23T16:53:49+00:00",
 "sent": false
 },
 {
