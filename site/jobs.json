@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T16:53:49+00:00",
+"updated": "2026-12-23T17:50:49+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 13,
+"count": 11,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -129,7 +129,7 @@
 "error": ""
 },
 "@getitrussia": {
-"count": 6,
+"count": 7,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,72 @@
 }
 },
 "jobs": [
+{
+"id": "8b9dd0500cad83",
+"title": "Ищу Senior Data Analyst в сегменте Retail/FMCG",
+"company": "",
+"location": "",
+"salary": "",
+"url": "https://t.me/Getitrussia/4889",
+"date": "2026-12-23T17:31:00+00:00",
+"source": "@getitrussia",
+"roles": [
+"Данные",
+"BI"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "Ищу Senior Data Analyst в сегменте Retail/FMCG\nЧто важно:\nУверенный опыт работы с данными на позиции аналитика от 4-5 лет\nОпыт работы с аналогичным функционалом в Retail/ FMCG в разрезе продаж, категорий\nПриветствуется опыт работы в крупных компаниях производителях FMCG\nОпыт работы с большими данными\nПродвинутый уровен",
+"small": false,
+"found": "2026-12-23T17:50:49+00:00",
+"sent": false
+},
+{
+"id": "f4c0bcec423b60",
+"title": "Аналитик уязвимостей и защищенности ИТ-инфраструктуры",
+"company": "ХОЛДИНГ СТРОИТЕЛЬНЫЙ АЛЬЯНС",
+"location": "Красногорск (Московская область)",
+"salary": "от 220 000 ₽",
+"url": "https://hh.ru/vacancy/140350873",
+"date": "2026-12-23T17:27:14+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-23T17:50:49+00:00",
+"sent": false
+},
+{
+"id": "621987189ac650",
+"title": "Консультант/аналитик 1С",
+"company": "АДС-Cофт",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141058997",
+"date": "2026-12-23T17:18:00+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-23T17:50:49+00:00",
+"sent": true
+},
 {
 "id": "fa08c070ae5210",
 "title": "Senior Business/System Analyst",
