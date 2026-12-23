@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T18:54:57+00:00",
+"updated": "2026-12-23T19:50:13+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 725,
+"count": 724,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 10,
+"count": 13,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,70 @@
 }
 },
 "jobs": [
+{
+"id": "fdfefbf9ae920d",
+"title": "Главный аналитик по оценке эффектов инициатив (Магнит у Дома)",
+"company": "МАГНИТ, Розничная сеть. Офис",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/138698297",
+"date": "2026-12-23T19:09:41+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-23T19:50:13+00:00",
+"sent": false
+},
+{
+"id": "4bf590d5db767e",
+"title": "Data Analyst",
+"company": "Nebius",
+"location": "Amsterdam",
+"salary": "",
+"url": "https://www.arbeitnow.nl/jobs/companies/nebius/data-analyst-amsterdam-353130",
+"date": "2026-12-23T18:55:30+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-23T19:50:13+00:00",
+"sent": false
+},
+{
+"id": "b99c941a2740db",
+"title": "Associate Manager, Strategy & Operations Integrity - Fraud Analytics",
+"company": "Deliveroo",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/associate-manager-strategy-operations-integrity-fraud-analytics-london-44541",
+"date": "2026-12-23T18:55:28+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-23T19:50:13+00:00",
+"sent": false
+},
 {
 "id": "57f5f82233745f",
 "title": "Аналитик в отдел геммологии",
