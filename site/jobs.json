@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T21:43:03+00:00",
+"updated": "2026-12-23T22:44:12+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 13,
+"count": 12,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,27 @@
 }
 },
 "jobs": [
+{
+"id": "6e9c5c3bf7674f",
+"title": "Senior OSINT Data Analyst",
+"company": "Datenna BV",
+"location": "Eindhoven, Noord-Brabant, Netherlands",
+"salary": "",
+"url": "https://www.arbeitnow.nl/jobs/companies/datenna-bv/senior-osint-data-analyst-eindhoven-22329",
+"date": "2026-12-23T21:31:51+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-23T22:44:12+00:00",
+"sent": false
+},
 {
 "id": "fdfefbf9ae920d",
 "title": "Главный аналитик по оценке эффектов инициатив (Магнит у Дома)",
