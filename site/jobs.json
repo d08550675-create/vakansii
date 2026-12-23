@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T17:50:49+00:00",
+"updated": "2026-12-23T18:54:57+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 11,
+"count": 10,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,71 @@
 }
 },
 "jobs": [
+{
+"id": "57f5f82233745f",
+"title": "Аналитик в отдел геммологии",
+"company": "Sunlight",
+"location": "Москва",
+"salary": "до 180 000 ₽",
+"url": "https://hh.ru/vacancy/140106308",
+"date": "2026-12-23T18:49:24+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-23T18:54:57+00:00",
+"sent": false
+},
+{
+"id": "a22252daa8b006",
+"title": "Analytics Engineer",
+"company": "Eichholtz",
+"location": "Noordwijkerhout, Zuid-Holland, Nederland",
+"salary": "",
+"url": "https://www.arbeitnow.nl/jobs/companies/eichholtz/analytics-engineer-noordwijkerhout-426990",
+"date": "2026-12-23T18:31:35+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-23T18:54:57+00:00",
+"sent": false
+},
+{
+"id": "449547eaf197fc",
+"title": "Менеджер по BI-аналитике",
+"company": "МегаФон, Офис",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141059562",
+"date": "2026-12-23T17:51:49+00:00",
+"source": "hh.ru",
+"roles": [
+"BI"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-23T18:54:57+00:00",
+"sent": true
+},
 {
 "id": "8b9dd0500cad83",
 "title": "Ищу Senior Data Analyst в сегменте Retail/FMCG",
