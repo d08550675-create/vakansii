@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T22:44:12+00:00",
+"updated": "2026-12-23T23:42:31+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 12,
+"count": 16,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,70 @@
 }
 },
 "jobs": [
+{
+"id": "3b23740467ffd2",
+"title": "Старший продуктовый аналитик, Инструменты геймификации",
+"company": "Ozon Tech",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141060429",
+"date": "2026-12-23T23:11:31+00:00",
+"source": "hh.ru",
+"roles": [
+"Продуктовый"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-23T23:42:31+00:00",
+"sent": false
+},
+{
+"id": "297548519528eb",
+"title": "Supply Chain & Analytics Business Lead (m/w/d)",
+"company": "Teampicnic",
+"location": "Düsseldorf, North Rhine-Westphalia",
+"salary": "",
+"url": "https://www.arbeitnow.com/jobs/companies/teampicnic/supply-chain-analytics-business-lead-dusseldorf-north-rhine-westphalia-99345",
+"date": "2026-12-23T21:55:42+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": true,
+"text": "",
+"small": false,
+"found": "2026-12-23T23:42:31+00:00",
+"sent": false
+},
+{
+"id": "bd18ef4b07965b",
+"title": "Commercial & Analytics Business Lead (m/w/d)",
+"company": "Teampicnic",
+"location": "Düsseldorf, North Rhine-Westphalia",
+"salary": "",
+"url": "https://www.arbeitnow.com/jobs/companies/teampicnic/commercial-analytics-business-lead-dusseldorf-north-rhine-westphalia-423216",
+"date": "2026-12-23T21:55:42+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": true,
+"text": "",
+"small": false,
+"found": "2026-12-23T23:42:31+00:00",
+"sent": false
+},
 {
 "id": "6e9c5c3bf7674f",
 "title": "Senior OSINT Data Analyst",
