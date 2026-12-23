@@ -1,0 +1,55 @@
+{
+  "hh_queries": [
+    "бизнес-аналитик",
+    "системный аналитик",
+    "аналитик данных",
+    "продуктовый аналитик",
+    "BI аналитик",
+    "analyst",
+    "BI разработчик",
+    "BI developer",
+    "Power BI"
+  ],
+  "habr_queries": [
+    "аналитик",
+    "analyst",
+    "BI"
+  ],
+  "telegram_channels": [
+    "analytics_jobs",
+    "job_analyst_datascience",
+    "analysts_jobs",
+    "opento_data",
+    "hr_analytics_jobs",
+    "jobs_in_it_remoute",
+    "datajobschannel",
+    "datajob",
+    "odsjobs",
+    "jc_it",
+    "foranalysts",
+    "getitrussia",
+    "young_relocate",
+    "relocats",
+    "remoteit",
+    "perezvonyu",
+    "remocate",
+    "zarubezhom_jobs",
+    "it_vakansii_jobs",
+    "product_jobs",
+    "habr_career",
+    "datascienceml_jobs"
+  ],
+  "small_channel_max_subscribers": 10000,
+  "exclude_title": "junior|джун|стаж[её]р|стажиров|\\bintern\\b|internship|trainee|младший|химик|лаборант|преподават|репетитор|ментор|behaviou?r|\\bsoc\\b|security analyst|cyber|без опыта|ученик|analyst relations|техническ\\w+ поддержк|продаж[аи]м|sales manager",
+  "foreign_locations_ok": "worldwide|anywhere|global|europe|emea|\\bcis\\b|eastern europe|russia|serbia|georgia|armenia|kazakhstan|cyprus|turkey|montenegro|asia|apac",
+  "himalayas_countries": [
+    "worldwide",
+    "RU",
+    "RS",
+    "GE",
+    "AM",
+    "KZ"
+  ],
+  "max_age_days_telegram": 14,
+  "max_age_days_sites": 30
+}
