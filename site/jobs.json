@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T10:30:39+00:00",
+"updated": "2026-12-24T11:24:48+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 715,
+"count": 718,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 165,
+"count": 164,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 15,
+"count": 14,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -197,6 +197,666 @@
 },
 "jobs": [
 {
+"id": "88a514b9a121ec",
+"title": "Экономист-аналитик (в отдел продаж)",
+"company": "Парфюмерно-косметическая фабрика СОНЦА",
+"location": "Минск",
+"salary": "",
+"url": "https://hh.ru/vacancy/141078844",
+"date": "2026-12-24T11:16:24+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": true
+},
+{
+"id": "c86f097919fc07",
+"title": "Антифрод-аналитик",
+"company": "cбербанк россии",
+"location": "Москва",
+"salary": "от 198 300 ₽",
+"url": "https://hh.ru/vacancy/141078818",
+"date": "2026-12-24T11:15:14+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "d3b245878336d0",
+"title": "Системный аналитик",
+"company": "Smart Derek",
+"location": "Астана",
+"salary": "",
+"url": "https://hh.ru/vacancy/141078653",
+"date": "2026-12-24T11:10:00+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "8f5b055b2a246a",
+"title": "Fullstack аналитик",
+"company": "ПАО «Газпром нефть» ИТ",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/139653729",
+"date": "2026-12-24T11:09:26+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "7d6276ab67155b",
+"title": "Бизнес-аналитик",
+"company": "ТЭК-Торг",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141077687",
+"date": "2026-12-24T11:04:16+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "a49dfebf143eaf",
+"title": "DevOps-инженер в команду аналитики",
+"company": "Playerok",
+"location": "Москва",
+"salary": "от 200 000 ₽",
+"url": "https://hh.ru/vacancy/141077441",
+"date": "2026-12-24T11:02:25+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "c4ed5158c49801",
+"title": "Аналитик отдела маркетинга",
+"company": "Лакталис Восток",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140372519",
+"date": "2026-12-24T11:01:59+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": true
+},
+{
+"id": "c1ea2f91ef4dcc",
+"title": "Тайный потребитель (аналитик) товаров для спортивного рациона",
+"company": "Даминев Данир Хабирович",
+"location": "Екатеринбург",
+"salary": "от 122 300 до 133 400 ₽",
+"url": "https://hh.ru/vacancy/141077423",
+"date": "2026-12-24T11:01:35+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": true
+},
+{
+"id": "ba5e2749145896",
+"title": "Финансовый аналитик",
+"company": "МАГНИТ, Розничная сеть. Офис",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139910284",
+"date": "2026-12-24T11:01:14+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": true
+},
+{
+"id": "9650b6952cca92",
+"title": "Ведущий аналитик по развитию ЭДО",
+"company": "МАГНИТ, Розничная сеть. Офис",
+"location": "Краснодар",
+"salary": "",
+"url": "https://hh.ru/vacancy/139680288",
+"date": "2026-12-24T11:00:56+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "36edb884972951",
+"title": "Инвестиционный аналитик (девелопмент)",
+"company": "РКС Девелопмент",
+"location": "Москва",
+"salary": "до 300 000 ₽",
+"url": "https://hh.ru/vacancy/141076849",
+"date": "2026-12-24T10:58:47+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "ce8d86dde616e4",
+"title": "Аналитик-разработчик диалоговых AI-систем",
+"company": "FINСA Bank",
+"location": "Бишкек",
+"salary": "",
+"url": "https://hh.ru/vacancy/141076573",
+"date": "2026-12-24T10:56:17+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": true
+},
+{
+"id": "3bcaed32960232",
+"title": "Консультант 1С / Функциональный аналитик (1С:Документооборот 3.0, 1С:ЗУП)",
+"company": "СМАРТИНДУСТРИЯ",
+"location": "Москва",
+"salary": "от 230 000 до 230 000 ₽",
+"url": "https://hh.ru/vacancy/141076359",
+"date": "2026-12-24T10:55:17+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "74b18484fd1ae5",
+"title": "Аналитик 1С",
+"company": "IT-Implant",
+"location": "Москва",
+"salary": "от 200 000 до 250 000 ₽",
+"url": "https://hh.ru/vacancy/141076226",
+"date": "2026-12-24T10:54:37+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "18281747639c33",
+"title": "Маркетинговый аналитик",
+"company": "OFFPRICE",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/138062789",
+"date": "2026-12-24T10:52:24+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": true
+},
+{
+"id": "619f806780fd1d",
+"title": "Системный аналитик в ИТ-департамент",
+"company": "ФК Спартак-Москва",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140488608",
+"date": "2026-12-24T10:51:27+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "9b74536ba468a8",
+"title": "Бизнес-аналитик по направлению отчётность ЦБ в Банк",
+"company": "Сателл ИТ",
+"location": "Москва",
+"salary": "от 250 000 ₽",
+"url": "https://hh.ru/vacancy/141075224",
+"date": "2026-12-24T10:48:23+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "367919d7fb67fd",
+"title": "Руководитель Центра аналитики Технологических блоков",
+"company": "Сбер. IT",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141075164",
+"date": "2026-12-24T10:46:50+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "5f651a2cb94f14",
+"title": "Бизнес-аналитик в блок платежный модуль (АБС) в Банк",
+"company": "Сателл ИТ",
+"location": "Москва",
+"salary": "от 250 000 ₽",
+"url": "https://hh.ru/vacancy/141075160",
+"date": "2026-12-24T10:46:43+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "51a17ca91bea8a",
+"title": "Бизнес-аналитик по направлению Финансового мониторинга (АБС) в Банк",
+"company": "Сателл ИТ",
+"location": "Москва",
+"salary": "от 250 000 ₽",
+"url": "https://hh.ru/vacancy/141074559",
+"date": "2026-12-24T10:43:48+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "3f441f2e5ca733",
+"title": "Аналитик на производство (Plant Efficiency Analyst)",
+"company": "Унитарное предприятие «Кока-Кола Бевриджиз Белоруссия»",
+"location": "Минск",
+"salary": "",
+"url": "https://hh.ru/vacancy/140889240",
+"date": "2026-12-24T10:43:47+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "f7150b131c7143",
+"title": "Аналитик 1С",
+"company": "АльфаПартс",
+"location": "Краснодар",
+"salary": "от 80 000 до 120 000 ₽",
+"url": "https://hh.ru/vacancy/140991016",
+"date": "2026-12-24T10:42:31+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": true
+},
+{
+"id": "c983fd86816fb2",
+"title": "Аналитик по информационным системам",
+"company": "Логика молока. Офис",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140487820",
+"date": "2026-12-24T10:42:11+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "751544fae21bd9",
+"title": "Маркетолог-аналитик",
+"company": "Управляющая металлургическая компания - Сталь",
+"location": "Верхняя Пышма",
+"salary": "",
+"url": "https://hh.ru/vacancy/137794355",
+"date": "2026-12-24T10:40:33+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": true
+},
+{
+"id": "56b56459826d47",
+"title": "Финансовый аналитик по ценообразованию",
+"company": "Eurasian Machinery (Евразиан Машинери)",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/140487681",
+"date": "2026-12-24T10:38:29+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "78d71e403aed7e",
+"title": "Консультант-аналитик 1С",
+"company": "Парус Управление Активами",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139980551",
+"date": "2026-12-24T10:37:23+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "9395dad725d477",
+"title": "Специалист Отдела Бизнес-аналитики и новаций",
+"company": "Страховая компания Казахмыс",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/140303238",
+"date": "2026-12-24T10:36:56+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "7a5a7e678d1abf",
+"title": "Аналитик целевых маркетинговых кампаний",
+"company": "Газпромбанк Мобайл (ООО НМК)",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140487469",
+"date": "2026-12-24T10:34:22+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "b6d6ffcf347517",
+"title": "Ведущий финансовый аналитик",
+"company": "Улыбка Радуги. Офис",
+"location": "Санкт-Петербург",
+"salary": "от 180 000 до 200 000 ₽",
+"url": "https://hh.ru/vacancy/139687671",
+"date": "2026-12-24T10:32:27+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "e83e5588861114",
+"title": "Финансовый контролёр / аналитик",
+"company": "Фогт Медикал",
+"location": "Москва",
+"salary": "до 100 000 ₽",
+"url": "https://hh.ru/vacancy/140695081",
+"date": "2026-12-24T10:29:15+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
 "id": "6f93a634fdc531",
 "title": "Системный аналитик",
 "company": "Бэнкс Софт Системс",
@@ -263,6 +923,50 @@
 "sent": false
 },
 {
+"id": "727f10a267772b",
+"title": "Финансовый аналитик",
+"company": "СИНЕРГИЯ",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/137215116",
+"date": "2026-12-24T10:24:02+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": true
+},
+{
+"id": "2f984c0910a7a4",
+"title": "Социолог-аналитик",
+"company": "Агентство Арси",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139919028",
+"date": "2026-12-24T10:23:32+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": true
+},
+{
 "id": "a216ec1cac8921",
 "title": "Аналитик-планировщик производства и запасов",
 "company": "НБН-Пломбир",
@@ -307,6 +1011,28 @@
 "sent": true
 },
 {
+"id": "cf38025a404d4d",
+"title": "Технический аналитик / Инженер космических систем",
+"company": "KOSMIK MONITORING VA GEOAXBOROT TEXNOLOGIYALARI MARKAZI",
+"location": "Ташкент",
+"salary": "",
+"url": "https://hh.ru/vacancy/140486876",
+"date": "2026-12-24T10:15:05+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": true
+},
+{
 "id": "ad786aaf097ab3",
 "title": "Аналитик",
 "company": "Агентство страховых технологий",
@@ -327,6 +1053,72 @@
 "exp": "1–3 года",
 "found": "2026-12-24T10:30:39+00:00",
 "sent": true
+},
+{
+"id": "ebb15d38f98094",
+"title": "Консультант-аналитик 1С ЗУП",
+"company": "Infosuite",
+"location": "Москва",
+"salary": "от 200 000 до 300 000 ₽",
+"url": "https://hh.ru/vacancy/140117264",
+"date": "2026-12-24T10:06:54+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "bded674a8e62b9",
+"title": "HR-аналитик",
+"company": "СИНЕРГИЯ",
+"location": "Москва",
+"salary": "от 150 000 ₽",
+"url": "https://hh.ru/vacancy/139263509",
+"date": "2026-12-24T10:06:35+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": true
+},
+{
+"id": "b87cade9d7b142",
+"title": "Ведущий аналитик-исследователь (Senior Researcher)",
+"company": "Конкурентные Закупки",
+"location": "Москва",
+"salary": "от 80 000 ₽",
+"url": "https://hh.ru/vacancy/139918005",
+"date": "2026-12-24T10:04:34+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
 },
 {
 "id": "bd658403996e93",
@@ -351,6 +1143,27 @@
 "sent": false
 },
 {
+"id": "0309d4680d93d7",
+"title": "Data Privacy Analyst",
+"company": "Inizio",
+"location": "Ashby; London; Manchester",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/inizio/data-privacy-analyst-ashby-london-manchester-49155",
+"date": "2026-12-24T09:55:39+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
 "id": "de9e974a385a91",
 "title": "Аналитик DWH (Data Governance) (МГТС)",
 "company": "\"МТС\", Работа в IT",
@@ -371,6 +1184,28 @@
 "exp": "1–3 года",
 "found": "2026-12-24T10:30:39+00:00",
 "sent": true
+},
+{
+"id": "d1e38d274730cb",
+"title": "Аналитик 1С:ERP",
+"company": "PRIME FOODS",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140301153",
+"date": "2026-12-24T09:54:04+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
 },
 {
 "id": "4ffc44ff9e0ac2",
@@ -436,6 +1271,28 @@
 "small": false,
 "exp": "3–6 лет",
 "found": "2026-12-24T10:30:39+00:00",
+"sent": false
+},
+{
+"id": "e4cc45f438314b",
+"title": "Аналитик 1С по регламентированному учету",
+"company": "Константа",
+"location": "Нижний Новгород",
+"salary": "от 150 000 ₽",
+"url": "https://hh.ru/vacancy/140691568",
+"date": "2026-12-24T09:38:19+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
 "sent": false
 },
 {
@@ -571,6 +1428,28 @@
 "sent": true
 },
 {
+"id": "98e98d374e7795",
+"title": "Маркетинговый аналитик",
+"company": "ЧК TECH LAB LTD.",
+"location": "Сербия",
+"salary": "",
+"url": "https://hh.ru/vacancy/140690874",
+"date": "2026-12-24T09:17:31+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
 "id": "dc0b5bb439b909",
 "title": "Системный аналитик (1С)",
 "company": "Cмарт Горизонт (Smart Tech Group)",
@@ -591,6 +1470,72 @@
 "exp": "3–6 лет",
 "found": "2026-12-24T09:28:03+00:00",
 "sent": false
+},
+{
+"id": "69482b7a79c789",
+"title": "Аналитик 1С (УАТ, Альфа-авто)",
+"company": "Транспортная Компания Технология Движения",
+"location": "Пушкино (Московская область)",
+"salary": "от 150 000 ₽",
+"url": "https://hh.ru/vacancy/140297069",
+"date": "2026-12-24T09:17:09+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "18a85883356c61",
+"title": "Аналитик-разработчик DWH",
+"company": "ROSSKO",
+"location": "Москва",
+"salary": "от 240 000 до 290 000 ₽",
+"url": "https://hh.ru/vacancy/139976078",
+"date": "2026-12-24T09:11:00+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": false
+},
+{
+"id": "46ab863062c10a",
+"title": "Бизнес-аналитик",
+"company": "ТК Мейджик Транс",
+"location": "Москва",
+"salary": "от 120 000 до 150 000 ₽",
+"url": "https://hh.ru/vacancy/139975900",
+"date": "2026-12-24T09:07:39+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": true
 },
 {
 "id": "58baad9ef45782",
@@ -637,6 +1582,28 @@
 "sent": true
 },
 {
+"id": "96bbe66ef06757",
+"title": "Аналитик 1С на проекты 1С ERP",
+"company": "Софт-Юнити",
+"location": "Москва",
+"salary": "до 200 000 ₽",
+"url": "https://hh.ru/vacancy/140113839",
+"date": "2026-12-24T09:04:15+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": true
+},
+{
 "id": "a1d2f105827330",
 "title": "Ведущий бизнес-аналитик 1С (системный аналитик 1С)",
 "company": "Гознак. Информационные технологии",
@@ -658,6 +1625,28 @@
 "exp": "3–6 лет",
 "found": "2026-12-24T09:28:03+00:00",
 "sent": false
+},
+{
+"id": "a56614568d60e1",
+"title": "Бизнес-аналитик в отдел цифровизации дистанционных каналов физических лиц",
+"company": "Приорбанк",
+"location": "Минск",
+"salary": "",
+"url": "https://hh.ru/vacancy/140296335",
+"date": "2026-12-24T09:01:58+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T11:24:48+00:00",
+"sent": true
 },
 {
 "id": "d46a9a4abbe3fa",
