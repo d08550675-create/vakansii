@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T16:52:46+00:00",
+"updated": "2026-12-24T17:45:36+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 716,
+"count": 719,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 164,
+"count": 165,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -196,6 +196,50 @@
 }
 },
 "jobs": [
+{
+"id": "af8bb476b6123b",
+"title": "Бизнес-аналитик",
+"company": "Coleman Group",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141085417",
+"date": "2026-12-24T17:23:16+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T17:45:36+00:00",
+"sent": true
+},
+{
+"id": "f4a5a5e5c4ae78",
+"title": "Разработчик BI платформы (Visiology)",
+"company": "Московский фонд реновации жилой застройки",
+"location": "Москва",
+"salary": "от 191 263 до 273 233 ₽",
+"url": "https://hh.ru/vacancy/141085313",
+"date": "2026-12-24T16:55:34+00:00",
+"source": "hh.ru",
+"roles": [
+"BI"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T17:45:36+00:00",
+"sent": false
+},
 {
 "id": "775cf4413ea702",
 "title": "1C Analyst",
