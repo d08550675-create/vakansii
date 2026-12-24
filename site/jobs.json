@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T22:47:20+00:00",
+"updated": "2026-12-24T23:42:10+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 165,
+"count": 163,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -282,6 +282,27 @@
 "exp": "1–3 года",
 "found": "2026-12-24T21:41:51+00:00",
 "sent": true
+},
+{
+"id": "cb336ba6f53391",
+"title": "AI Product Analyst - Automation team",
+"company": "MEDvidi",
+"location": "Georgia",
+"salary": "",
+"url": "https://himalayas.app/companies/medvidi/jobs/ai-product-analyst-automation-team",
+"date": "2026-12-24T19:34:10+00:00",
+"source": "Himalayas",
+"roles": [
+"Продуктовый"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Description At MEDvidi, the Automation team builds and operates a mix of AI and conventional product features that automate clinical and operational workflows - from AI-drafted medical documentation to automated resolution of patient issues, intake verification flows, provider tooling, and the backend pipelines behind ",
+"small": false,
+"found": "2026-12-24T23:42:10+00:00",
+"sent": false
 },
 {
 "id": "d980f4b0047c88",
