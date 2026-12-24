@@ -1,15 +1,15 @@
 {
-"updated": "2026-12-24T09:28:03+00:00",
+"updated": "2026-12-24T10:30:39+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 722,
+"count": 715,
 "errors": 0,
 "requests": 54,
 "error": ""
 },
 "Хабр Карьера": {
-"count": 85,
+"count": 84,
 "errors": 0,
 "requests": 3,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 18,
+"count": 15,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,380 @@
 }
 },
 "jobs": [
+{
+"id": "6f93a634fdc531",
+"title": "Системный аналитик",
+"company": "Бэнкс Софт Системс",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141073384",
+"date": "2026-12-24T10:27:22+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T10:30:39+00:00",
+"sent": false
+},
+{
+"id": "bd177ec5cf4969",
+"title": "Аналитик (направление развития инфраструктуры)",
+"company": "Ozon fresh",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139793451",
+"date": "2026-12-24T10:26:32+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T10:30:39+00:00",
+"sent": false
+},
+{
+"id": "f8b20aaca67aef",
+"title": "Аналитик ИБ Compliance (офис)",
+"company": "Совкомбанк Технологии",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/141073299",
+"date": "2026-12-24T10:24:36+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T10:30:39+00:00",
+"sent": false
+},
+{
+"id": "a216ec1cac8921",
+"title": "Аналитик-планировщик производства и запасов",
+"company": "НБН-Пломбир",
+"location": "Великий Новгород",
+"salary": "",
+"url": "https://hh.ru/vacancy/141073233",
+"date": "2026-12-24T10:22:02+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T10:30:39+00:00",
+"sent": false
+},
+{
+"id": "13520b93a1062d",
+"title": "Кредитный аналитик",
+"company": "Датабанк",
+"location": "Ижевск",
+"salary": "от 68 000 до 82 000 ₽",
+"url": "https://hh.ru/vacancy/138217749",
+"date": "2026-12-24T10:18:08+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T10:30:39+00:00",
+"sent": true
+},
+{
+"id": "ad786aaf097ab3",
+"title": "Аналитик",
+"company": "Агентство страховых технологий",
+"location": "Ташкент",
+"salary": "",
+"url": "https://hh.ru/vacancy/141072959",
+"date": "2026-12-24T10:09:30+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T10:30:39+00:00",
+"sent": true
+},
+{
+"id": "bd658403996e93",
+"title": "Аналитик по кредитному антифроду (Credit Antifraud Analyst)",
+"company": "Нурбанк",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/141072672",
+"date": "2026-12-24T10:00:12+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T10:30:39+00:00",
+"sent": false
+},
+{
+"id": "de9e974a385a91",
+"title": "Аналитик DWH (Data Governance) (МГТС)",
+"company": "\"МТС\", Работа в IT",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141070956",
+"date": "2026-12-24T09:54:57+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T10:30:39+00:00",
+"sent": true
+},
+{
+"id": "4ffc44ff9e0ac2",
+"title": "Ведущий бизнес-аналитик (МГТС)",
+"company": "\"МТС\", Аналитика",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141070807",
+"date": "2026-12-24T09:53:56+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T10:30:39+00:00",
+"sent": false
+},
+{
+"id": "1eda8388027202",
+"title": "Системный аналитик (Middle / Middle+)",
+"company": "DALA STEPPES",
+"location": "Актобе",
+"salary": "",
+"url": "https://hh.ru/vacancy/141072402",
+"date": "2026-12-24T09:48:32+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T10:30:39+00:00",
+"sent": false
+},
+{
+"id": "f11b7a1cc7f830",
+"title": "Бизнес-аналитик в банк",
+"company": "DCloud",
+"location": "Москва",
+"salary": "до 200 000 ₽",
+"url": "https://hh.ru/vacancy/141072313",
+"date": "2026-12-24T09:45:31+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T10:30:39+00:00",
+"sent": false
+},
+{
+"id": "cf15f5dfc4485f",
+"title": "Системный аналитик 1С",
+"company": "Медипал",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140678184",
+"date": "2026-12-24T09:35:19+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T10:30:39+00:00",
+"sent": false
+},
+{
+"id": "016747e9aa1b4d",
+"title": "Ведущий аналитик SAP HCM / 1С:ЗУП КОРП",
+"company": "АЙТИБАЛТИК",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141071963",
+"date": "2026-12-24T09:34:48+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T10:30:39+00:00",
+"sent": false
+},
+{
+"id": "8f5c0e415783b0",
+"title": "Руководитель направления финансовой отчетности и аналитики",
+"company": "АКБ Пересвет",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/138746264",
+"date": "2026-12-24T09:34:05+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T10:30:39+00:00",
+"sent": false
+},
+{
+"id": "53c898302af3cd",
+"title": "Аналитик 1С",
+"company": "Айтон",
+"location": "Москва",
+"salary": "от 150 000 ₽",
+"url": "https://hh.ru/vacancy/137200640",
+"date": "2026-12-24T09:32:16+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T10:30:39+00:00",
+"sent": true
+},
+{
+"id": "2a473ddc9f02b6",
+"title": "Системный аналитик",
+"company": "КлеверПарк",
+"location": "Санкт-Петербург",
+"salary": "от 130 000 до 160 000 ₽",
+"url": "https://hh.ru/vacancy/141071813",
+"date": "2026-12-24T09:28:52+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T10:30:39+00:00",
+"sent": false
+},
+{
+"id": "7296339af7baf3",
+"title": "Аналитик",
+"company": "ОсОО Umai Group",
+"location": "Бишкек",
+"salary": "",
+"url": "https://hh.ru/vacancy/141071729",
+"date": "2026-12-24T09:25:56+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T10:30:39+00:00",
+"sent": true
+},
 {
 "id": "dc0b5bb439b909",
 "title": "Системный аналитик (1С)",
@@ -12513,6 +12887,27 @@
 "sent": true
 },
 {
+"id": "772170ca26db46",
+"title": "DWH-аналитик",
+"company": "Top Selection",
+"location": "",
+"salary": "от 200 000 до 210 000 ₽",
+"url": "https://career.habr.com/vacancies/1000171145",
+"date": "2026-12-18T14:32:43+00:00",
+"source": "Хабр Карьера",
+"roles": [
+"Данные"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Компания «Top Selection» ищет хорошего специалиста на вакансию «DWH-аналитик». От 200 000 ₽ до 210 000 ₽. Полный рабочий день. Можно удалённо. Требуемые навыки: #senior, #SQL.",
+"small": false,
+"found": "2026-12-24T10:30:39+00:00",
+"sent": false
+},
+{
 "id": "9dcb6031c77df8",
 "title": "Бизнес-аналитик",
 "company": "Top Selection",
@@ -14161,6 +14556,27 @@
 "exp": "1–3 года",
 "found": "2026-12-23T15:23:08+00:00",
 "sent": true
+},
+{
+"id": "dd938ce10c50c8",
+"title": "Системный аналитик",
+"company": "Ростелеком",
+"location": "Москва",
+"salary": "",
+"url": "https://career.habr.com/vacancies/1000170674",
+"date": "2026-12-15T12:55:16+00:00",
+"source": "Хабр Карьера",
+"roles": [
+"Системный"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "Компания «Ростелеком» ищет хорошего специалиста на вакансию «Системный аналитик». Москва (Россия). Полный рабочий день. Требуемые навыки: #SQL.",
+"small": false,
+"found": "2026-12-24T10:30:39+00:00",
+"sent": false
 },
 {
 "id": "647644fff3d77e",
