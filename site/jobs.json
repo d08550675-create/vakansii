@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T21:41:51+00:00",
+"updated": "2026-12-24T22:47:20+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -197,6 +197,27 @@
 },
 "jobs": [
 {
+"id": "61c7db64c3b0ef",
+"title": "Senior FP&A Analyst",
+"company": "Fanvue.com",
+"location": "Hybrid (London)",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/fanvuecom/senior-fpa-analyst-london-50512",
+"date": "2026-12-24T21:40:10+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": true,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-24T22:47:20+00:00",
+"sent": false
+},
+{
 "id": "732e3b2faae52b",
 "title": "Аналитик-методолог 1С:ERP/заместитель руководителя отдела",
 "company": "Магер Анастасия Степановна",
@@ -217,6 +238,28 @@
 "exp": "3–6 лет",
 "found": "2026-12-24T21:41:51+00:00",
 "sent": false
+},
+{
+"id": "9e886f75be4d59",
+"title": "Аналитик 1С",
+"company": "Энергосистемы и Технологии",
+"location": "Москва",
+"salary": "от 150 000 до 180 000 ₽",
+"url": "https://hh.ru/vacancy/140928722",
+"date": "2026-12-24T21:13:12+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T22:47:20+00:00",
+"sent": true
 },
 {
 "id": "9da2c010918482",
