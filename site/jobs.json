@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T20:44:58+00:00",
+"updated": "2026-12-24T21:41:51+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -196,6 +196,50 @@
 }
 },
 "jobs": [
+{
+"id": "732e3b2faae52b",
+"title": "Аналитик-методолог 1С:ERP/заместитель руководителя отдела",
+"company": "Магер Анастасия Степановна",
+"location": "Екатеринбург",
+"salary": "от 110 000 ₽",
+"url": "https://hh.ru/vacancy/141086063",
+"date": "2026-12-24T21:34:32+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T21:41:51+00:00",
+"sent": false
+},
+{
+"id": "9da2c010918482",
+"title": "Аналитик 1С",
+"company": "Новая Линия",
+"location": "Москва",
+"salary": "от 100 000 до 130 000 ₽",
+"url": "https://hh.ru/vacancy/140186734",
+"date": "2026-12-24T20:24:27+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T21:41:51+00:00",
+"sent": true
+},
 {
 "id": "d980f4b0047c88",
 "title": "Ревизор (аналитик)",
@@ -517,7 +561,7 @@
 "Бизнес"
 ],
 "level": "Middle",
-"remote": false,
+"remote": true,
 "hybrid": false,
 "relocation": false,
 "text": "",
