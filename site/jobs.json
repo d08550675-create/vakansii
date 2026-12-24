@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T23:42:31+00:00",
+"updated": "2026-12-24T01:02:25+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -21,10 +21,10 @@
 "error": ""
 },
 "Работа России": {
-"count": 62,
-"errors": 0,
+"count": 0,
+"errors": 1,
 "requests": 1,
-"error": ""
+"error": "TimeoutError: timed out"
 },
 "Remotive": {
 "count": 0,
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 16,
+"count": 13,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,27 @@
 }
 },
 "jobs": [
+{
+"id": "b6cb2abc3a493b",
+"title": "Software & Analytics Engineer",
+"company": "Resilience Care",
+"location": "Paris",
+"salary": "",
+"url": "https://www.arbeitnow.fr/jobs/companies/resilience-care/software-analytics-engineer-paris-161183",
+"date": "2026-12-24T00:40:12+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-24T01:02:25+00:00",
+"sent": false
+},
 {
 "id": "3b23740467ffd2",
 "title": "Старший продуктовый аналитик, Инструменты геймификации",
