@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T18:52:10+00:00",
+"updated": "2026-12-24T19:48:10+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 719,
+"count": 718,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 165,
+"count": 164,
 "errors": 0,
 "requests": 12,
 "error": ""
