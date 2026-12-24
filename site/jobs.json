@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T02:06:26+00:00",
+"updated": "2026-12-24T02:57:53+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -196,6 +196,50 @@
 }
 },
 "jobs": [
+{
+"id": "90d71ea63d8e21",
+"title": "Аналитик 1С:ЗУП",
+"company": "Эн+",
+"location": "Иркутск",
+"salary": "",
+"url": "https://hh.ru/vacancy/141062428",
+"date": "2026-12-24T02:37:53+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T02:57:53+00:00",
+"sent": false
+},
+{
+"id": "e1510eb411b3b4",
+"title": "Декларант-аналитик",
+"company": "ТВС Логистика",
+"location": "Владивосток",
+"salary": "от 150 000 ₽",
+"url": "https://hh.ru/vacancy/140467381",
+"date": "2026-12-24T02:03:23+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T02:57:53+00:00",
+"sent": true
+},
 {
 "id": "b6cb2abc3a493b",
 "title": "Software & Analytics Engineer",
