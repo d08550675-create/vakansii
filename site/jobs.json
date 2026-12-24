@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T04:57:23+00:00",
+"updated": "2026-12-24T05:54:47+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 724,
+"count": 721,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -197,6 +197,226 @@
 },
 "jobs": [
 {
+"id": "06ee0d9d790ad3",
+"title": "Продуктовый аналитик (fintech)",
+"company": "Меркушин Сергей Дмитриевич",
+"location": "Москва",
+"salary": "от 200 000 ₽",
+"url": "https://hh.ru/vacancy/141065021",
+"date": "2026-12-24T05:51:54+00:00",
+"source": "hh.ru",
+"roles": [
+"Продуктовый"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T05:54:47+00:00",
+"sent": true
+},
+{
+"id": "e3f6b451546271",
+"title": "Системный аналитик 1С департамента ИТ",
+"company": "Красное & Белое, розничная сеть",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/130453388",
+"date": "2026-12-24T05:46:04+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T05:54:47+00:00",
+"sent": true
+},
+{
+"id": "95616c25092a47",
+"title": "Бизнес-аналитик",
+"company": "Группа Компаний Традиция",
+"location": "Москва",
+"salary": "от 200 000 до 250 000 ₽",
+"url": "https://hh.ru/vacancy/139461822",
+"date": "2026-12-24T05:45:20+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T05:54:47+00:00",
+"sent": false
+},
+{
+"id": "a0ab28bca99f74",
+"title": "Системный аналитик core banking / АБИС",
+"company": "Рекрутинговое агентство Fin Career Lab",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/141064489",
+"date": "2026-12-24T05:27:23+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T05:54:47+00:00",
+"sent": false
+},
+{
+"id": "4d261e67c0fba7",
+"title": "Специалист по аналитике и управлению проектами",
+"company": "Энергомашкомплект",
+"location": "Саратов",
+"salary": "",
+"url": "https://hh.ru/vacancy/138419372",
+"date": "2026-12-24T05:14:41+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T05:54:47+00:00",
+"sent": true
+},
+{
+"id": "a9845e71c2bc63",
+"title": "Начальник отдела продуктовой аналитики",
+"company": "Капиталбанк. Головной офис",
+"location": "Ташкент",
+"salary": "",
+"url": "https://hh.ru/vacancy/140471249",
+"date": "2026-12-24T05:13:57+00:00",
+"source": "hh.ru",
+"roles": [
+"Продуктовый"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-24T05:54:47+00:00",
+"sent": false
+},
+{
+"id": "bb7a47df631b8c",
+"title": "Системный аналитик 1C (ТМЦ, ОС и НМА)",
+"company": "Красное & Белое, розничная сеть",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/130452962",
+"date": "2026-12-24T05:07:20+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T05:54:47+00:00",
+"sent": true
+},
+{
+"id": "002500cb7905e9",
+"title": "Системный аналитик по 1С УНФ",
+"company": "Красное & Белое, розничная сеть",
+"location": "Челябинск",
+"salary": "",
+"url": "https://hh.ru/vacancy/130452961",
+"date": "2026-12-24T05:06:20+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T05:54:47+00:00",
+"sent": true
+},
+{
+"id": "7e1717589b2e32",
+"title": "Финансовый аналитик (Оптовая торговля фармацевтическими товарами)",
+"company": "Recruit expert",
+"location": "Алматы",
+"salary": "от 700 000 ₸",
+"url": "https://hh.ru/vacancy/140077141",
+"date": "2026-12-24T05:04:50+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-24T05:54:47+00:00",
+"sent": false
+},
+{
+"id": "1da7f54692a403",
+"title": "Финансовый аналитик (проекты в строительстве/логистике)",
+"company": "Recruit expert",
+"location": "Алматы",
+"salary": "от 700 000 ₸",
+"url": "https://hh.ru/vacancy/140077522",
+"date": "2026-12-24T05:04:50+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-24T05:54:47+00:00",
+"sent": false
+},
+{
 "id": "934e79204d23c9",
 "title": "Аналитик",
 "company": "Аптеки Плюс",
@@ -216,6 +436,28 @@
 "small": false,
 "exp": "1–3 года",
 "found": "2026-12-24T04:57:23+00:00",
+"sent": true
+},
+{
+"id": "97a96e02d5c061",
+"title": "Менеджер по операционной эффективности / Аналитик в логистике",
+"company": "X5, Управляющая компания",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140100487",
+"date": "2026-12-24T04:47:05+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T05:54:47+00:00",
 "sent": true
 },
 {
