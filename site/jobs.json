@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T02:57:53+00:00",
+"updated": "2026-12-24T03:54:14+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 13,
+"count": 15,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,135 @@
 }
 },
 "jobs": [
+{
+"id": "d58de5344b8d8e",
+"title": "Аналитик отдела QA/QA Analyst",
+"company": "EVOS",
+"location": "Ташкент",
+"salary": "от 15 000 000 до 20 000 000 so'm",
+"url": "https://hh.ru/vacancy/141063025",
+"date": "2026-12-24T03:47:18+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T03:54:14+00:00",
+"sent": true
+},
+{
+"id": "7273a4daf58c68",
+"title": "Procurement Insight Analyst",
+"company": "Hargreaves Lansdown",
+"location": "Bristol",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/procurement-insight-analyst-bristol-303670",
+"date": "2026-12-24T03:40:16+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-24T03:54:14+00:00",
+"sent": false
+},
+{
+"id": "a3e2d5c867994e",
+"title": "Procurement Experience and Engagement Analyst",
+"company": "Hargreaves Lansdown",
+"location": "Bristol",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/procurement-experience-and-engagement-analyst-bristol-425995",
+"date": "2026-12-24T03:40:16+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-24T03:54:14+00:00",
+"sent": false
+},
+{
+"id": "9794df28198576",
+"title": "Системный аналитик 1С: Зарплата и управление персоналом (ЗУП)",
+"company": "Красное & Белое, розничная сеть",
+"location": "Краснодар",
+"salary": "",
+"url": "https://hh.ru/vacancy/130452679",
+"date": "2026-12-24T03:29:14+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T03:54:14+00:00",
+"sent": true
+},
+{
+"id": "a1a8c74baf60f3",
+"title": "Аналитик",
+"company": "ПЕРВЫЙ ПИВЗАВОД",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/141062875",
+"date": "2026-12-24T03:27:53+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-24T03:54:14+00:00",
+"sent": true
+},
+{
+"id": "bdc57194ddd3e9",
+"title": "AI & Analytics FDE",
+"company": "Jobgether",
+"location": "France",
+"salary": "",
+"url": "https://www.arbeitnow.fr/jobs/companies/jobgether/ai-analytics-fde-france-131087",
+"date": "2026-12-24T03:27:11+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-24T03:54:14+00:00",
+"sent": false
+},
 {
 "id": "90d71ea63d8e21",
 "title": "Аналитик 1С:ЗУП",
