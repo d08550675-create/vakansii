@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T02:06:44+00:00",
+"updated": "2026-12-25T02:58:28+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 165,
+"count": 163,
 "errors": 0,
 "requests": 12,
 "error": ""
