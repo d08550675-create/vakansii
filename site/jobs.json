@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T16:19:59+00:00",
+"updated": "2026-12-25T17:18:05+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 715,
+"count": 711,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 8,
+"count": 11,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,134 @@
 }
 },
 "jobs": [
+{
+"id": "5c9d61f3d52d7a",
+"title": "Старший системный аналитик",
+"company": "Сбер. IT",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141106123",
+"date": "2026-12-25T17:04:30+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-25T17:18:05+00:00",
+"sent": false
+},
+{
+"id": "dfc8818c5529a9",
+"title": "Аналитик операционной экономики (Ozon fresh)",
+"company": "Ozon fresh",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140359136",
+"date": "2026-12-25T16:20:34+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-25T17:18:05+00:00",
+"sent": true
+},
+{
+"id": "062e1d786dad6a",
+"title": "Senior Data Analytics Consultant",
+"company": "capco",
+"location": "Европа",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-data-analytics-consultant-337440",
+"date": "2026-12-25T15:55:24+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-25T17:18:05+00:00",
+"sent": false
+},
+{
+"id": "a6ec474fbd66bf",
+"title": "Lead Data Analytics Consultant",
+"company": "capco",
+"location": "Европа",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/capco/lead-data-analytics-consultant-472508",
+"date": "2026-12-25T15:55:24+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-25T17:18:05+00:00",
+"sent": false
+},
+{
+"id": "06ecc0fe80ecf0",
+"title": "Data Analytics Lead – Managing Principal (Director)",
+"company": "capco",
+"location": "Европа",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/capco/data-analytics-lead-managing-principal-director-168162",
+"date": "2026-12-25T15:55:23+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-25T17:18:05+00:00",
+"sent": false
+},
+{
+"id": "69bccebe7f7b28",
+"title": "Applied AI & Analytics - Principal Consultant",
+"company": "capco",
+"location": "Европа",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/capco/applied-ai-analytics-principal-consultant-192821",
+"date": "2026-12-25T15:55:23+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-25T17:18:05+00:00",
+"sent": false
+},
 {
 "id": "da8255b29e8113",
 "title": "Финансовый аналитик",
