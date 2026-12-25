@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T17:18:05+00:00",
+"updated": "2026-12-25T18:12:48+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -123,7 +123,7 @@
 "error": ""
 },
 "@foranalysts": {
-"count": 15,
+"count": 14,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,71 @@
 }
 },
 "jobs": [
+{
+"id": "4f9a92717e2571",
+"title": "Главный аналитик Дирекции расчета мотивации",
+"company": "БАНК УРАЛСИБ",
+"location": "Уфа",
+"salary": "",
+"url": "https://hh.ru/vacancy/140046644",
+"date": "2026-12-25T17:45:21+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-25T18:12:48+00:00",
+"sent": false
+},
+{
+"id": "eb9b66724216c9",
+"title": "Сметчик-аналитик в тендерном управлении (ре/девелопмент, эксплуатация)",
+"company": "Трехгорная мануфактура",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140574330",
+"date": "2026-12-25T17:36:25+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-25T18:12:48+00:00",
+"sent": false
+},
+{
+"id": "b229ccf9b4d9f9",
+"title": "Senior Business Analyst",
+"company": "Product Manager [Bring a Friend]",
+"location": "",
+"salary": "",
+"url": "https://t.me/foranalysts/11315",
+"date": "2026-12-25T17:20:19+00:00",
+"source": "@foranalysts",
+"roles": [
+"Бизнес"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": true,
+"relocation": false,
+"text": "в Banco Plata — крупная финтех-платформа в Латинской Америке, работающая по принципу Open Finance.\nГибрид (Мехико, Мексика). Помощь с переездом.\nОписание вакансии.\nИщет Анна Князева, её пост на LinkedIn.\nБольше вакансий для продактов и проджектов: @forproducts",
+"small": false,
+"found": "2026-12-25T18:12:48+00:00",
+"sent": false
+},
 {
 "id": "5c9d61f3d52d7a",
 "title": "Старший системный аналитик",
