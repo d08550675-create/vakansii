@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T03:55:31+00:00",
+"updated": "2026-12-25T04:58:50+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 715,
+"count": 716,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 163,
+"count": 165,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -196,6 +196,50 @@
 }
 },
 "jobs": [
+{
+"id": "5f82c2794a2d0f",
+"title": "Аналитик бизнес-процессов",
+"company": "АТЛАС Девелопмент",
+"location": "Екатеринбург",
+"salary": "",
+"url": "https://hh.ru/vacancy/141088624",
+"date": "2026-12-25T04:20:31+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-25T04:58:50+00:00",
+"sent": true
+},
+{
+"id": "21e5eb5a753e65",
+"title": "Lead Business Analyst | Руководитель отдела бизнес-аналитики",
+"company": "Капиталбанк. Головной офис",
+"location": "Ташкент",
+"salary": "",
+"url": "https://hh.ru/vacancy/138770913",
+"date": "2026-12-25T04:17:49+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-25T04:58:50+00:00",
+"sent": false
+},
 {
 "id": "0992bef9cddb27",
 "title": "Data Analyst",
