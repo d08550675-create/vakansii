@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T04:58:50+00:00",
+"updated": "2026-12-25T05:56:41+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 165,
+"count": 163,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -196,6 +196,270 @@
 }
 },
 "jobs": [
+{
+"id": "7ae624d1c52cf2",
+"title": "Ведущий аналитик по планированию продаж",
+"company": "«Группа Черкизово», Центральный офис",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139925872",
+"date": "2026-12-25T05:47:18+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-25T05:56:41+00:00",
+"sent": false
+},
+{
+"id": "c46b6607001b4d",
+"title": "Маркетолог аналитик, Финансовый аналитик",
+"company": "KazIndustrial Engineering Co.",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/141089599",
+"date": "2026-12-25T05:32:21+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-25T05:56:41+00:00",
+"sent": false
+},
+{
+"id": "886f40f80fca6c",
+"title": "Аналитик отдела трейд-маркетинга (район Алматы -1)",
+"company": "ЛОТТЕ Рахат",
+"location": "Алматы",
+"salary": "от 400 000 ₸",
+"url": "https://hh.ru/vacancy/140193722",
+"date": "2026-12-25T05:29:08+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-25T05:56:41+00:00",
+"sent": false
+},
+{
+"id": "7fadb753f8560f",
+"title": "Консультант-аналитик 1С",
+"company": "Центр Автоматизации",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139855071",
+"date": "2026-12-25T05:27:19+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-25T05:56:41+00:00",
+"sent": true
+},
+{
+"id": "36ea4b9fd78982",
+"title": "Аналитик 1С МИС",
+"company": "Москабельмет",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141089453",
+"date": "2026-12-25T05:23:29+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-25T05:56:41+00:00",
+"sent": true
+},
+{
+"id": "61421b2a862084",
+"title": "Старший аналитик по экономической безопасности",
+"company": "RWB (Wildberries & Russ)",
+"location": "Санкт-Петербург",
+"salary": "до 150 000 ₽",
+"url": "https://hh.ru/vacancy/140204073",
+"date": "2026-12-25T05:21:33+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-25T05:56:41+00:00",
+"sent": false
+},
+{
+"id": "763add7acc6615",
+"title": "Аналитик по управлению товарными запасами и дистрибьюции",
+"company": "Экстего",
+"location": "Москва",
+"salary": "от 140 000 ₽",
+"url": "https://hh.ru/vacancy/140137969",
+"date": "2026-12-25T05:20:58+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-25T05:56:41+00:00",
+"sent": false
+},
+{
+"id": "ac81893f2c28cf",
+"title": "Экономист-аналитик C&B (НПЦАП им. Н.А. Пилюгина)",
+"company": "РОСКОСМОС",
+"location": "Москва",
+"salary": "от 270 000 до 270 000 ₽",
+"url": "https://hh.ru/vacancy/139359317",
+"date": "2026-12-25T05:19:58+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-25T05:56:41+00:00",
+"sent": false
+},
+{
+"id": "2b40981950894a",
+"title": "Аналитик-консультант 1С",
+"company": "Москабельмет",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139691523",
+"date": "2026-12-25T05:19:28+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-25T05:56:41+00:00",
+"sent": true
+},
+{
+"id": "3faf2e9365e43d",
+"title": "Консультант\\Аналитик BPMSoft",
+"company": "MASTERDATA",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139827276",
+"date": "2026-12-25T05:19:03+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-25T05:56:41+00:00",
+"sent": true
+},
+{
+"id": "bae0fc6efc1655",
+"title": "Финансовый аналитик",
+"company": "Энергосистемы и Технологии",
+"location": "Москва",
+"salary": "от 150 000 ₽",
+"url": "https://hh.ru/vacancy/139292756",
+"date": "2026-12-25T05:07:27+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-25T05:56:41+00:00",
+"sent": false
+},
+{
+"id": "c07fdfe0128fa2",
+"title": "Специалист управления аналитики (Департамент по управлению рисками)",
+"company": "Капиталбанк. Головной офис",
+"location": "Ташкент",
+"salary": "",
+"url": "https://hh.ru/vacancy/138771664",
+"date": "2026-12-25T04:53:40+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-25T05:56:41+00:00",
+"sent": true
+},
 {
 "id": "5f82c2794a2d0f",
 "title": "Аналитик бизнес-процессов",
