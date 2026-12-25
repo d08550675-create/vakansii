@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T11:19:34+00:00",
+"updated": "2026-12-25T12:15:47+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 721,
+"count": 715,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -39,7 +39,7 @@
 "error": ""
 },
 "Jobicy": {
-"count": 0,
+"count": 1,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -129,7 +129,7 @@
 "error": ""
 },
 "@getitrussia": {
-"count": 6,
+"count": 7,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -197,6 +197,248 @@
 },
 "jobs": [
 {
+"id": "7addf112d0d91f",
+"title": "Кредитный аналитик / Главный специалист отдела оценки и контроля рисков региональных филиалов (МСБ)",
+"company": "Россельхозбанк, Головной офис",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141102503",
+"date": "2026-12-25T12:09:55+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-25T12:15:47+00:00",
+"sent": false
+},
+{
+"id": "6ee756a67e9f93",
+"title": "Ведущий экономист-аналитик",
+"company": "А-Мега",
+"location": "Санкт-Петербург",
+"salary": "от 200 000 ₽",
+"url": "https://hh.ru/vacancy/141102261",
+"date": "2026-12-25T12:02:54+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-25T12:15:47+00:00",
+"sent": false
+},
+{
+"id": "bc0b08134031bc",
+"title": "Аналитик (производственное предприятие)",
+"company": "НПП «Старт» им. А.И. Яскина",
+"location": "Екатеринбург",
+"salary": "от 95 000 ₽",
+"url": "https://hh.ru/vacancy/138818490",
+"date": "2026-12-25T11:53:16+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-25T12:15:47+00:00",
+"sent": true
+},
+{
+"id": "5fe9c66583e743",
+"title": "Аналитик льготного лекарственного обеспечения",
+"company": "Государственное бюджетное учреждение Тульской области Фармация (ГБУ ТО Фармация)",
+"location": "Тула",
+"salary": "от 70 000 ₽",
+"url": "https://hh.ru/vacancy/141101973",
+"date": "2026-12-25T11:46:52+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-25T12:15:47+00:00",
+"sent": true
+},
+{
+"id": "e9cd36bbcfbc39",
+"title": "Analyst (Retention / CRM)",
+"company": "iFuture",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/140555166",
+"date": "2026-12-25T11:45:59+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-25T12:15:47+00:00",
+"sent": false
+},
+{
+"id": "590975afed39c3",
+"title": "Системный аналитик",
+"company": "PAYNET",
+"location": "Ташкент",
+"salary": "",
+"url": "https://hh.ru/vacancy/132626240",
+"date": "2026-12-25T11:37:23+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-25T12:15:47+00:00",
+"sent": false
+},
+{
+"id": "4fe44375e2a0c0",
+"title": "Аналитик",
+"company": "СИНЕРГИЯ",
+"location": "Москва",
+"salary": "от 170 000 до 170 000 ₽",
+"url": "https://hh.ru/vacancy/140035548",
+"date": "2026-12-25T11:37:23+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-25T12:15:47+00:00",
+"sent": true
+},
+{
+"id": "1558e03b68e655",
+"title": "GR manager / Policy and regulation analyst",
+"company": "ARETERA РА СА",
+"location": "Ташкент",
+"salary": "",
+"url": "https://hh.ru/vacancy/141101668",
+"date": "2026-12-25T11:35:09+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-25T12:15:47+00:00",
+"sent": false
+},
+{
+"id": "d859115c0f12e1",
+"title": "Ведущий коммерческий категорийный аналитик OU Brand",
+"company": "Oksana Utova Brand",
+"location": "Тольятти",
+"salary": "от 200 000 до 400 000 ₽",
+"url": "https://hh.ru/vacancy/140349693",
+"date": "2026-12-25T11:28:05+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-25T12:15:47+00:00",
+"sent": false
+},
+{
+"id": "65cf783c09d2fd",
+"title": "Бизнес-аналитик (1С:Медицина и Поликлиника)",
+"company": "ОРТЕКА",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140160051",
+"date": "2026-12-25T11:27:04+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-25T12:15:47+00:00",
+"sent": false
+},
+{
+"id": "e2d5731f7597f6",
+"title": "Аналитик 1С",
+"company": "КОМЕК МАШИНЕРИ",
+"location": "Екатеринбург",
+"salary": "от 90 000 ₽",
+"url": "https://hh.ru/vacancy/140553864",
+"date": "2026-12-25T11:18:46+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-25T12:15:47+00:00",
+"sent": false
+},
+{
 "id": "f5c4fa2cbe0fcd",
 "title": "Инвестиционный аналитик",
 "company": "Благо, Компания",
@@ -216,6 +458,94 @@
 "small": false,
 "exp": "3–6 лет",
 "found": "2026-12-25T11:19:34+00:00",
+"sent": false
+},
+{
+"id": "e2dd0b38d00c69",
+"title": "Финансовый аналитик",
+"company": "СИЯНИЕ ТК",
+"location": "Подольск (Московская область)",
+"salary": "до 160 000 ₽",
+"url": "https://hh.ru/vacancy/140553694",
+"date": "2026-12-25T11:13:31+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-25T12:15:47+00:00",
+"sent": true
+},
+{
+"id": "5cb7a0c4859c4e",
+"title": "Аналитик по стратегии коммерческого департамента",
+"company": "СИНЕРГИЯ",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140977792",
+"date": "2026-12-25T11:08:18+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-25T12:15:47+00:00",
+"sent": false
+},
+{
+"id": "5903a21dcb70d8",
+"title": "Бизнес-аналитик по автоматизации (ERPNext)",
+"company": "iTeal",
+"location": "Сербия",
+"salary": "от 150 000 до 250 000 ₽",
+"url": "https://hh.ru/vacancy/140348901",
+"date": "2026-12-25T11:06:51+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-25T12:15:47+00:00",
+"sent": true
+},
+{
+"id": "67d2a5963deffb",
+"title": "Аналитик - консультант 1С УНФ, БГУ, ЗКГУ, УАТ",
+"company": "БИС-Консалтинг",
+"location": "Москва",
+"salary": "от 200 000 ₽",
+"url": "https://hh.ru/vacancy/140553229",
+"date": "2026-12-25T11:04:44+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-25T12:15:47+00:00",
 "sent": false
 },
 {
@@ -305,6 +635,28 @@
 "exp": "3–6 лет",
 "found": "2026-12-25T11:19:34+00:00",
 "sent": false
+},
+{
+"id": "b666cdba50e4c6",
+"title": "Экономист / Операционный аналитик",
+"company": "ГРАММАТИКОПУЛО К.И.",
+"location": "Алматы",
+"salary": "от 600 000 ₸",
+"url": "https://hh.ru/vacancy/140348516",
+"date": "2026-12-25T10:59:08+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-25T12:15:47+00:00",
+"sent": true
 },
 {
 "id": "144d3928941b52",
@@ -415,6 +767,28 @@
 "exp": "от 6 лет",
 "found": "2026-12-25T11:19:34+00:00",
 "sent": false
+},
+{
+"id": "f27a1e4bcf92e3",
+"title": "Ассистент отдела продаж / Аналитик",
+"company": "ПартЮнион",
+"location": "Минск",
+"salary": "от 2 000 Br",
+"url": "https://hh.ru/vacancy/140211978",
+"date": "2026-12-25T10:52:16+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-25T12:15:47+00:00",
+"sent": true
 },
 {
 "id": "7575d8c3044deb",
@@ -1469,6 +1843,27 @@
 "exp": "1–3 года",
 "found": "2026-12-25T08:30:11+00:00",
 "sent": true
+},
+{
+"id": "57f999e528f43f",
+"title": "Senior Recruitment Analyst",
+"company": "Canonical",
+"location": "EMEA",
+"salary": "",
+"url": "https://jobicy.com/jobs/171459-senior-recruitment-analyst",
+"date": "2026-12-25T08:21:54+00:00",
+"source": "Jobicy",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "We are hiring a Senior Recruitment Analyst, known to us as a Talent Scientist, to enable our business to make the best decisions when selecting talent. You will monitor selection methods, design process efficiency automations, and run deep analysis to examine our hiring outcomes. Location: EMEA (fully remote) About our",
+"small": false,
+"found": "2026-12-25T12:15:47+00:00",
+"sent": false
 },
 {
 "id": "60b42f21fbf92c",
