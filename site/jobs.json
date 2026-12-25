@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T23:42:10+00:00",
+"updated": "2026-12-25T01:03:53+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 11,
+"count": 9,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,27 @@
 }
 },
 "jobs": [
+{
+"id": "dcd9af7c61dc3a",
+"title": "Senior operations analyst - Transfers",
+"company": "Seccl",
+"location": "Edinburgh",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/seccl/senior-operations-analyst-transfers-edinburgh-132833",
+"date": "2026-12-25T00:40:15+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-25T01:03:53+00:00",
+"sent": false
+},
 {
 "id": "61c7db64c3b0ef",
 "title": "Senior FP&A Analyst",
