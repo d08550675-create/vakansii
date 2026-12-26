@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-26T08:47:36+00:00",
+"updated": "2026-12-26T09:41:34+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 711,
+"count": 709,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -21,10 +21,10 @@
 "error": ""
 },
 "Работа России": {
-"count": 62,
-"errors": 0,
+"count": 0,
+"errors": 1,
 "requests": 1,
-"error": ""
+"error": "TimeoutError: timed out"
 },
 "Remotive": {
 "count": 0,
@@ -117,7 +117,7 @@
 "error": ""
 },
 "@jc_it": {
-"count": 2,
+"count": 1,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -189,13 +189,122 @@
 "error": ""
 },
 "@datascienceml_jobs": {
-"count": 3,
+"count": 4,
 "errors": 0,
 "requests": 1,
 "error": ""
 }
 },
 "jobs": [
+{
+"id": "63b344d59d0678",
+"title": "Продуктовый аналитик eCommerce",
+"company": "",
+"location": "",
+"salary": "от 340 000 ₽",
+"url": "https://t.me/datascienceml_jobs/1964",
+"date": "2026-12-26T09:05:07+00:00",
+"source": "@datascienceml_jobs",
+"roles": [
+"Продуктовый"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "ROSSKO\nПродуктовый аналитик eCommerce\nот 340 000 ₽ за месяц, до вычета налогов\nОпыт работы: 3–6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо\nЧем предстоит заниматься\nАнализировать путь покупателя от поиска товара до заказа. Самостоятельно находить проблемные участки воронки, определять, каких покупателей он",
+"small": false,
+"found": "2026-12-26T09:41:34+00:00",
+"sent": false
+},
+{
+"id": "3abb5d3e5d4f72",
+"title": "Senior Data Analyst",
+"company": "STARTRIBE LTD. Разработка",
+"location": "Тбилиси",
+"salary": "",
+"url": "https://hh.ru/vacancy/134655945",
+"date": "2026-12-26T08:51:21+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T09:41:34+00:00",
+"sent": false
+},
+{
+"id": "0f1f280e259523",
+"title": "Аналитик 1С: (ERP / УТ / КА)",
+"company": "Серов Георгий Васильевич",
+"location": "Москва",
+"salary": "до 200 000 ₽",
+"url": "https://hh.ru/vacancy/140374835",
+"date": "2026-12-26T08:48:53+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T09:41:34+00:00",
+"sent": false
+},
+{
+"id": "37f9909c4e4603",
+"title": "Специалист по ценообразованию/Аналитик (направление автомобили с пробегом)",
+"company": "Dabracar",
+"location": "Минск",
+"salary": "от 3 000 Br",
+"url": "https://hh.ru/vacancy/141044107",
+"date": "2026-12-26T08:40:31+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T09:41:34+00:00",
+"sent": true
+},
+{
+"id": "f42379abb23be7",
+"title": "Финансовый аналитик",
+"company": "РОСКОСМОС",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140072136",
+"date": "2026-12-26T08:28:59+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T09:41:34+00:00",
+"sent": false
+},
 {
 "id": "2de9df8597c782",
 "title": "Lead Analyst",
@@ -219,6 +328,50 @@
 "sent": false
 },
 {
+"id": "ecb612cc4fcd15",
+"title": "Старший финансовый аналитик, г. Степногорск",
+"company": "АК Алтыналмас",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/140251811",
+"date": "2026-12-26T08:26:22+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T09:41:34+00:00",
+"sent": false
+},
+{
+"id": "e9e0a6ed56d682",
+"title": "Аналитик проектов WMS",
+"company": "BORK",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140071962",
+"date": "2026-12-26T08:26:13+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T09:41:34+00:00",
+"sent": false
+},
+{
 "id": "dfebcd1d7dfb77",
 "title": "Senior Marketing Analyst",
 "company": "Hyperhug",
@@ -238,6 +391,28 @@
 "small": false,
 "found": "2026-12-26T08:47:36+00:00",
 "sent": false
+},
+{
+"id": "5f8acd3c9b3945",
+"title": "Менеджер проекта / Аналитик (Медиамониторинг и исследования)",
+"company": "Глассен-АйТи",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/141042087",
+"date": "2026-12-26T07:49:58+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T09:41:34+00:00",
+"sent": true
 },
 {
 "id": "3de22ffc2f1294",
