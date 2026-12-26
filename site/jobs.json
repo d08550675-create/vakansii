@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-26T16:41:02+00:00",
+"updated": "2026-12-26T17:37:07+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 711,
+"count": 712,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -129,7 +129,7 @@
 "error": ""
 },
 "@getitrussia": {
-"count": 6,
+"count": 5,
 "errors": 0,
 "requests": 1,
 "error": ""
