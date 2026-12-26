@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T03:49:14+00:00",
+"updated": "2026-12-26T04:50:07+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 8,
+"count": 7,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -197,6 +197,50 @@
 },
 "jobs": [
 {
+"id": "7630840eefa552",
+"title": "Начальник Сектора антифрод-аналитики | очный формат работы",
+"company": "Демир Кыргыз Интернэшнл Банк",
+"location": "Бишкек",
+"salary": "",
+"url": "https://hh.ru/vacancy/135764447",
+"date": "2026-12-26T04:33:35+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T04:50:07+00:00",
+"sent": false
+},
+{
+"id": "a76fda245ddef9",
+"title": "Финансовый аналитик",
+"company": "Index Consulting Company",
+"location": "Ташкент",
+"salary": "",
+"url": "https://hh.ru/vacancy/141030666",
+"date": "2026-12-26T03:51:57+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-26T04:50:07+00:00",
+"sent": false
+},
+{
 "id": "f19e673689cd74",
 "title": "Финансовый аналитик в телекоммуникационную компанию",
 "company": "ASTEL, АО",
@@ -261,6 +305,27 @@
 "exp": "1–3 года",
 "found": "2026-12-26T02:50:39+00:00",
 "sent": true
+},
+{
+"id": "37a049b8c7112d",
+"title": "Data analyst",
+"company": "SEARADAR",
+"location": "Весь мир",
+"salary": "",
+"url": "https://himalayas.app/companies/searadar/jobs/data-analyst",
+"date": "2026-12-26T00:33:32+00:00",
+"source": "Himalayas",
+"roles": [
+"Данные"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Tasks: • Research customer data and develop specific business recommendations • Develop analytical tools for clients, such as dashboards, calculators, etc.",
+"small": false,
+"found": "2026-12-26T04:50:07+00:00",
+"sent": false
 },
 {
 "id": "01c079ff21f93f",
@@ -26655,6 +26720,27 @@
 "text": "Job Overview At Uvation, we are committed to delivering innovative technology solutions and maintaining a high-quality product marketplace.",
 "small": false,
 "found": "2026-12-23T15:23:08+00:00",
+"sent": false
+},
+{
+"id": "34eee5153ae3eb",
+"title": "IT Service Desk Analyst (Remote, German, French)",
+"company": "D-ploy",
+"location": "148 стран, включая KZ",
+"salary": "",
+"url": "https://himalayas.app/companies/d-ploy/jobs/it-service-desk-analyst-remote-german-french",
+"date": "2026-11-30T17:08:38+00:00",
+"source": "Himalayas",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "D-ploy is an IT and Engineering Solutions company with operations throughout the EMEA region including Switzerland, Germany, Czech Republic, Austria, UK, as well as the USA.",
+"small": false,
+"found": "2026-12-26T04:50:07+00:00",
 "sent": false
 },
 {
