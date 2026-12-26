@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T12:50:46+00:00",
+"updated": "2026-12-26T13:47:54+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -21,10 +21,10 @@
 "error": ""
 },
 "Работа России": {
-"count": 0,
-"errors": 1,
+"count": 62,
+"errors": 0,
 "requests": 1,
-"error": "TimeoutError: timed out"
+"error": ""
 },
 "Remotive": {
 "count": 0,
@@ -129,7 +129,7 @@
 "error": ""
 },
 "@getitrussia": {
-"count": 7,
+"count": 6,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -197,6 +197,116 @@
 },
 "jobs": [
 {
+"id": "12fc73b19abf35",
+"title": "Бизнес-аналитик 1С",
+"company": "Азбука управления",
+"location": "Минск",
+"salary": "от 2 200 Br",
+"url": "https://hh.ru/vacancy/135717418",
+"date": "2026-12-26T13:27:01+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T13:47:54+00:00",
+"sent": true
+},
+{
+"id": "9c62e4f68ec977",
+"title": "Системный SMM-маркетолог (ВК, Telegram, Senler, контент и аналитика)",
+"company": "Суши Пятница",
+"location": "Челябинск",
+"salary": "от 60 000 ₽",
+"url": "https://hh.ru/vacancy/141109730",
+"date": "2026-12-26T13:25:38+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T13:47:54+00:00",
+"sent": true
+},
+{
+"id": "ac54891b166fb9",
+"title": "Финансовый аналитик",
+"company": "ТехноСонус",
+"location": "Владимир",
+"salary": "до 115 000 ₽",
+"url": "https://hh.ru/vacancy/139798605",
+"date": "2026-12-26T13:18:41+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T13:47:54+00:00",
+"sent": false
+},
+{
+"id": "a8b98fee2c588c",
+"title": "Товарный аналитик по маркетплейсам",
+"company": "MODI",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141109683",
+"date": "2026-12-26T13:01:03+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T13:47:54+00:00",
+"sent": true
+},
+{
+"id": "ae3bc5ac1312ae",
+"title": "BI-аналитик",
+"company": "Иви",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139250173",
+"date": "2026-12-26T12:57:43+00:00",
+"source": "hh.ru",
+"roles": [
+"BI"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T13:47:54+00:00",
+"sent": false
+},
+{
 "id": "d7b1c131a9bcdd",
 "title": "Аналитик транспортной логистики",
 "company": "Ozon fresh",
@@ -239,6 +349,28 @@
 "exp": "1–3 года",
 "found": "2026-12-26T12:50:46+00:00",
 "sent": true
+},
+{
+"id": "14f1bd024e51bd",
+"title": "HR-аналитик",
+"company": "Winline. Бэк-офис",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140455912",
+"date": "2026-12-26T12:30:38+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T13:47:54+00:00",
+"sent": false
 },
 {
 "id": "a12ced763329e9",
@@ -2520,6 +2652,27 @@
 "exp": "3–6 лет",
 "found": "2026-12-25T15:23:08+00:00",
 "sent": false
+},
+{
+"id": "c6864cb680e759",
+"title": "Маркетолог-аналитик",
+"company": "ООО \"ДЖИЛИ-МОТОРС\"",
+"location": "Город Москва",
+"salary": "от 50000",
+"url": "https://trudvsem.ru/vacancy/card/1097746264406/3d21ddea-b7fb-11f1-8936-155fc3dbaa44",
+"date": "2026-12-25T13:56:53+00:00",
+"source": "Работа России",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "Полный рабочий день. Ведение и оптимизация рекламных кампаний: трафареты, поиск, бустеры, брендовые полки в рамках планового ДРР. Выбор наиболее эффективных инструментов продвижения. Работа с сервисами аналитики (Mpstats, Xway и аналогичные). Контроль воронки: CTR, CR, CPO, ROAS/ДРР, подготовка еженедельной отчётности.",
+"small": false,
+"found": "2026-12-26T13:47:54+00:00",
+"sent": true
 },
 {
 "id": "5aefc4c01ef4db",
