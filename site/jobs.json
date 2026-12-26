@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-26T06:58:06+00:00",
+"updated": "2026-12-26T07:57:26+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 713,
+"count": 711,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -117,7 +117,7 @@
 "error": ""
 },
 "@jc_it": {
-"count": 1,
+"count": 2,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,247 @@
 }
 },
 "jobs": [
+{
+"id": "3de22ffc2f1294",
+"title": "Digital аналитик",
+"company": "Представительство торговой марки Kabrita в России",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140438845",
+"date": "2026-12-26T07:40:34+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T07:57:26+00:00",
+"sent": true
+},
+{
+"id": "12e32a047852e0",
+"title": "Руководитель группы аналитиков (цепи поставок)",
+"company": "Компания «СПОРТМАСТЕР», Логистика",
+"location": "Люберцы (Московская область)",
+"salary": "от 115 000 до 150 000 ₽",
+"url": "https://hh.ru/vacancy/140150317",
+"date": "2026-12-26T07:39:45+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T07:57:26+00:00",
+"sent": false
+},
+{
+"id": "826588a4a03062",
+"title": "Аналитик 1С:УХ/БП (МСФО)",
+"company": "«Аксиома-Софт»",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140438396",
+"date": "2026-12-26T07:33:44+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T07:57:26+00:00",
+"sent": false
+},
+{
+"id": "0f4bb797c66867",
+"title": "Аналитик фондового рынка",
+"company": "Юнисервис Капитал",
+"location": "Новосибирск",
+"salary": "",
+"url": "https://hh.ru/vacancy/140066786",
+"date": "2026-12-26T07:29:24+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T07:57:26+00:00",
+"sent": false
+},
+{
+"id": "d4f2ffc81ef22e",
+"title": "Аналитик по товарному учету",
+"company": "МАГНИТ, Розничная сеть. Офис",
+"location": "Дзержинск (Нижегородская область)",
+"salary": "от 100 000 до 100 000 ₽",
+"url": "https://hh.ru/vacancy/140990453",
+"date": "2026-12-26T07:26:02+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T07:57:26+00:00",
+"sent": true
+},
+{
+"id": "6c5bcd84697bf1",
+"title": "Маркетолог-аналитик (коммерческая недвижимость)",
+"company": "СЗ Центр-Инвест",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139563374",
+"date": "2026-12-26T07:16:22+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T07:57:26+00:00",
+"sent": false
+},
+{
+"id": "0d63c8e2db5c18",
+"title": "Аналитик данных",
+"company": "BI-аналитик (SQL, Python)",
+"location": "",
+"salary": "от 180 000 ₽",
+"url": "https://t.me/jc_it/7597",
+"date": "2026-12-26T07:15:03+00:00",
+"source": "@jc_it",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "от 180 000 ₽\nСт-Трейд\nСофтум-аккредитованная IT-компания с опытом более 16 лет в автоматизации бизнеса. Мы создаём и внедряем программное обеспечение, электронные подписи, электронный документооборот и решения для бизнеса. 💼 Почему Софтум и что Вы получите -Работу в аккре...\nОткликнуться: https://finder.work/vacancies/",
+"small": false,
+"found": "2026-12-26T07:57:26+00:00",
+"sent": false
+},
+{
+"id": "e72d27722cf78e",
+"title": "Аналитик по работе с персональными данными / DPO",
+"company": "Интернет Проекты",
+"location": "Санкт-Петербург",
+"salary": "до 200 000 ₽",
+"url": "https://hh.ru/vacancy/140437200",
+"date": "2026-12-26T07:10:45+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T07:57:26+00:00",
+"sent": true
+},
+{
+"id": "eb37cde7f36766",
+"title": "Маркетолог-аналитик",
+"company": "ЛОГОПЕР",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140064877",
+"date": "2026-12-26T06:53:20+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T07:57:26+00:00",
+"sent": true
+},
+{
+"id": "f81daa8e4ce4f8",
+"title": "Специалист по digital-маркетингу и аналитике",
+"company": "МФО Ломбард Деньги населению",
+"location": "Костанай",
+"salary": "от 400 000 до 800 000 ₸",
+"url": "https://hh.ru/vacancy/140369449",
+"date": "2026-12-26T06:50:33+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T07:57:26+00:00",
+"sent": true
+},
+{
+"id": "ed90ed3c721dd7",
+"title": "Ведущий кредитный аналитик ММБ (м. Технопарк)",
+"company": "Альфа-Банк",
+"location": "Москва",
+"salary": "от 200 000 ₽",
+"url": "https://hh.ru/vacancy/139247338",
+"date": "2026-12-26T06:48:57+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T07:57:26+00:00",
+"sent": false
+},
 {
 "id": "18e90d95437d1a",
 "title": "Финансовый аналитик",
