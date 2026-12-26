@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T01:39:38+00:00",
+"updated": "2026-12-26T02:50:39+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -196,6 +196,28 @@
 }
 },
 "jobs": [
+{
+"id": "79eb4dc799c21d",
+"title": "Бизнес-аналитик департамента ИТ",
+"company": "Красное & Белое, розничная сеть",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/123288918",
+"date": "2026-12-26T01:50:33+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T02:50:39+00:00",
+"sent": true
+},
 {
 "id": "01c079ff21f93f",
 "title": "Бизнес-аналитик",
