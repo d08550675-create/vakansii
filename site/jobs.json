@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-26T10:39:08+00:00",
+"updated": "2026-12-26T11:38:00+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 712,
+"count": 713,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -197,6 +197,94 @@
 },
 "jobs": [
 {
+"id": "c4a2a545954500",
+"title": "Аналитик почтовых киберугроз",
+"company": "ПАО «Газпром нефть» ИТ",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/139883142",
+"date": "2026-12-26T10:51:56+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T11:38:00+00:00",
+"sent": true
+},
+{
+"id": "cca257e252f8c6",
+"title": "Экономист -аналитик",
+"company": "ORLOV.RED",
+"location": "Москва",
+"salary": "от 150 000 до 250 000 ₽",
+"url": "https://hh.ru/vacancy/136731552",
+"date": "2026-12-26T10:50:39+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T11:38:00+00:00",
+"sent": false
+},
+{
+"id": "23e798e494d08f",
+"title": "Экономист-аналитик (строительство, МГТС)",
+"company": "\"МТС\", Строительство",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140603189",
+"date": "2026-12-26T10:37:33+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T11:38:00+00:00",
+"sent": false
+},
+{
+"id": "52ddebc1fec5ca",
+"title": "Аналитик (клиентские данные)",
+"company": "Ozon fresh",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140449248",
+"date": "2026-12-26T10:06:27+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T11:38:00+00:00",
+"sent": false
+},
+{
 "id": "3bc769bfea2324",
 "title": "Аналитик B2B продаж/Менеджер по развитию CRM 1С-Битрикс",
 "company": "TREND ENERGY",
@@ -216,6 +304,28 @@
 "small": false,
 "exp": "от 6 лет",
 "found": "2026-12-26T10:39:08+00:00",
+"sent": false
+},
+{
+"id": "9b56b9ac76d171",
+"title": "Финансовый аналитик",
+"company": "Акметрон",
+"location": "Москва",
+"salary": "от 200 000 ₽",
+"url": "https://hh.ru/vacancy/140256924",
+"date": "2026-12-26T10:04:46+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T11:38:00+00:00",
 "sent": false
 },
 {
