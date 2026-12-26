@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-26T09:41:34+00:00",
+"updated": "2026-12-26T10:39:08+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 709,
+"count": 712,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -197,6 +197,138 @@
 },
 "jobs": [
 {
+"id": "3bc769bfea2324",
+"title": "Аналитик B2B продаж/Менеджер по развитию CRM 1С-Битрикс",
+"company": "TREND ENERGY",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/135849306",
+"date": "2026-12-26T10:05:51+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-26T10:39:08+00:00",
+"sent": false
+},
+{
+"id": "4228d4df77236e",
+"title": "Аналитик 1С ERP",
+"company": "Defa Group",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/140378188",
+"date": "2026-12-26T09:43:27+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T10:39:08+00:00",
+"sent": false
+},
+{
+"id": "93bc55ff1a0684",
+"title": "Маркетолог-аналитик (Логистическая сфера)",
+"company": "Белтаможсервис",
+"location": "Минск",
+"salary": "",
+"url": "https://hh.ru/vacancy/140255678",
+"date": "2026-12-26T09:41:07+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T10:39:08+00:00",
+"sent": true
+},
+{
+"id": "d0ebf49b79cd45",
+"title": "Маркетолог-аналитик/Специалист по маркетинговой аналитике",
+"company": "ВЕРУМБИО",
+"location": "Москва",
+"salary": "от 120 000 до 140 000 ₽",
+"url": "https://hh.ru/vacancy/141045364",
+"date": "2026-12-26T09:20:59+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T10:39:08+00:00",
+"sent": true
+},
+{
+"id": "61205524db1321",
+"title": "Консультант - Аналитик 1С ERP УТ (склад и логистика)",
+"company": "Синтегро Софт",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140446594",
+"date": "2026-12-26T09:13:29+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T10:39:08+00:00",
+"sent": true
+},
+{
+"id": "369d21a89fa49e",
+"title": "Data Analyst",
+"company": "MaxLine",
+"location": "Минск",
+"salary": "",
+"url": "https://hh.ru/vacancy/140607357",
+"date": "2026-12-26T09:12:55+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T10:39:08+00:00",
+"sent": true
+},
+{
 "id": "63b344d59d0678",
 "title": "Продуктовый аналитик eCommerce",
 "company": "",
@@ -215,6 +347,94 @@
 "text": "ROSSKO\nПродуктовый аналитик eCommerce\nот 340 000 ₽ за месяц, до вычета налогов\nОпыт работы: 3–6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо\nЧем предстоит заниматься\nАнализировать путь покупателя от поиска товара до заказа. Самостоятельно находить проблемные участки воронки, определять, каких покупателей он",
 "small": false,
 "found": "2026-12-26T09:41:34+00:00",
+"sent": false
+},
+{
+"id": "0012606c961988",
+"title": "Аналитик",
+"company": "Группа компаний ГУД - ФУД",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140074253",
+"date": "2026-12-26T09:03:30+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T10:39:08+00:00",
+"sent": true
+},
+{
+"id": "ff3e58d9c55b17",
+"title": "Аналитик рынка недвижимости (Research Analyst)",
+"company": "Colliers Kazakhstan",
+"location": "Алматы",
+"salary": "от 300 000 до 400 000 ₸",
+"url": "https://hh.ru/vacancy/140073840",
+"date": "2026-12-26T08:56:59+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T10:39:08+00:00",
+"sent": true
+},
+{
+"id": "eb7e9263ddd289",
+"title": "Кредитный аналитик (крупный корпоративный бизнес)",
+"company": "Банк БелВЭБ",
+"location": "Минск",
+"salary": "",
+"url": "https://hh.ru/vacancy/133960724",
+"date": "2026-12-26T08:56:18+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T10:39:08+00:00",
+"sent": false
+},
+{
+"id": "4c03e91d622e27",
+"title": "Финансовый аналитик",
+"company": "KAZ M-I",
+"location": "Астана",
+"salary": "",
+"url": "https://hh.ru/vacancy/140606321",
+"date": "2026-12-26T08:53:17+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T10:39:08+00:00",
 "sent": false
 },
 {
