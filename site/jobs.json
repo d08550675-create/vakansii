@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T18:11:11+00:00",
+"updated": "2026-12-26T19:17:01+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 7,
+"count": 8,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,27 @@
 }
 },
 "jobs": [
+{
+"id": "0098b902569cb5",
+"title": "Project Manager - Data & Analytics",
+"company": "Metyis AG",
+"location": "Amsterdam, Noord-Holland, Netherlands",
+"salary": "",
+"url": "https://www.arbeitnow.nl/jobs/companies/metyis-ag/project-manager-data-analytics-amsterdam-50820",
+"date": "2026-12-26T18:31:39+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-26T19:17:01+00:00",
+"sent": false
+},
 {
 "id": "b2b9bc56d945a9",
 "title": "Ведущий аналитик по внедрению 1С УХ (бюджетирование)",
