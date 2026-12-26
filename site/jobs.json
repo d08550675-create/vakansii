@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-26T11:38:00+00:00",
+"updated": "2026-12-26T12:50:46+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 713,
+"count": 714,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -129,7 +129,7 @@
 "error": ""
 },
 "@getitrussia": {
-"count": 6,
+"count": 7,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -197,6 +197,314 @@
 },
 "jobs": [
 {
+"id": "d7b1c131a9bcdd",
+"title": "Аналитик транспортной логистики",
+"company": "Ozon fresh",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141054132",
+"date": "2026-12-26T12:44:47+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T12:50:46+00:00",
+"sent": true
+},
+{
+"id": "54b128e9e1136b",
+"title": "Fullstack-аналитик",
+"company": "METRO.Офис",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140456298",
+"date": "2026-12-26T12:40:09+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T12:50:46+00:00",
+"sent": true
+},
+{
+"id": "a12ced763329e9",
+"title": "Аналитик",
+"company": "Фонд Талант и успех",
+"location": "Сочи",
+"salary": "от 90 000 до 90 000 ₽",
+"url": "https://hh.ru/vacancy/132112597",
+"date": "2026-12-26T12:12:09+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T12:50:46+00:00",
+"sent": false
+},
+{
+"id": "05c31fc36fb13a",
+"title": "Ведущий аналитик в сфере образования (социолог)",
+"company": "Фонд Талант и успех",
+"location": "Сочи",
+"salary": "от 130 000 до 130 000 ₽",
+"url": "https://hh.ru/vacancy/133725352",
+"date": "2026-12-26T12:11:46+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T12:50:46+00:00",
+"sent": false
+},
+{
+"id": "4bb3316b06b640",
+"title": "Middle Data Analyst",
+"company": "ATI Projects",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/140084527",
+"date": "2026-12-26T12:07:00+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T12:50:46+00:00",
+"sent": false
+},
+{
+"id": "feaeb046fae29b",
+"title": "Аналитик по товарным запасам и ценообразованию (категорийный менеджер)",
+"company": "Базис",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140619541",
+"date": "2026-12-26T12:05:56+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T12:50:46+00:00",
+"sent": true
+},
+{
+"id": "119058474c2a34",
+"title": "Программист 1С/Аналитик 1С",
+"company": "Стор77",
+"location": "Москва",
+"salary": "от 200 000 ₽",
+"url": "https://hh.ru/vacancy/140454734",
+"date": "2026-12-26T12:05:31+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T12:50:46+00:00",
+"sent": false
+},
+{
+"id": "b1cecaa91317a0",
+"title": "Старший аналитик по планированию остатков",
+"company": "Eurasian Machinery (Евразиан Машинери)",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/140083078",
+"date": "2026-12-26T11:39:34+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T12:50:46+00:00",
+"sent": false
+},
+{
+"id": "7a3b44275e8f1b",
+"title": "Senior Product Analyst / Producer в gamedev команду",
+"company": "Фёст Лэвэл Груп",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140452378",
+"date": "2026-12-26T11:11:28+00:00",
+"source": "hh.ru",
+"roles": [
+"Продуктовый"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T12:50:46+00:00",
+"sent": false
+},
+{
+"id": "0a36a48275b696",
+"title": "Консультант-аналитик 1С",
+"company": "Информационные Технологии Бизнеса",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/140389756",
+"date": "2026-12-26T11:06:12+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T12:50:46+00:00",
+"sent": true
+},
+{
+"id": "74b3c74c6f3a57",
+"title": "Аналитик DWH (Senior)",
+"company": "BORK",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140388486",
+"date": "2026-12-26T10:58:54+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T12:50:46+00:00",
+"sent": false
+},
+{
+"id": "c41117f7c8f1fc",
+"title": "Финансовый менеджер / Финансовый аналитик",
+"company": "Гарантис трейд",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141048403",
+"date": "2026-12-26T10:55:53+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T12:50:46+00:00",
+"sent": true
+},
+{
+"id": "caba6b09e00a6b",
+"title": "Аналитик",
+"company": "Информационные системы и сервисы",
+"location": "Новосибирск",
+"salary": "",
+"url": "https://hh.ru/vacancy/138380746",
+"date": "2026-12-26T10:53:10+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T12:50:46+00:00",
+"sent": true
+},
+{
+"id": "d9030ff94c2c5f",
+"title": "Финансовый аналитик (моделирование)",
+"company": "Ozon fresh",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141048314",
+"date": "2026-12-26T10:52:08+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T12:50:46+00:00",
+"sent": true
+},
+{
 "id": "c4a2a545954500",
 "title": "Аналитик почтовых киберугроз",
 "company": "ПАО «Газпром нефть» ИТ",
@@ -216,6 +524,50 @@
 "small": false,
 "exp": "1–3 года",
 "found": "2026-12-26T11:38:00+00:00",
+"sent": true
+},
+{
+"id": "ea6e308cbe01fc",
+"title": "Аналитик CRM-системы",
+"company": "Winline. IT & TECH",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141048279",
+"date": "2026-12-26T10:51:04+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T12:50:46+00:00",
+"sent": true
+},
+{
+"id": "e6686820eb7192",
+"title": "Аналитик маркетплейсов",
+"company": "ГРИНВИЛЛЬ флористический центр",
+"location": "Новосибирск",
+"salary": "от 80 000 до 150 000 ₽",
+"url": "https://hh.ru/vacancy/141048265",
+"date": "2026-12-26T10:50:41+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T12:50:46+00:00",
 "sent": true
 },
 {
