@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T02:50:39+00:00",
+"updated": "2026-12-26T03:49:14+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -196,6 +196,50 @@
 }
 },
 "jobs": [
+{
+"id": "f19e673689cd74",
+"title": "Финансовый аналитик в телекоммуникационную компанию",
+"company": "ASTEL, АО",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/140363825",
+"date": "2026-12-26T03:36:05+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T03:49:14+00:00",
+"sent": false
+},
+{
+"id": "0f6752679c8443",
+"title": "Финансовый аналитик",
+"company": "ASTEL, АО",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/140363800",
+"date": "2026-12-26T03:34:36+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T03:49:14+00:00",
+"sent": false
+},
 {
 "id": "79eb4dc799c21d",
 "title": "Бизнес-аналитик департамента ИТ",
