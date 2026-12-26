@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T07:57:26+00:00",
+"updated": "2026-12-26T08:47:36+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -21,10 +21,10 @@
 "error": ""
 },
 "Работа России": {
-"count": 0,
-"errors": 1,
+"count": 62,
+"errors": 0,
 "requests": 1,
-"error": "TimeoutError: timed out"
+"error": ""
 },
 "Remotive": {
 "count": 0,
@@ -165,7 +165,7 @@
 "error": ""
 },
 "@zarubezhom_jobs": {
-"count": 1,
+"count": 2,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,49 @@
 }
 },
 "jobs": [
+{
+"id": "2de9df8597c782",
+"title": "Lead Analyst",
+"company": "ГНИВЦ",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139248162",
+"date": "2026-12-26T08:28:03+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T08:47:36+00:00",
+"sent": false
+},
+{
+"id": "dfebcd1d7dfb77",
+"title": "Senior Marketing Analyst",
+"company": "Hyperhug",
+"location": "",
+"salary": "",
+"url": "https://t.me/zarubezhom_jobs/4533",
+"date": "2026-12-26T08:03:30+00:00",
+"source": "@zarubezhom_jobs",
+"roles": [
+"Маркетинг"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": true,
+"text": "Помогают с релокацией на Кипр🔥\nRemote\n5+ лет опыта, SQL, Python\nФаундеры — Сергей Старков, ex Director of Product Development в Acronis, и Савелий Загурский, ex Engineering Manager в Align Technology\nHyperHug — разрабатывают мобильный мультиплеерный survival-шутер Oxide с миллионной аудиторией игроков.\nРазмер команды —",
+"small": false,
+"found": "2026-12-26T08:47:36+00:00",
+"sent": false
+},
 {
 "id": "3de22ffc2f1294",
 "title": "Digital аналитик",
