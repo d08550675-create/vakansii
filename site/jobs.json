@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-26T13:47:54+00:00",
+"updated": "2026-12-26T14:38:32+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 714,
+"count": 711,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -39,7 +39,7 @@
 "error": ""
 },
 "Jobicy": {
-"count": 1,
+"count": 2,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -117,7 +117,7 @@
 "error": ""
 },
 "@jc_it": {
-"count": 1,
+"count": 2,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -197,6 +197,49 @@
 },
 "jobs": [
 {
+"id": "98788198b5c710",
+"title": "Системный аналитик",
+"company": "",
+"location": "",
+"salary": "до 300 000 ₽",
+"url": "https://t.me/jc_it/7608",
+"date": "2026-12-26T14:30:03+00:00",
+"source": "@jc_it",
+"roles": [
+"Системный"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "от 180 000 до 300 000 ₽\nКлируэй Текнолоджис\nКомпания Clearway Integration – команда архитекторов и консультантов, созданная выходцами из Microsoft Consulting Services. Мы создаем программные продукты для управления и мониторинга больших ИТ-инфраструктур. Компания аккредитована в реестре Минциф...\nОткликнуться: https://",
+"small": false,
+"found": "2026-12-26T14:38:32+00:00",
+"sent": false
+},
+{
+"id": "c8421ba2c6f286",
+"title": "Старший продуктовый аналитик, Ozon Работа и взаиморасчёты с контрагентами",
+"company": "Ozon Tech",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/138893489",
+"date": "2026-12-26T14:17:36+00:00",
+"source": "hh.ru",
+"roles": [
+"Продуктовый"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T14:38:32+00:00",
+"sent": false
+},
+{
 "id": "12fc73b19abf35",
 "title": "Бизнес-аналитик 1С",
 "company": "Азбука управления",
@@ -241,6 +284,28 @@
 "sent": true
 },
 {
+"id": "ce4ab4931257a1",
+"title": "Финансовый аналитик (производство)",
+"company": "ТехноСонус",
+"location": "Владимир",
+"salary": "от 100 000 до 100 000 ₽",
+"url": "https://hh.ru/vacancy/140625897",
+"date": "2026-12-26T13:21:26+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T14:38:32+00:00",
+"sent": true
+},
+{
 "id": "ac54891b166fb9",
 "title": "Финансовый аналитик",
 "company": "ТехноСонус",
@@ -260,6 +325,28 @@
 "small": false,
 "exp": "3–6 лет",
 "found": "2026-12-26T13:47:54+00:00",
+"sent": false
+},
+{
+"id": "89118ae950fae2",
+"title": "Финансовый аналитик-менеджер",
+"company": "VB&CO",
+"location": "Кипр",
+"salary": "",
+"url": "https://hh.ru/vacancy/140624678",
+"date": "2026-12-26T13:11:29+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T14:38:32+00:00",
 "sent": false
 },
 {
@@ -285,6 +372,50 @@
 "sent": true
 },
 {
+"id": "c5bfdc0df84eed",
+"title": "Финансовый аналитик",
+"company": "ГК Филанко",
+"location": "Санкт-Петербург",
+"salary": "до 130 000 ₽",
+"url": "https://hh.ru/vacancy/139982773",
+"date": "2026-12-26T13:00:02+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-26T14:38:32+00:00",
+"sent": false
+},
+{
+"id": "694807ebd9e2ab",
+"title": "Аналитик 1С",
+"company": "Макс Кристмас",
+"location": "Севастополь",
+"salary": "",
+"url": "https://hh.ru/vacancy/140623175",
+"date": "2026-12-26T12:58:39+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T14:38:32+00:00",
+"sent": true
+},
+{
 "id": "ae3bc5ac1312ae",
 "title": "BI-аналитик",
 "company": "Иви",
@@ -305,6 +436,28 @@
 "exp": "3–6 лет",
 "found": "2026-12-26T13:47:54+00:00",
 "sent": false
+},
+{
+"id": "49791c88097718",
+"title": "Аналитик 1С (1С:Комплексная автоматизация, 1С:Розница)",
+"company": "КубаньТорг",
+"location": "Краснодар",
+"salary": "от 150 000 ₽",
+"url": "https://hh.ru/vacancy/140264754",
+"date": "2026-12-26T12:48:10+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-26T14:38:32+00:00",
+"sent": true
 },
 {
 "id": "d7b1c131a9bcdd",
@@ -502,6 +655,28 @@
 "small": false,
 "exp": "3–6 лет",
 "found": "2026-12-26T12:50:46+00:00",
+"sent": false
+},
+{
+"id": "e3bf16c2d8eb95",
+"title": "Senior Product Analyst / Data Scientist",
+"company": "Nebius",
+"location": "Europe",
+"salary": "",
+"url": "https://jobicy.com/jobs/171821-senior-product-analyst-data-scientist-2",
+"date": "2026-12-26T11:31:10+00:00",
+"source": "Jobicy",
+"roles": [
+"Продуктовый",
+"Данные"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastruct",
+"small": false,
+"found": "2026-12-26T14:38:32+00:00",
 "sent": false
 },
 {
