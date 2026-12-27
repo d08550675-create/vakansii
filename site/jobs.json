@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T15:38:22+00:00",
+"updated": "2026-12-27T16:41:02+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 705,
+"count": 706,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 18,
+"count": 16,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,49 @@
 }
 },
 "jobs": [
+{
+"id": "f30bd6b1bacd5e",
+"title": "Senior/Staff Evaluation Data Analyst (Agentic Search)",
+"company": "Nebius",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-staff-evaluation-data-analyst-agentic-search-london-431579",
+"date": "2026-12-27T15:55:29+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-27T16:41:02+00:00",
+"sent": false
+},
+{
+"id": "6ba57769050973",
+"title": "1C Системный аналитик",
+"company": "85 Тех",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139942985",
+"date": "2026-12-27T15:42:05+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-27T16:41:02+00:00",
+"sent": false
+},
 {
 "id": "a2ac15361a2512",
 "title": "Старший продуктовый аналитик",
