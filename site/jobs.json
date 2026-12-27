@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T12:53:13+00:00",
+"updated": "2026-12-27T13:49:53+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -129,7 +129,7 @@
 "error": ""
 },
 "@getitrussia": {
-"count": 6,
+"count": 5,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,72 @@
 }
 },
 "jobs": [
+{
+"id": "a2ac15361a2512",
+"title": "Старший продуктовый аналитик",
+"company": "Купер Развитие",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/137047262",
+"date": "2026-12-27T13:23:30+00:00",
+"source": "hh.ru",
+"roles": [
+"Продуктовый"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-27T13:49:53+00:00",
+"sent": false
+},
+{
+"id": "b042e03f5ca343",
+"title": "Ведущий аналитик 1С",
+"company": "Компьютерные Бизнес-Системы",
+"location": "Екатеринбург",
+"salary": "",
+"url": "https://hh.ru/vacancy/139214384",
+"date": "2026-12-27T13:14:37+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-27T13:49:53+00:00",
+"sent": false
+},
+{
+"id": "eb71dcaffe1f58",
+"title": "Аналитик-консультант",
+"company": "ЕПК - Информационные Технологии",
+"location": "Москва",
+"salary": "от 220 000 до 220 000 ₽",
+"url": "https://hh.ru/vacancy/139987451",
+"date": "2026-12-27T12:50:43+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-27T13:49:53+00:00",
+"sent": false
+},
 {
 "id": "c9bc35e3cf7285",
 "title": "Data Analyst / Data Scientist",
