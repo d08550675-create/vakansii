@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T08:48:16+00:00",
+"updated": "2026-12-27T09:42:59+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 706,
+"count": 708,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -159,7 +159,7 @@
 "error": ""
 },
 "@remocate": {
-"count": 3,
+"count": 2,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -260,6 +260,28 @@
 "small": false,
 "exp": "3–6 лет",
 "found": "2026-12-27T08:48:16+00:00",
+"sent": false
+},
+{
+"id": "859eccccbe049c",
+"title": "Финансовый аналитик Ozon fresh",
+"company": "Ozon fresh",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139971292",
+"date": "2026-12-27T07:53:22+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-27T09:42:59+00:00",
 "sent": false
 },
 {
