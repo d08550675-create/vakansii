@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T07:56:12+00:00",
+"updated": "2026-12-27T08:48:16+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 710,
+"count": 706,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -105,7 +105,7 @@
 "error": ""
 },
 "@datajob": {
-"count": 7,
+"count": 8,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -165,7 +165,7 @@
 "error": ""
 },
 "@zarubezhom_jobs": {
-"count": 2,
+"count": 1,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,72 @@
 }
 },
 "jobs": [
+{
+"id": "b3d42f2597fa99",
+"title": "Data analyst (middle)",
+"company": "РЕСО-Гарантия, САО, IT",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141111186",
+"date": "2026-12-27T08:34:56+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-27T08:48:16+00:00",
+"sent": false
+},
+{
+"id": "9ab4fb3b63ad9c",
+"title": "Аналитик отдела по развитию канала интернет-торговли / D-com Business Analyst",
+"company": "Арнест ЮниРусь",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/138916871",
+"date": "2026-12-27T08:33:57+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-27T08:48:16+00:00",
+"sent": true
+},
+{
+"id": "d55737a0910b0c",
+"title": "Инвестиционный аналитик (в строительных девелоперских проектах)",
+"company": "Крупная нефтяная компания",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/137851251",
+"date": "2026-12-27T08:14:05+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-27T08:48:16+00:00",
+"sent": false
+},
 {
 "id": "1860f6c7836747",
 "title": "Ведущий аналитик 1С:Документооборот",
@@ -12948,7 +13014,7 @@
 "Данные"
 ],
 "level": "",
-"remote": false,
+"remote": true,
 "hybrid": false,
 "relocation": false,
 "text": "Компания «Aston» ищет хорошего специалиста на вакансию «Data Analyst». Минск (Беларусь). Полный рабочий день. Требуемые навыки: #SQL, #DWH, #ETL.",
