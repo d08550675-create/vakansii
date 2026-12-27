@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T09:42:59+00:00",
+"updated": "2026-12-27T10:40:07+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 708,
+"count": 706,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 15,
+"count": 18,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,116 @@
 }
 },
 "jobs": [
+{
+"id": "131b7cf9a82ca5",
+"title": "ML-Аналитик / Маркетинговый аналитик",
+"company": "Правила Мебели",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140885662",
+"date": "2026-12-27T09:49:00+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-27T10:40:07+00:00",
+"sent": true
+},
+{
+"id": "a1c2160c4a8035",
+"title": "AI / ML Engineer (Инженер по автоматизации и аналитике)",
+"company": "ФинДозор",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140115658",
+"date": "2026-12-27T09:41:16+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-27T10:40:07+00:00",
+"sent": false
+},
+{
+"id": "7d4f92025f34a1",
+"title": "Ведущий аналитик",
+"company": "Аптеки Плюс",
+"location": "Самара",
+"salary": "от 136 000 до 248 000 ₽",
+"url": "https://hh.ru/vacancy/140483639",
+"date": "2026-12-27T09:17:48+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-27T10:40:07+00:00",
+"sent": false
+},
+{
+"id": "e04e70f9f9b550",
+"title": "Специалист (аналитик)",
+"company": "Сбер Банк",
+"location": "Минск",
+"salary": "",
+"url": "https://hh.ru/vacancy/140296654",
+"date": "2026-12-27T09:08:05+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-27T10:40:07+00:00",
+"sent": true
+},
+{
+"id": "8d6e00aa8948f5",
+"title": "Аналитик отдела контроля качества (качества звонков)",
+"company": "Bitmanager",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140296056",
+"date": "2026-12-27T08:57:21+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-27T10:40:07+00:00",
+"sent": false
+},
 {
 "id": "b3d42f2597fa99",
 "title": "Data analyst (middle)",
