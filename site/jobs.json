@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T02:52:40+00:00",
+"updated": "2026-12-27T03:53:03+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -21,10 +21,10 @@
 "error": ""
 },
 "Работа России": {
-"count": 39,
-"errors": 0,
+"count": 0,
+"errors": 1,
 "requests": 1,
-"error": ""
+"error": "TimeoutError: timed out"
 },
 "Remotive": {
 "count": 0,
@@ -196,6 +196,28 @@
 }
 },
 "jobs": [
+{
+"id": "899e7ee0b52c22",
+"title": "Провизор-аналитик",
+"company": "ГБУЗ СГКБ №1 им. Н.И. Пирогова",
+"location": "Самара",
+"salary": "от 62 000 ₽",
+"url": "https://hh.ru/vacancy/139899282",
+"date": "2026-12-27T03:30:38+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-27T03:53:03+00:00",
+"sent": true
+},
 {
 "id": "1d36a7e96546b4",
 "title": "Data Analyst",
