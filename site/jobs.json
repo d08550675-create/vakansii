@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T18:11:29+00:00",
+"updated": "2026-12-27T19:18:01+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 16,
+"count": 14,
 "errors": 0,
 "requests": 1,
 "error": ""
