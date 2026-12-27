@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T06:56:39+00:00",
+"updated": "2026-12-27T07:56:12+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 711,
+"count": 710,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -153,7 +153,7 @@
 "error": ""
 },
 "@perezvonyu": {
-"count": 7,
+"count": 6,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -189,13 +189,79 @@
 "error": ""
 },
 "@datascienceml_jobs": {
-"count": 4,
+"count": 3,
 "errors": 0,
 "requests": 1,
 "error": ""
 }
 },
 "jobs": [
+{
+"id": "1860f6c7836747",
+"title": "Ведущий аналитик 1С:Документооборот",
+"company": "Корпорация развития Дальнего Востока и Арктики",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139829219",
+"date": "2026-12-27T07:21:35+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-27T07:56:12+00:00",
+"sent": false
+},
+{
+"id": "350dfc1a1c1fa3",
+"title": "Аналитик по беспилотным авиационным системам",
+"company": "АНО Агентство по технологическому развитию",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140476759",
+"date": "2026-12-27T07:13:13+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-27T07:56:12+00:00",
+"sent": false
+},
+{
+"id": "ca3c93924092de",
+"title": "Аналитик в отрасли микроэлектроники",
+"company": "АНО Агентство по технологическому развитию",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140476297",
+"date": "2026-12-27T07:02:12+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-27T07:56:12+00:00",
+"sent": false
+},
 {
 "id": "1a64c66b84001a",
 "title": "Data Analyst",
