@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T05:47:26+00:00",
+"updated": "2026-12-27T06:56:39+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 713,
+"count": 711,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 13,
+"count": 15,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -93,7 +93,7 @@
 "error": ""
 },
 "@jobs_in_it_remoute": {
-"count": 2,
+"count": 1,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,92 @@
 }
 },
 "jobs": [
+{
+"id": "1a64c66b84001a",
+"title": "Data Analyst",
+"company": "Cclfg",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/cclfg/data-analyst-london-332921",
+"date": "2026-12-27T06:55:15+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-27T06:56:39+00:00",
+"sent": false
+},
+{
+"id": "fe76a651152615",
+"title": "[2027 Bachelor's graduates] Analyst (European Competition practice)",
+"company": "charlesriverassociates",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/charlesriverassociates/2027-bachelors-graduates-analyst-european-competition-practice-london-325826",
+"date": "2026-12-27T06:55:14+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-27T06:56:39+00:00",
+"sent": false
+},
+{
+"id": "a925c91d439ef7",
+"title": "Аналитик-логист ВЭД",
+"company": "ГАЛА-ЦЕНТР",
+"location": "Москва",
+"salary": "от 180 000 ₽",
+"url": "https://hh.ru/vacancy/140473338",
+"date": "2026-12-27T06:03:23+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-27T06:56:39+00:00",
+"sent": false
+},
+{
+"id": "ac9fb441dd9a7d",
+"title": "Руководитель группы аналитики отдела корпоративных продаж",
+"company": "ТЕНЕТ РУС",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140472779",
+"date": "2026-12-27T05:54:29+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-27T06:56:39+00:00",
+"sent": false
+},
 {
 "id": "6f172ec5f7ecb1",
 "title": "Ведущий аналитик по радиационным рискам",
