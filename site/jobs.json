@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T03:53:03+00:00",
+"updated": "2026-12-27T04:53:49+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 9,
+"count": 13,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -197,6 +197,28 @@
 },
 "jobs": [
 {
+"id": "6e756a8aab75fa",
+"title": "Проектный менеджер / бизнес-аналитик (внедрение TOS)",
+"company": "Частная компания Global DTC Kazakhstan",
+"location": "Актау",
+"salary": "от 700 000 ₸",
+"url": "https://hh.ru/vacancy/141110838",
+"date": "2026-12-27T04:48:51+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-27T04:53:49+00:00",
+"sent": false
+},
+{
 "id": "899e7ee0b52c22",
 "title": "Провизор-аналитик",
 "company": "ГБУЗ СГКБ №1 им. Н.И. Пирогова",
@@ -217,6 +239,90 @@
 "exp": "1–3 года",
 "found": "2026-12-27T03:53:03+00:00",
 "sent": true
+},
+{
+"id": "a2f1456876ab4a",
+"title": "Trading Analytics Developer, Quantitative Trading",
+"company": "Crypto.com",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/cryptocom/trading-analytics-developer-quantitative-trading-london-392843",
+"date": "2026-12-27T03:27:35+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-27T04:53:49+00:00",
+"sent": false
+},
+{
+"id": "c199651fd27d49",
+"title": "BI Engineer",
+"company": "Jobgether",
+"location": "France",
+"salary": "",
+"url": "https://www.arbeitnow.fr/jobs/companies/jobgether/bi-engineer-france-31343",
+"date": "2026-12-27T03:27:35+00:00",
+"source": "Arbeitnow",
+"roles": [
+"BI"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-27T04:53:49+00:00",
+"sent": false
+},
+{
+"id": "1fb5003edcbc9d",
+"title": "Market Data Analyst - Dry Bulk",
+"company": "Kpler",
+"location": "United Kingdom",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/kpler/market-data-analyst-dry-bulk-united-kingdom-203562",
+"date": "2026-12-27T03:27:34+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-27T04:53:49+00:00",
+"sent": false
+},
+{
+"id": "07c61ef5d6fbf5",
+"title": "Senior KDB+ Specialist – Fixed Income Algo Trading & Analytics",
+"company": "MARGO",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/margo/senior-kdb-specialist-fixed-income-algo-trading-analytics-london-126639",
+"date": "2026-12-27T03:27:34+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-27T04:53:49+00:00",
+"sent": false
 },
 {
 "id": "1d36a7e96546b4",
