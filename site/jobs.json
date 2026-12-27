@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T13:49:53+00:00",
+"updated": "2026-12-27T14:40:08+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 702,
+"count": 705,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -216,6 +216,28 @@
 "small": false,
 "exp": "3–6 лет",
 "found": "2026-12-27T13:49:53+00:00",
+"sent": false
+},
+{
+"id": "132175e9cd42cf",
+"title": "Аналитик 1С",
+"company": "АМГ Бизнес Решения",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140503438",
+"date": "2026-12-27T13:17:17+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-27T14:40:08+00:00",
 "sent": false
 },
 {
