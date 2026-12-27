@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T10:40:07+00:00",
+"updated": "2026-12-27T11:44:48+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 706,
+"count": 701,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -196,6 +196,94 @@
 }
 },
 "jobs": [
+{
+"id": "dc1da7826fd7f2",
+"title": "Контентный дата-аналитик внешних данных",
+"company": "Иви",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/138785502",
+"date": "2026-12-27T11:36:14+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-27T11:44:48+00:00",
+"sent": true
+},
+{
+"id": "6674772dd569c5",
+"title": "Старший продуктовый аналитик",
+"company": "Иви",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/137535702",
+"date": "2026-12-27T11:36:14+00:00",
+"source": "hh.ru",
+"roles": [
+"Продуктовый"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-27T11:44:48+00:00",
+"sent": false
+},
+{
+"id": "b81aca5eecac8a",
+"title": "Руководитель аналитики Discovery",
+"company": "Иви",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139308176",
+"date": "2026-12-27T11:36:14+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-27T11:44:48+00:00",
+"sent": false
+},
+{
+"id": "0f595d36cf8d8d",
+"title": "HR-аналитик (C&B)",
+"company": "Winline. Бэк-офис",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140485862",
+"date": "2026-12-27T09:55:52+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-27T11:44:48+00:00",
+"sent": false
+},
 {
 "id": "131b7cf9a82ca5",
 "title": "ML-Аналитик / Маркетинговый аналитик",
@@ -458,6 +546,27 @@
 "small": false,
 "exp": "3–6 лет",
 "found": "2026-12-27T07:56:12+00:00",
+"sent": false
+},
+{
+"id": "1c858facec8f4e",
+"title": "Bilingual Content Analyst - Fully Remote | Upto $20/hr Part-time",
+"company": "Mercor",
+"location": "106 стран, включая RS",
+"salary": "15–20 USD",
+"url": "https://himalayas.app/companies/mercor/jobs/bilingual-content-analyst-fully-remote-upto-20-hr-part-time",
+"date": "2026-12-27T06:56:46+00:00",
+"source": "Himalayas",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+"small": false,
+"found": "2026-12-27T11:44:48+00:00",
 "sent": false
 },
 {
