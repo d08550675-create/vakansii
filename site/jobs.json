@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T22:18:04+00:00",
+"updated": "2026-12-28T23:21:47+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 165,
+"count": 166,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -196,6 +196,27 @@
 }
 },
 "jobs": [
+{
+"id": "4b17c5d71a5a3c",
+"title": "e-Builder Analyst - APAC",
+"company": "Avicado",
+"location": "202 стран, включая RU",
+"salary": "",
+"url": "https://himalayas.app/companies/avicado/jobs/e-builder-analyst-apac",
+"date": "2026-12-28T21:08:20+00:00",
+"source": "Himalayas",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Transforming The Way Construction Owners Use Technology & Data If you like technology, solving problems, working with a dynamic team in a fast-paced environment, and providing excellent customer service, this is the position for you!",
+"small": false,
+"found": "2026-12-28T23:21:47+00:00",
+"sent": false
+},
 {
 "id": "521325b00c3da4",
 "title": "Аналитик данных (Senior)",
