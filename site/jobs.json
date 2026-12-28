@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T09:04:59+00:00",
+"updated": "2026-12-28T10:07:10+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 694,
+"count": 691,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 13,
+"count": 14,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,290 @@
 }
 },
 "jobs": [
+{
+"id": "eae8d5d56d1603",
+"title": "Senior Marketing Analyst",
+"company": "Фоксфорд",
+"location": "",
+"salary": "",
+"url": "https://t.me/perezvonyu/9516",
+"date": "2026-12-28T10:00:31+00:00",
+"source": "@perezvonyu",
+"roles": [
+"Маркетинг"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Что предстоит делать:\nработать с гипотезами маркетинга, разбирать входящие идеи и вопросы, предлагать способы их проверки, самостоятельно формулировать эксперименты и доводить гипотезы до проведения A/B-тестов, когда это целесообразно;\nразвивать модели маркетинговой атрибуции. Одна из первых больших задач — перенять су",
+"small": false,
+"found": "2026-12-28T10:07:10+00:00",
+"sent": false
+},
+{
+"id": "e37fcbf3bc63e4",
+"title": "Аналитик данных",
+"company": "Четыре Лапы",
+"location": "Жуковский (Московская область)",
+"salary": "",
+"url": "https://hh.ru/vacancy/141125590",
+"date": "2026-12-28T10:00:19+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T10:07:10+00:00",
+"sent": true
+},
+{
+"id": "116e7146e8f5bf",
+"title": "Staff Data Analyst",
+"company": "Graphcore",
+"location": "Bristol",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/staff-data-analyst-bristol-161225",
+"date": "2026-12-28T09:55:26+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": true,
+"text": "",
+"small": false,
+"found": "2026-12-28T10:07:10+00:00",
+"sent": false
+},
+{
+"id": "92ed4295f53834",
+"title": "Системный аналитик (911)",
+"company": "Сбер. IT",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141125347",
+"date": "2026-12-28T09:51:50+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T10:07:10+00:00",
+"sent": false
+},
+{
+"id": "ce6a9d9520272b",
+"title": "Системный аналитик (Senior System Analyst)",
+"company": "Ассоциация волонтерских центров, некоммерческих организаций и институтов обществ",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141125246",
+"date": "2026-12-28T09:48:23+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T10:07:10+00:00",
+"sent": false
+},
+{
+"id": "6f3773efbbecd9",
+"title": "Аналитик по антифроду",
+"company": "Ozon Офис и Коммерция",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141125218",
+"date": "2026-12-28T09:47:15+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T10:07:10+00:00",
+"sent": false
+},
+{
+"id": "277215abce4c0e",
+"title": "Senior Product Analyst",
+"company": "Zilch",
+"location": "Zilch UK",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/zilch/senior-product-analyst-london-205377",
+"date": "2026-12-28T09:40:11+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Продуктовый"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-28T10:07:10+00:00",
+"sent": false
+},
+{
+"id": "67732e62755b42",
+"title": "Business Analyst",
+"company": "Aston",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/141125016",
+"date": "2026-12-28T09:37:52+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T10:07:10+00:00",
+"sent": false
+},
+{
+"id": "778c39527f2bd5",
+"title": "BI-аналитик (Senior), корпоративные данные",
+"company": "SkillStaff",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141124920",
+"date": "2026-12-28T09:35:38+00:00",
+"source": "hh.ru",
+"roles": [
+"BI",
+"Данные"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T10:07:10+00:00",
+"sent": false
+},
+{
+"id": "dd7aca985cca41",
+"title": "Аналитик продаж",
+"company": "Акваарт",
+"location": "Санкт-Петербург",
+"salary": "от 150 000 ₽",
+"url": "https://hh.ru/vacancy/140157114",
+"date": "2026-12-28T09:15:29+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T10:07:10+00:00",
+"sent": true
+},
+{
+"id": "af905db42dd7bb",
+"title": "Системный аналитик (программа лояльности банка)",
+"company": "Лига Цифровой Экономики",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141124210",
+"date": "2026-12-28T09:07:46+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T10:07:10+00:00",
+"sent": false
+},
+{
+"id": "9633cf73013d1b",
+"title": "Бизнес-аналитик 1С",
+"company": "Интертоп Центральная Азия ,ТМ (INTERTOP)",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/140059507",
+"date": "2026-12-28T09:06:02+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T10:07:10+00:00",
+"sent": false
+},
+{
+"id": "2dd517ebe6e2e7",
+"title": "Аналитик информационных систем (1С)",
+"company": "ДСК АВТОБАН",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141124173",
+"date": "2026-12-28T09:05:59+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T10:07:10+00:00",
+"sent": false
+},
 {
 "id": "13a610c85b28bc",
 "title": "Middle Data Analyst (SQL, Python)",
@@ -30616,6 +30900,28 @@
 "exp": "1–3 года",
 "found": "2026-12-23T15:23:08+00:00",
 "sent": true
+},
+{
+"id": "1dddfc72916cb9",
+"title": "Системный аналитик (Middle+)",
+"company": "ПЛЕЙСДЕВ",
+"location": "Москва",
+"salary": "от 150 000 ₽",
+"url": "https://hh.ru/vacancy/140143344",
+"date": "2026-12-04T07:04:07+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T10:07:10+00:00",
+"sent": false
 },
 {
 "id": "62f488bf19bc64",
