@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T23:09:08+00:00",
+"updated": "2026-12-28T00:09:01+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -196,6 +196,28 @@
 }
 },
 "jobs": [
+{
+"id": "fb9b052ff0d58d",
+"title": "Аналитик DWH (middle)",
+"company": "Даталоад Ит",
+"location": "Воронеж",
+"salary": "от 150 000 до 300 000 ₽",
+"url": "https://hh.ru/vacancy/141115723",
+"date": "2026-12-28T00:04:28+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T00:09:01+00:00",
+"sent": false
+},
 {
 "id": "f30bd6b1bacd5e",
 "title": "Senior/Staff Evaluation Data Analyst (Agentic Search)",
