@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T08:02:03+00:00",
+"updated": "2026-12-28T09:04:59+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 695,
+"count": 694,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -123,7 +123,7 @@
 "error": ""
 },
 "@foranalysts": {
-"count": 14,
+"count": 13,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,270 @@
 }
 },
 "jobs": [
+{
+"id": "13a610c85b28bc",
+"title": "Middle Data Analyst (SQL, Python)",
+"company": "Adviva",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141124028",
+"date": "2026-12-28T09:02:42+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T09:04:59+00:00",
+"sent": false
+},
+{
+"id": "1d6e7222450f4d",
+"title": "Senior sуstem analyst",
+"company": "Банк ПСБ, ИТ",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141123996",
+"date": "2026-12-28T09:01:31+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T09:04:59+00:00",
+"sent": false
+},
+{
+"id": "d94be3b01ecdbb",
+"title": "Системный аналитик (гибрид МСК)",
+"company": "Aston",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141123760",
+"date": "2026-12-28T08:53:22+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": true,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T09:04:59+00:00",
+"sent": false
+},
+{
+"id": "3cfc38e0f658e4",
+"title": "Маркетинговый аналитик",
+"company": "ВсеИнструменты.ру",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/138962627",
+"date": "2026-12-28T08:43:55+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T09:04:59+00:00",
+"sent": true
+},
+{
+"id": "45ce310d00afc4",
+"title": "Аналитик-консультант 1С",
+"company": "Alti",
+"location": "Химки (Московская область)",
+"salary": "",
+"url": "https://hh.ru/vacancy/139082496",
+"date": "2026-12-28T08:36:36+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T09:04:59+00:00",
+"sent": false
+},
+{
+"id": "9d099e25e48406",
+"title": "Аналитик бизнес-процессов",
+"company": "Моторика",
+"location": "Москва",
+"salary": "от 210 000 ₽",
+"url": "https://hh.ru/vacancy/141123238",
+"date": "2026-12-28T08:35:22+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T09:04:59+00:00",
+"sent": true
+},
+{
+"id": "8a42c339034d2a",
+"title": "Бизнес - аналитик / разработчик финансовый департамент банка",
+"company": "ББР Банк",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141123185",
+"date": "2026-12-28T08:32:12+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T09:04:59+00:00",
+"sent": false
+},
+{
+"id": "a79da8075eff21",
+"title": "Главный CRM-аналитик",
+"company": "2ГИС.Бизнес и управление",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/141122962",
+"date": "2026-12-28T08:24:55+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T09:04:59+00:00",
+"sent": false
+},
+{
+"id": "bb87a047d1a30e",
+"title": "Аналитик данных",
+"company": "Национальный межбанковский процессинговый центр",
+"location": "Ташкент",
+"salary": "",
+"url": "https://hh.ru/vacancy/141122751",
+"date": "2026-12-28T08:16:44+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T09:04:59+00:00",
+"sent": true
+},
+{
+"id": "2e610e9202a280",
+"title": "Исполнительный директор по финансовой аналитике (индустрия развлечений)",
+"company": "Сбер. Agile",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141122694",
+"date": "2026-12-28T08:14:40+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T09:04:59+00:00",
+"sent": false
+},
+{
+"id": "4bdda38cfd0eec",
+"title": "Маркетолог-аналитик (старший аналитик Департамента аналитики, привлечения и продвижения)",
+"company": "Фонд развития предпринимательства Челябинской области - Центр Мой бизнес",
+"location": "Челябинск",
+"salary": "от 50 000 до 70 000 ₽",
+"url": "https://hh.ru/vacancy/141122532",
+"date": "2026-12-28T08:07:39+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T09:04:59+00:00",
+"sent": false
+},
+{
+"id": "321d30db5dfe03",
+"title": "Системный аналитик / руководитель IT-проектов",
+"company": "Ovva",
+"location": "Чебоксары",
+"salary": "",
+"url": "https://hh.ru/vacancy/141122438",
+"date": "2026-12-28T08:04:54+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T09:04:59+00:00",
+"sent": false
+},
 {
 "id": "76b5c5e3b2c831",
 "title": "Маркетолог-аналитик",
@@ -1313,6 +1577,28 @@
 "small": false,
 "exp": "3–6 лет",
 "found": "2026-12-27T12:53:13+00:00",
+"sent": false
+},
+{
+"id": "c4fe4f5bd14e87",
+"title": "Продуктовый аналитик",
+"company": "Eqvanta",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140492504",
+"date": "2026-12-27T12:01:09+00:00",
+"source": "hh.ru",
+"roles": [
+"Продуктовый"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T09:04:59+00:00",
 "sent": false
 },
 {
