@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T06:31:32+00:00",
+"updated": "2026-12-28T08:02:03+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 701,
+"count": 695,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -93,7 +93,7 @@
 "error": ""
 },
 "@jobs_in_it_remoute": {
-"count": 1,
+"count": 0,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -129,7 +129,7 @@
 "error": ""
 },
 "@getitrussia": {
-"count": 5,
+"count": 6,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -171,7 +171,7 @@
 "error": ""
 },
 "@it_vakansii_jobs": {
-"count": 0,
+"count": 1,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,467 @@
 }
 },
 "jobs": [
+{
+"id": "76b5c5e3b2c831",
+"title": "Маркетолог-аналитик",
+"company": "Сима-ленд",
+"location": "Екатеринбург",
+"salary": "от 60 000 до 120 000 ₽",
+"url": "https://hh.ru/vacancy/141122246",
+"date": "2026-12-28T07:58:12+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": true
+},
+{
+"id": "0286adcadc475c",
+"title": "Кредитный аналитик (кредитный анализ - банковские гарантии, экспресс)",
+"company": "Держава , АКБ",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141122174",
+"date": "2026-12-28T07:55:27+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": true
+},
+{
+"id": "124b3338cd4f35",
+"title": "Аналитик стоимости строительства",
+"company": "ГК Содружество, Офис",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141122040",
+"date": "2026-12-28T07:51:09+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": false
+},
+{
+"id": "8129a97c2aec92",
+"title": "Системный аналитик по банковским интеграциям (Middle+/Senior)",
+"company": "ВБЦ",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141121986",
+"date": "2026-12-28T07:49:00+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": false
+},
+{
+"id": "41f26fe7102bf6",
+"title": "Аналитик 1С",
+"company": "Группа компаний ЗТИ",
+"location": "Нахабино (Московская область)",
+"salary": "от 190 000 ₽",
+"url": "https://hh.ru/vacancy/141121977",
+"date": "2026-12-28T07:48:29+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": true
+},
+{
+"id": "7da8d512330d8c",
+"title": "HR-аналитик",
+"company": "STONE",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140113141",
+"date": "2026-12-28T07:41:05+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": false
+},
+{
+"id": "e80c7d1b6fc2d5",
+"title": "Senior Product Analyst",
+"company": "JoomPro в Joom",
+"location": "",
+"salary": "",
+"url": "https://t.me/evacuatejobs/7061",
+"date": "2026-12-28T07:38:04+00:00",
+"source": "@remocate",
+"roles": [
+"Продуктовый"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": true,
+"text": "Помогают с релокацией (Португалия).\nПри отклике укажите, что нашли вакансию на Remocate.",
+"small": false,
+"found": "2026-12-28T08:02:03+00:00",
+"sent": false
+},
+{
+"id": "555c65c21e3fe8",
+"title": "Консультант-аналитик 1С:ЗКГУ",
+"company": "Авангард+",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141121468",
+"date": "2026-12-28T07:35:58+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": false
+},
+{
+"id": "2cfbe6851d5e9e",
+"title": "Аналитик",
+"company": "Ренессанс Банк, Москва",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141121445",
+"date": "2026-12-28T07:34:48+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": true
+},
+{
+"id": "567d4560446772",
+"title": "Аналитик VPM информационной безопасности (vulnerability & patch managment)",
+"company": "Совкомбанк Технологии",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/139543237",
+"date": "2026-12-28T07:31:17+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": true
+},
+{
+"id": "8a7d7fd902ac46",
+"title": "Аналитик данных",
+"company": "КИНГПРО",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141121313",
+"date": "2026-12-28T07:29:09+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": false
+},
+{
+"id": "f573241473ddaa",
+"title": "Аналитик процессов в Департамент развития экосистемы",
+"company": "Росагролизинг",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141121212",
+"date": "2026-12-28T07:25:04+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": false
+},
+{
+"id": "217e4493ad30b6",
+"title": "Аналитик ассортимента, продаж и товарных запасов",
+"company": "LEFORM",
+"location": "Москва",
+"salary": "от 120 000 до 120 000 ₽",
+"url": "https://hh.ru/vacancy/139457974",
+"date": "2026-12-28T07:21:37+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": false
+},
+{
+"id": "56874fcf7b16df",
+"title": "Системный аналитик (офис)",
+"company": "СК ГОРОД",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/141120998",
+"date": "2026-12-28T07:17:12+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": false
+},
+{
+"id": "efa29ddef88996",
+"title": "Аналитик товарных запасов",
+"company": "Гидро-система",
+"location": "Владимир",
+"salary": "от 80 000 ₽",
+"url": "https://hh.ru/vacancy/137978780",
+"date": "2026-12-28T07:06:43+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": true
+},
+{
+"id": "583c91da03e258",
+"title": "Системный аналитик",
+"company": "COSCOM ТМ Ucell",
+"location": "Ташкент",
+"salary": "",
+"url": "https://hh.ru/vacancy/141120637",
+"date": "2026-12-28T07:06:26+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": false
+},
+{
+"id": "96b3ece1c4fea9",
+"title": "Аналитика",
+"company": "",
+"location": "",
+"salary": "",
+"url": "https://t.me/it_vakansii_jobs/3329",
+"date": "2026-12-28T07:03:16+00:00",
+"source": "@it_vakansii_jobs",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": true,
+"text": "Аналитика\nSenior Business Analyst / Product Manager\nРелокация в Мексику 🇲🇽\nPlata, финтех-платформа в Мексике, ищет сильного бизнес-аналитика с перспективой вырасти в продакта: реферальная программа банка.\nПредстоит развивать программу «Приведи друга» — один из главных каналов, через который банк находит клиентов. Будет",
+"small": false,
+"found": "2026-12-28T08:02:03+00:00",
+"sent": false
+},
+{
+"id": "046f4b10a84107",
+"title": "Бизнес-аналитик 1С",
+"company": "Атлас Трейлер",
+"location": "Тольятти",
+"salary": "",
+"url": "https://hh.ru/vacancy/141120431",
+"date": "2026-12-28T07:02:09+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": false
+},
+{
+"id": "9bcd685299fbf6",
+"title": "Бизнес-аналитик Управления CVM (Маркетинг)",
+"company": "Alatau City Bank",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/141119789",
+"date": "2026-12-28T06:40:32+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес",
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": true
+},
+{
+"id": "2158d563a81909",
+"title": "Аналитик 1С:ERP / Консультант 1С (Оперативный контур)",
+"company": "Odyssey Consulting Group",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141119720",
+"date": "2026-12-28T06:38:37+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": true
+},
+{
+"id": "fd961001db6da5",
+"title": "Аналитик - программист 1С ЕРП",
+"company": "ТехноСтудия Профиль",
+"location": "Ижевск",
+"salary": "",
+"url": "https://hh.ru/vacancy/141119422",
+"date": "2026-12-28T06:32:00+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T08:02:03+00:00",
+"sent": true
+},
 {
 "id": "08bd2a3b0092e3",
 "title": "Специалист по коммерческим расчетам (кредит-ноты, бонусы, ретро-бонусы) / Аналитик по взаиморасчетам",
@@ -546,6 +1007,27 @@
 "small": false,
 "exp": "от 6 лет",
 "found": "2026-12-28T05:12:45+00:00",
+"sent": false
+},
+{
+"id": "88975cefb23461",
+"title": "Workforce Management - Real Time Analyst",
+"company": "Clipboard",
+"location": "APAC",
+"salary": "",
+"url": "https://jobicy.com/jobs/172367-workforce-management-real-time-analyst-4",
+"date": "2026-12-28T03:55:34+00:00",
+"source": "Jobicy",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "About Clipboard Our mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals with the workplaces that need amazing workers. This enables hundreds of thousands of people to achieve financial stability for themselves and their families while",
+"small": false,
+"found": "2026-12-28T08:02:03+00:00",
 "sent": false
 },
 {
@@ -27657,6 +28139,28 @@
 "small": false,
 "exp": "3–6 лет",
 "found": "2026-12-23T15:23:08+00:00",
+"sent": false
+},
+{
+"id": "a231d557b00cae",
+"title": "BI Middle Engineer",
+"company": "Itransition",
+"location": "Ташкент",
+"salary": "",
+"url": "https://hh.ru/vacancy/140462224",
+"date": "2026-12-14T15:04:56+00:00",
+"source": "hh.ru",
+"roles": [
+"BI"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T08:02:03+00:00",
 "sent": false
 },
 {
