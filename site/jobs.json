@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T00:09:01+00:00",
+"updated": "2026-12-28T01:49:44+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -216,6 +216,28 @@
 "small": false,
 "exp": "3–6 лет",
 "found": "2026-12-28T00:09:01+00:00",
+"sent": false
+},
+{
+"id": "f1ebddb20559f2",
+"title": "JR-217927 Data Business Analyst Lead",
+"company": "Customertimes",
+"location": "18 стран, включая RS",
+"salary": "",
+"url": "https://himalayas.app/companies/customertimes/jobs/jr-217927-data-business-analyst-lead",
+"date": "2026-12-27T19:30:49+00:00",
+"source": "Himalayas",
+"roles": [
+"Бизнес",
+"Данные"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Hello, our name is Customertimes, but you can call us CT.",
+"small": false,
+"found": "2026-12-28T01:49:44+00:00",
 "sent": false
 },
 {
