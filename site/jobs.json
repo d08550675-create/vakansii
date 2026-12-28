@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T03:59:19+00:00",
+"updated": "2026-12-28T05:12:45+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 703,
+"count": 704,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -196,6 +196,182 @@
 }
 },
 "jobs": [
+{
+"id": "e0cb43d846185c",
+"title": "Менеджер по работе по бренд аналитике",
+"company": "QQQ - Qazaqstan Qamqor Qyzmet",
+"location": "Алматы",
+"salary": "от 300 000 до 400 000 ₸",
+"url": "https://hh.ru/vacancy/140266574",
+"date": "2026-12-28T05:09:32+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T05:12:45+00:00",
+"sent": true
+},
+{
+"id": "0d4abef391f837",
+"title": "Senior Data Analyst in Technology group",
+"company": "ООО «KPMG AUDIT»",
+"location": "Ташкент",
+"salary": "",
+"url": "https://hh.ru/vacancy/141117619",
+"date": "2026-12-28T05:05:24+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-28T05:12:45+00:00",
+"sent": false
+},
+{
+"id": "b2dad7e533c081",
+"title": "Финансовый аналитик / Financial Analyst",
+"company": "ЗападТрансКаз",
+"location": "Минск",
+"salary": "",
+"url": "https://hh.ru/vacancy/141117481",
+"date": "2026-12-28T04:56:34+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T05:12:45+00:00",
+"sent": false
+},
+{
+"id": "7f3b89ad574bae",
+"title": "Аналитик отдела труда и заработной платы",
+"company": "Авто-Траст",
+"location": "Екатеринбург",
+"salary": "",
+"url": "https://hh.ru/vacancy/141117420",
+"date": "2026-12-28T04:52:07+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T05:12:45+00:00",
+"sent": true
+},
+{
+"id": "205b9149afacea",
+"title": "Системный аналитик 1С (офис)",
+"company": "ПивКо",
+"location": "Екатеринбург",
+"salary": "от 140 000 ₽",
+"url": "https://hh.ru/vacancy/133397162",
+"date": "2026-12-28T04:44:20+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T05:12:45+00:00",
+"sent": true
+},
+{
+"id": "dadf540ac1948e",
+"title": "Ассистент аналитика",
+"company": "ANP",
+"location": "Алматы",
+"salary": "от 300 000 ₸",
+"url": "https://hh.ru/vacancy/141117328",
+"date": "2026-12-28T04:41:19+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T05:12:45+00:00",
+"sent": true
+},
+{
+"id": "d685c6a1ab82ec",
+"title": "Логист-аналитик",
+"company": "Апрайт",
+"location": "Екатеринбург",
+"salary": "",
+"url": "https://hh.ru/vacancy/140182474",
+"date": "2026-12-28T04:34:10+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-28T05:12:45+00:00",
+"sent": true
+},
+{
+"id": "a13192480f8cba",
+"title": "Аналитик-консультант 1С ЗУП",
+"company": "ИТ-Элемент29",
+"location": "Верхняя Пышма",
+"salary": "",
+"url": "https://hh.ru/vacancy/140286226",
+"date": "2026-12-28T04:26:27+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-28T05:12:45+00:00",
+"sent": false
+},
 {
 "id": "728c0044870f79",
 "title": "Руководитель отдела кадрового делопроизводства и аналитики",
