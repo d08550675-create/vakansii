@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T18:20:03+00:00",
+"updated": "2026-12-28T19:28:16+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 13,
+"count": 12,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,28 @@
 }
 },
 "jobs": [
+{
+"id": "521325b00c3da4",
+"title": "Аналитик данных (Senior)",
+"company": "RedLab",
+"location": "Москва",
+"salary": "от 320 000 до 370 000 ₽",
+"url": "https://hh.ru/vacancy/140016249",
+"date": "2026-12-28T18:48:09+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T19:28:16+00:00",
+"sent": false
+},
 {
 "id": "2c06a5e43a1bbd",
 "title": "Операционный менеджер Wildberries / Специалист по автоматизации и аналитике",
