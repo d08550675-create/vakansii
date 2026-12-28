@@ -1,15 +1,15 @@
 {
-"updated": "2026-12-28T10:07:10+00:00",
+"updated": "2026-12-28T11:02:02+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 691,
+"count": 689,
 "errors": 0,
 "requests": 54,
 "error": ""
 },
 "Хабр Карьера": {
-"count": 82,
+"count": 83,
 "errors": 0,
 "requests": 3,
 "error": ""
@@ -183,7 +183,7 @@
 "error": ""
 },
 "@habr_career": {
-"count": 1,
+"count": 2,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,312 @@
 }
 },
 "jobs": [
+{
+"id": "8fe0b9f84746a0",
+"title": "Бизнес-аналитик",
+"company": "Группа компаний VR",
+"location": "Москва",
+"salary": "от 200 000 до 250 000 ₽",
+"url": "https://hh.ru/vacancy/140039011",
+"date": "2026-12-28T10:58:11+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T11:02:02+00:00",
+"sent": false
+},
+{
+"id": "140ec49e7b4c55",
+"title": "Системный аналитик (АСУТП)",
+"company": "Модульные Системы Торнадо",
+"location": "Новосибирск",
+"salary": "",
+"url": "https://hh.ru/vacancy/141127058",
+"date": "2026-12-28T10:55:23+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T11:02:02+00:00",
+"sent": false
+},
+{
+"id": "d773bc5028fea4",
+"title": "Бизнес-аналитик",
+"company": "Цифровые привычки",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141126880",
+"date": "2026-12-28T10:47:35+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T11:02:02+00:00",
+"sent": false
+},
+{
+"id": "241d1d7099cde1",
+"title": "Бизнес-аналитик (Цифровые валюты, Web3)",
+"company": "Альфа-Банк. Центральный офис",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141126553",
+"date": "2026-12-28T10:36:06+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T11:02:02+00:00",
+"sent": false
+},
+{
+"id": "78c842140bec7a",
+"title": "Аналитик 1С / Бизнес-аналитик 1С / Аналитик-консультант 1С",
+"company": "ТриТон Трейд",
+"location": "Казань",
+"salary": "",
+"url": "https://hh.ru/vacancy/141126457",
+"date": "2026-12-28T10:32:13+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T11:02:02+00:00",
+"sent": false
+},
+{
+"id": "843b370feabf92",
+"title": "Финансовый аналитик (строительство)",
+"company": "АГР",
+"location": "Видное (Московская область)",
+"salary": "",
+"url": "https://hh.ru/vacancy/141126452",
+"date": "2026-12-28T10:32:01+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T11:02:02+00:00",
+"sent": false
+},
+{
+"id": "541906d395ad29",
+"title": "HR-аналитик",
+"company": "Home Credit Bank (ДБ АО «ForteBank»)",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/141126306",
+"date": "2026-12-28T10:25:04+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T11:02:02+00:00",
+"sent": false
+},
+{
+"id": "045980f781cf97",
+"title": "Продуктовый аналитик (CJM Купер)",
+"company": "Ecom.tech",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141126265",
+"date": "2026-12-28T10:23:25+00:00",
+"source": "hh.ru",
+"roles": [
+"Продуктовый"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T11:02:02+00:00",
+"sent": false
+},
+{
+"id": "1027400fe92851",
+"title": "Вакансии для аналитиков",
+"company": "",
+"location": "",
+"salary": "",
+"url": "https://t.me/habr_career/76652",
+"date": "2026-12-28T10:14:11+00:00",
+"source": "@habr_career",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Бизнес-аналитик (Кампейн менеджер) в Globus. Москва.\nПродуктовый аналитик в RWB. Москва.\nData analyst в Top Selection. Можно удаленно. 265 000 — 280 000 ₽.\nСистемный аналитик (вклады, накопительные счета) в Лигу Цифровой Экономики. Москва.\nАналитик AI/ML в группу Rubytech. Москва.\nБольше вакансий\n#analytics",
+"small": false,
+"found": "2026-12-28T11:02:02+00:00",
+"sent": false
+},
+{
+"id": "768819f76fc301",
+"title": "Vulnerability Management Аналитик (управление уязвимостями)",
+"company": "Сбер2В",
+"location": "Москва",
+"salary": "",
+"url": "https://career.habr.com/vacancies/1000171182",
+"date": "2026-12-28T10:13:38+00:00",
+"source": "Хабр Карьера",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "Компания «Сбер2В» ищет хорошего специалиста на вакансию «Vulnerability Management Аналитик (управление уязвимостями)». Москва (Россия). Полный рабочий день. Требуемые навыки: #Информационнаябезопасность.",
+"small": false,
+"found": "2026-12-28T11:02:02+00:00",
+"sent": false
+},
+{
+"id": "e293bf3c90c1ca",
+"title": "Системный аналитик / Systems Analyst (middle)",
+"company": "Maxima.tech",
+"location": "Казань",
+"salary": "",
+"url": "https://hh.ru/vacancy/141126034",
+"date": "2026-12-28T10:13:30+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T11:02:02+00:00",
+"sent": false
+},
+{
+"id": "58e44a65b085ae",
+"title": "Аналитик 1С ERP УХ",
+"company": "Авиационный Комплекс им. С.В. Ильюшина (АО ИЛ)",
+"location": "Воронеж",
+"salary": "",
+"url": "https://hh.ru/vacancy/137394782",
+"date": "2026-12-28T10:09:00+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T11:02:02+00:00",
+"sent": false
+},
+{
+"id": "c3e0c9ccd0b590",
+"title": "Бухгалтер-аналитик",
+"company": "Авиационный Комплекс им. С.В. Ильюшина (АО ИЛ)",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140120998",
+"date": "2026-12-28T10:08:47+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T11:02:02+00:00",
+"sent": false
+},
+{
+"id": "bb2d4c4dd1d1cf",
+"title": "Продуктовый аналитик",
+"company": "Bell Integrator",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141125813",
+"date": "2026-12-28T10:06:09+00:00",
+"source": "hh.ru",
+"roles": [
+"Продуктовый"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-28T11:02:02+00:00",
+"sent": false
+},
 {
 "id": "eae8d5d56d1603",
 "title": "Senior Marketing Analyst",
