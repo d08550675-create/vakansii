@@ -1,15 +1,15 @@
 {
-"updated": "2026-12-29T08:59:10+00:00",
+"updated": "2026-12-29T09:55:42+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 697,
+"count": 698,
 "errors": 0,
 "requests": 54,
 "error": ""
 },
 "Хабр Карьера": {
-"count": 83,
+"count": 82,
 "errors": 0,
 "requests": 3,
 "error": ""
@@ -129,7 +129,7 @@
 "error": ""
 },
 "@getitrussia": {
-"count": 6,
+"count": 5,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,248 @@
 }
 },
 "jobs": [
+{
+"id": "0238db2bceb58a",
+"title": "Аналитик 1С ERP в производство",
+"company": "НПК АВТОПРИБОР-Тольятти",
+"location": "Тольятти",
+"salary": "",
+"url": "https://hh.ru/vacancy/140122941",
+"date": "2026-12-29T09:52:43+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T09:55:42+00:00",
+"sent": true
+},
+{
+"id": "42b8e9144a0fcc",
+"title": "Специалист по развитию сайта и веб-аналитике (IT-компания)",
+"company": "Posiflora",
+"location": "Ростов-на-Дону",
+"salary": "",
+"url": "https://hh.ru/vacancy/141144419",
+"date": "2026-12-29T09:37:41+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T09:55:42+00:00",
+"sent": true
+},
+{
+"id": "38c00c862268f8",
+"title": "Ведущий аналитик 1С:ERP (производственный, управленческий, регламентированный учёт)",
+"company": "Концерн Тракторные Заводы",
+"location": "Чебоксары",
+"salary": "от 160 000 ₽",
+"url": "https://hh.ru/vacancy/140313912",
+"date": "2026-12-29T09:36:58+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T09:55:42+00:00",
+"sent": false
+},
+{
+"id": "e3f02b759d039d",
+"title": "Vulnerability Management Аналитик (управление уязвимостями)",
+"company": "Сбер2В ЭДО",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140681881",
+"date": "2026-12-29T09:35:11+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T09:55:42+00:00",
+"sent": false
+},
+{
+"id": "5d103bc08fb0f8",
+"title": "Аналитик 1C:ERP (Оперативный учет)",
+"company": "ICL Soft",
+"location": "Казань",
+"salary": "",
+"url": "https://hh.ru/vacancy/141144130",
+"date": "2026-12-29T09:26:59+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T09:55:42+00:00",
+"sent": false
+},
+{
+"id": "3c2f7ced75d6af",
+"title": "Консультант / руководитель проекта по стратегическому консалтингу и аналитике (Уголь, ТЭК)",
+"company": "Аналитический центр ТЭК (АЦТЭК)",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141144041",
+"date": "2026-12-29T09:22:43+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T09:55:42+00:00",
+"sent": false
+},
+{
+"id": "37ae62c079171b",
+"title": "Аналитик / Консультант (стратегия, аналитика в угольной отрасли, ТЭК)",
+"company": "Аналитический центр ТЭК (АЦТЭК)",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141144026",
+"date": "2026-12-29T09:21:52+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T09:55:42+00:00",
+"sent": true
+},
+{
+"id": "59ef6c41adff2c",
+"title": "Аналитик-инженер",
+"company": "Bell Integrator",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141143842",
+"date": "2026-12-29T09:13:19+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T09:55:42+00:00",
+"sent": true
+},
+{
+"id": "0c6bb77b911ffe",
+"title": "Главный финансовый аналитик Фонда развития промышленности Архангельской области",
+"company": "Микрокредитная компания Архангельский региональный фонд Развитие",
+"location": "Архангельск",
+"salary": "от 102 000 до 114 000 ₽",
+"url": "https://hh.ru/vacancy/141143798",
+"date": "2026-12-29T09:11:03+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T09:55:42+00:00",
+"sent": false
+},
+{
+"id": "57c4835deed945",
+"title": "Системный аналитик (AI-продукты для B2B-направления)",
+"company": "Bell Integrator",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141143527",
+"date": "2026-12-29T09:02:48+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T09:55:42+00:00",
+"sent": false
+},
+{
+"id": "bb84e95674be23",
+"title": "Аналитик данных",
+"company": "Облако 365",
+"location": "Уфа",
+"salary": "до 70 000 ₽",
+"url": "https://hh.ru/vacancy/141143525",
+"date": "2026-12-29T09:02:43+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T09:55:42+00:00",
+"sent": true
+},
 {
 "id": "984edf9df0a94f",
 "title": "Ведущий аналитик отдела поставок",
@@ -27547,6 +27789,27 @@
 "sent": false
 },
 {
+"id": "bf2862bc8808a1",
+"title": "OSINT-аналитик",
+"company": "Реверслаб",
+"location": "Москва",
+"salary": "от 170 000 ₽",
+"url": "https://career.habr.com/vacancies/1000169592",
+"date": "2026-12-21T12:14:58+00:00",
+"source": "Хабр Карьера",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "Компания «Реверслаб» ищет хорошего специалиста на вакансию «OSINT-аналитик». Москва (Россия). От 170 000 ₽. Полный рабочий день. Требуемые навыки: #middle, #Анализданных, #Английскийязык, #Python.",
+"small": false,
+"found": "2026-12-29T09:55:42+00:00",
+"sent": false
+},
+{
 "id": "be8df6a49dfae1",
 "title": "Бизнес-аналитик",
 "company": "АО Мой спорт",
@@ -32549,6 +32812,28 @@
 "exp": "1–3 года",
 "found": "2026-12-23T15:23:08+00:00",
 "sent": true
+},
+{
+"id": "4f0efb8f8960f4",
+"title": "BI-аналитик (middle+)",
+"company": "Твой Дом",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140317590",
+"date": "2026-12-11T09:51:01+00:00",
+"source": "hh.ru",
+"roles": [
+"BI"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T09:55:42+00:00",
+"sent": false
 },
 {
 "id": "3c1c163685636a",
