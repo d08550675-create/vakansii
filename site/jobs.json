@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T00:24:00+00:00",
+"updated": "2026-12-29T02:54:18+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 698,
+"count": 697,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 11,
+"count": 13,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,48 @@
 }
 },
 "jobs": [
+{
+"id": "1f09739f840ebf",
+"title": "Treasury Operations Analyst",
+"company": "Taptapsend",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/taptapsend/treasury-operations-analyst-london-245326",
+"date": "2026-12-29T00:40:11+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-29T02:54:18+00:00",
+"sent": false
+},
+{
+"id": "843e9bb288ccdb",
+"title": "Analytics Engineer",
+"company": "Taptapsend",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/taptapsend/analytics-engineer-london-161912",
+"date": "2026-12-29T00:40:11+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-29T02:54:18+00:00",
+"sent": false
+},
 {
 "id": "4b17c5d71a5a3c",
 "title": "e-Builder Analyst - APAC",
