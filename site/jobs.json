@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T06:30:51+00:00",
+"updated": "2026-12-29T07:54:23+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 697,
+"count": 696,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 165,
+"count": 163,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -33,10 +33,10 @@
 "error": ""
 },
 "Remote OK": {
-"count": 0,
-"errors": 1,
+"count": 3,
+"errors": 0,
 "requests": 1,
-"error": "TimeoutError: The read operation timed out"
+"error": ""
 },
 "Jobicy": {
 "count": 1,
@@ -93,7 +93,7 @@
 "error": ""
 },
 "@jobs_in_it_remoute": {
-"count": 0,
+"count": 1,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,291 @@
 }
 },
 "jobs": [
+{
+"id": "38a6236e6a8851",
+"title": "Инвестиционный аналитик (SpaceTech)",
+"company": "СПУТНИКС",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141141170",
+"date": "2026-12-29T07:46:12+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T07:54:23+00:00",
+"sent": false
+},
+{
+"id": "e0cf3ccde9cede",
+"title": "Аналитик продаж",
+"company": "Abbott",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/141141133",
+"date": "2026-12-29T07:44:36+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T07:54:23+00:00",
+"sent": true
+},
+{
+"id": "5bc6674f5c3fee",
+"title": "Руководитель команды маркетинговой аналитики",
+"company": "Сравни",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141141094",
+"date": "2026-12-29T07:42:57+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-29T07:54:23+00:00",
+"sent": false
+},
+{
+"id": "85d2d3065a543e",
+"title": "Консультант-аналитик 1С",
+"company": "Мираторг, Агропромышленный холдинг",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141140877",
+"date": "2026-12-29T07:34:38+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T07:54:23+00:00",
+"sent": false
+},
+{
+"id": "696a05b68b177a",
+"title": "Кредитный аналитик (Старший экономист по кредитованию юр.лиц)",
+"company": "ЧЕЛИНДБАНК",
+"location": "Магнитогорск",
+"salary": "от 50 984 до 69 000 ₽",
+"url": "https://hh.ru/vacancy/141031520",
+"date": "2026-12-29T07:21:40+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T07:54:23+00:00",
+"sent": false
+},
+{
+"id": "afbad93bdfbf5d",
+"title": "System Analyst",
+"company": "Водород",
+"location": "Минск",
+"salary": "",
+"url": "https://hh.ru/vacancy/140062152",
+"date": "2026-12-29T07:07:41+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T07:54:23+00:00",
+"sent": false
+},
+{
+"id": "efc527ff9068bd",
+"title": "Руководитель веб-аналитики (e-commerce)",
+"company": "Simple. Коммерческая дирекция B2С",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/138070076",
+"date": "2026-12-29T07:04:25+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T07:54:23+00:00",
+"sent": false
+},
+{
+"id": "e1d83bb1c17368",
+"title": "Middle Системный аналитик (Antifraud)",
+"company": "Банк 131",
+"location": "",
+"salary": "",
+"url": "https://t.me/job_analyst_datascience/706",
+"date": "2026-12-29T07:03:45+00:00",
+"source": "@job_analyst_datascience",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Удалённо\nБанк 131 ищет системного аналитика на направление антифрода: требования, интеграции и бизнес-процессы.\nОбязанности\nВести полный жизненный цикл требований.\nВзаимодействовать с внутренними и внешними заказчиками, командой разработки и контрагентами.\nОписывать бизнес-процессы.\nПрорабатывать варианты бизнес-архите",
+"small": true,
+"found": "2026-12-29T07:54:23+00:00",
+"sent": false
+},
+{
+"id": "c6a10ff5ef5298",
+"title": "Категорийный менеджер / Product Manager (мужская одежда) / Аналитик",
+"company": "TM Limited (ИП Оразова Мира Азатовна)",
+"location": "Москва",
+"salary": "от 130 000 до 150 000 ₽",
+"url": "https://hh.ru/vacancy/141139987",
+"date": "2026-12-29T06:57:24+00:00",
+"source": "hh.ru",
+"roles": [
+"Продуктовый"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T07:54:23+00:00",
+"sent": false
+},
+{
+"id": "8f486dbb860f99",
+"title": "Бизнес-аналитик",
+"company": "Группа компаний БТК",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/141139929",
+"date": "2026-12-29T06:55:04+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T07:54:23+00:00",
+"sent": false
+},
+{
+"id": "0258d56087f2ef",
+"title": "Экономист/финансовый аналитик",
+"company": "ОЛЖА",
+"location": "Алматы",
+"salary": "от 380 000 до 475 000 ₸",
+"url": "https://hh.ru/vacancy/141139744",
+"date": "2026-12-29T06:49:05+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T07:54:23+00:00",
+"sent": true
+},
+{
+"id": "2569fb3c8591f3",
+"title": "Системный аналитик",
+"company": "Приорбанк",
+"location": "Минск",
+"salary": "",
+"url": "https://hh.ru/vacancy/141139688",
+"date": "2026-12-29T06:46:55+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T07:54:23+00:00",
+"sent": true
+},
+{
+"id": "fe87f6e111e0d3",
+"title": "Аналитик данных",
+"company": "Kapital Loyihalar Guruhi",
+"location": "Ташкент",
+"salary": "от 15 000 000 so'm",
+"url": "https://hh.ru/vacancy/141139659",
+"date": "2026-12-29T06:45:26+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T07:54:23+00:00",
+"sent": true
+},
 {
 "id": "5b0302c36415d6",
 "title": "Координатор (аналитик) отдела продаж",
@@ -31867,6 +32152,28 @@
 "sent": true
 },
 {
+"id": "96defe0d7e4ce3",
+"title": "Аналитик (финансовая аналитика, BI-отчётность)",
+"company": "ГК «Эталон» Москва",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140407805",
+"date": "2026-12-11T13:56:56+00:00",
+"source": "hh.ru",
+"roles": [
+"BI"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T07:54:23+00:00",
+"sent": true
+},
+{
 "id": "425506bf101c14",
 "title": "Team Lead Data & BI / Ведущий аналитик-разработчик",
 "company": "Okkam",
@@ -34086,6 +34393,27 @@
 "text": "About the role: Gartner Analysts are industry thought leaders who create must-have insights, market predictions and best practices for a broad range of world-leading organizations.",
 "small": false,
 "found": "2026-12-23T15:23:08+00:00",
+"sent": false
+},
+{
+"id": "65ff01875a5123",
+"title": "Data Analyst - Remote Europe/UK",
+"company": "TechInsights",
+"location": "149 стран, включая KZ",
+"salary": "49 000–52 000 EUR",
+"url": "https://himalayas.app/companies/techinsights/jobs/data-analyst-remote-europe-uk",
+"date": "2026-11-29T17:14:07+00:00",
+"source": "Himalayas",
+"roles": [
+"Данные"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "OUR STORY TechInsights is the information Platform for the semiconductor industry.",
+"small": false,
+"found": "2026-12-29T07:54:23+00:00",
 "sent": false
 },
 {
