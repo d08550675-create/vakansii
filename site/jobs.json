@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T02:54:18+00:00",
+"updated": "2026-12-29T05:02:34+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 697,
+"count": 694,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -39,7 +39,7 @@
 "error": ""
 },
 "Jobicy": {
-"count": 2,
+"count": 1,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,138 @@
 }
 },
 "jobs": [
+{
+"id": "4e8559c8d3c334",
+"title": "Бухгалтер-аналитик",
+"company": "ЮКОЛА-ИНФО-Брест",
+"location": "Минск",
+"salary": "",
+"url": "https://hh.ru/vacancy/137570107",
+"date": "2026-12-29T04:52:08+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T05:02:34+00:00",
+"sent": false
+},
+{
+"id": "84378aa95eb2fd",
+"title": "Финансовый аналитик",
+"company": "АО BCC Leasing",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/141137419",
+"date": "2026-12-29T04:49:51+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T05:02:34+00:00",
+"sent": false
+},
+{
+"id": "7c1ee3b9299871",
+"title": "Системный аналитик (Navision)",
+"company": "РостДжоб",
+"location": "Москва",
+"salary": "от 140 000 до 140 000 ₽",
+"url": "https://hh.ru/vacancy/141137237",
+"date": "2026-12-29T04:27:27+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T05:02:34+00:00",
+"sent": false
+},
+{
+"id": "8d8597b9eb7495",
+"title": "Аналитик 1С на блок МСФО (ERP.Управление холдингом)",
+"company": "2ГИС.RnD",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141136701",
+"date": "2026-12-29T03:11:31+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-29T05:02:34+00:00",
+"sent": false
+},
+{
+"id": "76d011731d81a2",
+"title": "Аналитик/Главный специалист производственного планирования (Якутия , Бованенково)",
+"company": "ГСП-1",
+"location": "Омск",
+"salary": "до 230 000 ₽",
+"url": "https://hh.ru/vacancy/141136684",
+"date": "2026-12-29T03:08:08+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T05:02:34+00:00",
+"sent": false
+},
+{
+"id": "9c03f60d2acecb",
+"title": "Аналитик 1С на блок Казначейство (ЕRP.Управление холдингом)",
+"company": "2ГИС.RnD",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141136675",
+"date": "2026-12-29T03:05:36+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T05:02:34+00:00",
+"sent": false
+},
 {
 "id": "1f09739f840ebf",
 "title": "Treasury Operations Analyst",
