@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T18:56:30+00:00",
+"updated": "2026-12-29T19:54:42+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 7,
+"count": 8,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,49 @@
 }
 },
 "jobs": [
+{
+"id": "ac0f17e0ed20c6",
+"title": "Аналитик маркетплейсов (реклама)",
+"company": "Ошейд",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141151768",
+"date": "2026-12-29T18:56:37+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-29T19:54:42+00:00",
+"sent": false
+},
+{
+"id": "11d75a058ac126",
+"title": "Data Management Analyst",
+"company": "Hargreaves Lansdown",
+"location": "Bristol",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/data-management-analyst-bristol-292700",
+"date": "2026-12-29T18:40:17+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-29T19:54:42+00:00",
+"sent": false
+},
 {
 "id": "db6e7392367867",
 "title": "Werkstudent Pricing & Data Analytics",
