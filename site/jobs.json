@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T09:55:42+00:00",
+"updated": "2026-12-29T10:55:13+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 698,
+"count": 695,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 13,
+"count": 14,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -129,7 +129,7 @@
 "error": ""
 },
 "@getitrussia": {
-"count": 5,
+"count": 6,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,204 @@
 }
 },
 "jobs": [
+{
+"id": "7c6cc8eb32ce10",
+"title": "Compensation and Benefits Analyst",
+"company": "Стамгазстрой",
+"location": "Атырау",
+"salary": "",
+"url": "https://hh.ru/vacancy/141145943",
+"date": "2026-12-29T10:48:19+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T10:55:13+00:00",
+"sent": false
+},
+{
+"id": "ad8214e43a451d",
+"title": "Business / System Analyst",
+"company": "Твистеллар",
+"location": "Минск",
+"salary": "",
+"url": "https://hh.ru/vacancy/141145920",
+"date": "2026-12-29T10:46:58+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный",
+"Бизнес"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T10:55:13+00:00",
+"sent": true
+},
+{
+"id": "93f243acdb02a1",
+"title": "Аналитик проектов внедрения",
+"company": "Корпорация ЭЛАР",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/136790787",
+"date": "2026-12-29T10:37:51+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-29T10:55:13+00:00",
+"sent": false
+},
+{
+"id": "da5f5df9789315",
+"title": "Старший аналитик отдела контроллинга (Екатеринбург)",
+"company": "Горно-металлургический комплекс",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141145596",
+"date": "2026-12-29T10:30:26+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T10:55:13+00:00",
+"sent": false
+},
+{
+"id": "64853e676a3e2e",
+"title": "Старший аналитик отдела контроллинга",
+"company": "Горно-металлургический комплекс",
+"location": "Екатеринбург",
+"salary": "",
+"url": "https://hh.ru/vacancy/141145486",
+"date": "2026-12-29T10:26:21+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T10:55:13+00:00",
+"sent": false
+},
+{
+"id": "c29ec60b79fbe1",
+"title": "Аналитик 1С (оперативный учет и производство)",
+"company": "Первый Бит",
+"location": "Новосибирск",
+"salary": "до 100 000 ₽",
+"url": "https://hh.ru/vacancy/140439363",
+"date": "2026-12-29T10:11:00+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T10:55:13+00:00",
+"sent": true
+},
+{
+"id": "1b8cf371a6c19a",
+"title": "Ведущий аналитик 1С",
+"company": "Melon Fashion Group. IT",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/139375495",
+"date": "2026-12-29T09:59:00+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T10:55:13+00:00",
+"sent": false
+},
+{
+"id": "22e14851de1d61",
+"title": "Data Analyst",
+"company": "Улыбка Радуги.IT",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/141144787",
+"date": "2026-12-29T09:56:34+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T10:55:13+00:00",
+"sent": true
+},
+{
+"id": "389706f220d303",
+"title": "Software Engineer, Backend (BI Platform)",
+"company": "Deliveroo",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-engineer-backend-bi-platform-london-261745",
+"date": "2026-12-29T09:55:22+00:00",
+"source": "Arbeitnow",
+"roles": [
+"BI"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-29T10:55:13+00:00",
+"sent": false
+},
 {
 "id": "0238db2bceb58a",
 "title": "Аналитик 1С ERP в производство",
@@ -370,6 +568,28 @@
 "small": false,
 "exp": "1–3 года",
 "found": "2026-12-29T09:55:42+00:00",
+"sent": true
+},
+{
+"id": "3629112a1d0c17",
+"title": "Аналитик данных (образование)",
+"company": "Правительство Москвы",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141143839",
+"date": "2026-12-29T09:12:58+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T10:55:13+00:00",
 "sent": true
 },
 {
