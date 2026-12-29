@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T23:21:47+00:00",
+"updated": "2026-12-29T00:24:00+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 166,
+"count": 165,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -215,6 +215,48 @@
 "text": "Transforming The Way Construction Owners Use Technology & Data If you like technology, solving problems, working with a dynamic team in a fast-paced environment, and providing excellent customer service, this is the position for you!",
 "small": false,
 "found": "2026-12-28T23:21:47+00:00",
+"sent": false
+},
+{
+"id": "c8fbe4882b7559",
+"title": "Senior AI Product Analyst - Automation team",
+"company": "MEDvidi",
+"location": "Georgia",
+"salary": "",
+"url": "https://himalayas.app/companies/medvidi/jobs/senior-ai-product-analyst-automation-team",
+"date": "2026-12-28T19:33:37+00:00",
+"source": "Himalayas",
+"roles": [
+"Продуктовый"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Description At MEDvidi, the Automation team builds and operates a mix of AI and conventional product features that automate clinical and operational workflows - from AI-drafted medical documentation to automated resolution of patient issues, intake verification flows, provider tooling, and the backend pipelines behind ",
+"small": false,
+"found": "2026-12-29T00:24:00+00:00",
+"sent": false
+},
+{
+"id": "41962c8e3455e7",
+"title": "Senior Data Analyst",
+"company": "Namecheap, Inc.",
+"location": "52 стран, включая RS",
+"salary": "",
+"url": "https://himalayas.app/companies/namecheap-inc/jobs/senior-data-analyst",
+"date": "2026-12-28T19:32:30+00:00",
+"source": "Himalayas",
+"roles": [
+"Данные"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "As a Senior Data Analyst, Executive Analytics at Namecheap and Spaceship, you will be the go-to analyst for the C-level of both brands and for our board.",
+"small": false,
+"found": "2026-12-29T00:24:00+00:00",
 "sent": false
 },
 {
