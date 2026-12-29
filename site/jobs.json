@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T16:53:22+00:00",
+"updated": "2026-12-29T17:48:44+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -21,10 +21,10 @@
 "error": ""
 },
 "Работа России": {
-"count": 59,
-"errors": 0,
+"count": 0,
+"errors": 1,
 "requests": 1,
-"error": ""
+"error": "TimeoutError: timed out"
 },
 "Remotive": {
 "count": 0,
