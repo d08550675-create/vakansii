@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T21:44:58+00:00",
+"updated": "2026-12-29T22:40:22+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 163,
+"count": 165,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -196,6 +196,48 @@
 }
 },
 "jobs": [
+{
+"id": "f69a1f383c29e7",
+"title": "Defense Analyst",
+"company": "micro1",
+"location": "Весь мир",
+"salary": "",
+"url": "https://himalayas.app/companies/micro1/jobs/defense-analyst",
+"date": "2026-12-29T21:20:17+00:00",
+"source": "Himalayas",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Role Title: Defense Analyst Role Type: Contractor Location: Remote About the Role micro1 is seeking experienced civilian defense analysts to contribute to an AI development project focused on military operations, armed conflict, and defense-related decision-making.",
+"small": false,
+"found": "2026-12-29T22:40:22+00:00",
+"sent": false
+},
+{
+"id": "a70e00a159f4ac",
+"title": "BI Analyst",
+"company": "Fountain Forward",
+"location": "99 стран, включая RU",
+"salary": "",
+"url": "https://himalayas.app/companies/fountain-forward/jobs/bi-analyst",
+"date": "2026-12-29T19:34:58+00:00",
+"source": "Himalayas",
+"roles": [
+"BI"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "This is a remote position. REMOTE / WORK FROM HOME POSITION Before applying, please note:The entire application process must be completed in English.",
+"small": false,
+"found": "2026-12-29T22:40:22+00:00",
+"sent": false
+},
 {
 "id": "ac0f17e0ed20c6",
 "title": "Аналитик маркетплейсов (реклама)",
