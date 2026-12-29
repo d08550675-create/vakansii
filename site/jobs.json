@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T14:54:43+00:00",
+"updated": "2026-12-29T15:53:18+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 696,
+"count": 699,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -196,6 +196,29 @@
 }
 },
 "jobs": [
+{
+"id": "fea14d8d6549d9",
+"title": "Аналитик - разработчик Power BI/Бизнес-аналитик",
+"company": "MANGO OFFICE",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141151061",
+"date": "2026-12-29T15:13:00+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес",
+"BI"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T15:53:18+00:00",
+"sent": true
+},
 {
 "id": "646d681acfeb7e",
 "title": "Опытный системный аналитик DWH / Senior Systems analyst DWH (outstaff, банковский сектор)",
