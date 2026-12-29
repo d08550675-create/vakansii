@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T10:55:13+00:00",
+"updated": "2026-12-29T11:49:55+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 695,
+"count": 692,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 163,
+"count": 165,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -39,7 +39,7 @@
 "error": ""
 },
 "Jobicy": {
-"count": 1,
+"count": 2,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,314 @@
 }
 },
 "jobs": [
+{
+"id": "0ccf0269f5b63f",
+"title": "Главный аналитик цифровой трансформации бизнеса с ИИ",
+"company": "Август, Фирма",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140546700",
+"date": "2026-12-29T11:46:19+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T11:49:55+00:00",
+"sent": false
+},
+{
+"id": "f09adb394c6701",
+"title": "Бизнес-аналитик (Склад и Производство)",
+"company": "kense.app",
+"location": "Алматы",
+"salary": "от 800 000 до 1 000 000 ₸",
+"url": "https://hh.ru/vacancy/141147365",
+"date": "2026-12-29T11:44:49+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-29T11:49:55+00:00",
+"sent": false
+},
+{
+"id": "617d717ea33a0f",
+"title": "Аналитик проектного офиса",
+"company": "Qarmet. Сталь",
+"location": "Темиртау",
+"salary": "",
+"url": "https://hh.ru/vacancy/141147344",
+"date": "2026-12-29T11:44:09+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T11:49:55+00:00",
+"sent": false
+},
+{
+"id": "1f4118c017f447",
+"title": "Инвестиционный аналитик/финансовый аналитик",
+"company": "Российские железные дороги",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141147175",
+"date": "2026-12-29T11:36:15+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T11:49:55+00:00",
+"sent": false
+},
+{
+"id": "ac92e9294ec462",
+"title": "Бизнес-аналитик (Сделка и Учет)",
+"company": "kense.app",
+"location": "Алматы",
+"salary": "от 800 000 до 900 000 ₸",
+"url": "https://hh.ru/vacancy/141147135",
+"date": "2026-12-29T11:34:00+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-29T11:49:55+00:00",
+"sent": false
+},
+{
+"id": "95cd039987d386",
+"title": "Аналитик киберугроз (Threat Intelligence)",
+"company": "Сбер. Кибербезопасность",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141147079",
+"date": "2026-12-29T11:31:50+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T11:49:55+00:00",
+"sent": false
+},
+{
+"id": "f7ca65f0f93556",
+"title": "Бизнес-аналитик, прямые продажи",
+"company": "ПРОМОМЕД",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139829032",
+"date": "2026-12-29T11:29:08+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T11:49:55+00:00",
+"sent": true
+},
+{
+"id": "2422821112a413",
+"title": "Senior IT-аналитик",
+"company": "Сбер. IT",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141146814",
+"date": "2026-12-29T11:23:40+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-29T11:49:55+00:00",
+"sent": false
+},
+{
+"id": "5a415c50e6d27b",
+"title": "Менеджер по финансовому планированию и аналитике G&A расходов",
+"company": "ИДС Боржоми",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141146781",
+"date": "2026-12-29T11:22:21+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T11:49:55+00:00",
+"sent": true
+},
+{
+"id": "cc03ad49f86e3f",
+"title": "Футбольный аналитик сборных команд",
+"company": "ОЮЛ Кыргызский футбольный союз",
+"location": "Бишкек",
+"salary": "",
+"url": "https://hh.ru/vacancy/141146612",
+"date": "2026-12-29T11:14:08+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T11:49:55+00:00",
+"sent": false
+},
+{
+"id": "1c36cf27c242b6",
+"title": "Продуктовый аналитик (IT)",
+"company": "Сбер для экспертов",
+"location": "Самара",
+"salary": "",
+"url": "https://hh.ru/vacancy/141146492",
+"date": "2026-12-29T11:08:37+00:00",
+"source": "hh.ru",
+"roles": [
+"Продуктовый"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T11:49:55+00:00",
+"sent": false
+},
+{
+"id": "0622a6d3642666",
+"title": "Anti-Fraud-аналитик SQL",
+"company": "НУР Телеком",
+"location": "Бишкек",
+"salary": "",
+"url": "https://hh.ru/vacancy/141146376",
+"date": "2026-12-29T11:05:42+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T11:49:55+00:00",
+"sent": true
+},
+{
+"id": "eb9086b2aaf528",
+"title": "Аналитик (товародвижение)",
+"company": "De Janeiro",
+"location": "Санкт-Петербург",
+"salary": "от 120 000 до 120 000 ₽",
+"url": "https://hh.ru/vacancy/139971867",
+"date": "2026-12-29T11:03:37+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-29T11:49:55+00:00",
+"sent": true
+},
+{
+"id": "2b4e21af9bf74f",
+"title": "Экономист - аналитик",
+"company": "Красноярский завод напитков ЯССЕЙ",
+"location": "Красноярск",
+"salary": "",
+"url": "https://hh.ru/vacancy/141146079",
+"date": "2026-12-29T10:54:58+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-29T11:49:55+00:00",
+"sent": false
+},
 {
 "id": "7c6cc8eb32ce10",
 "title": "Compensation and Benefits Analyst",
@@ -877,6 +1185,27 @@
 "small": false,
 "exp": "3–6 лет",
 "found": "2026-12-29T08:59:10+00:00",
+"sent": false
+},
+{
+"id": "072cc06f8a2e3e",
+"title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
+"company": "TRM Labs",
+"location": "EMEA, USA",
+"salary": "",
+"url": "https://jobicy.com/jobs/173048-threat-intelligence-analyst-crypto-transnational-crime-organizations-2",
+"date": "2026-12-29T07:55:28+00:00",
+"source": "Jobicy",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide",
+"small": false,
+"found": "2026-12-29T11:49:55+00:00",
 "sent": false
 },
 {
@@ -5255,7 +5584,7 @@
 "Системный"
 ],
 "level": "Middle",
-"remote": false,
+"remote": true,
 "hybrid": false,
 "relocation": false,
 "text": "",
