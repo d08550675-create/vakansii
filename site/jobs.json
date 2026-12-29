@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T17:48:44+00:00",
+"updated": "2026-12-29T18:56:30+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 6,
+"count": 7,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,27 @@
 }
 },
 "jobs": [
+{
+"id": "db6e7392367867",
+"title": "Werkstudent Pricing & Data Analytics",
+"company": "Athora Netherlands",
+"location": "Amsterdam, Noord-Holland, Nederland",
+"salary": "",
+"url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/werkstudent-pricing-data-analytics-amsterdam-481598",
+"date": "2026-12-29T18:31:32+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-29T18:56:30+00:00",
+"sent": false
+},
 {
 "id": "8055585c9c40f1",
 "title": "Инвестиционный аналитик",
