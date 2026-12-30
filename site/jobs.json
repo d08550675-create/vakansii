@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T02:02:16+00:00",
+"updated": "2026-12-30T02:54:54+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 165,
+"count": 167,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -15192,6 +15192,27 @@
 "small": false,
 "exp": "3–6 лет",
 "found": "2026-12-24T16:52:46+00:00",
+"sent": false
+},
+{
+"id": "584580581fff73",
+"title": "Senior Systems & Business Analyst",
+"company": "Crimson Heights Behavioral Health",
+"location": "52 стран, включая RS",
+"salary": "30–45 USD",
+"url": "https://himalayas.app/companies/crimson-heights-behavioral-health/jobs/senior-systems-business-analyst",
+"date": "2026-12-24T15:52:14+00:00",
+"source": "Himalayas",
+"roles": [
+"Бизнес"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Compassly is a clinical operations platform for behavioral health and IDD providers.",
+"small": false,
+"found": "2026-12-30T02:54:54+00:00",
 "sent": false
 },
 {
