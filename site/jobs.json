@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T11:21:26+00:00",
+"updated": "2026-12-30T12:17:52+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 696,
+"count": 694,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 168,
+"count": 167,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -45,7 +45,7 @@
 "error": ""
 },
 "We Work Remotely": {
-"count": 1,
+"count": 2,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -129,7 +129,7 @@
 "error": ""
 },
 "@getitrussia": {
-"count": 5,
+"count": 6,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,380 @@
 }
 },
 "jobs": [
+{
+"id": "f0382455793532",
+"title": "Ведущий аналитик рынка недвижимости",
+"company": "СИГНУМ",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140149455",
+"date": "2026-12-30T12:12:57+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T12:17:52+00:00",
+"sent": false
+},
+{
+"id": "99f04661e77715",
+"title": "Инвестиционный аналитик",
+"company": "ПАО «Газпром нефть» Финансы, экономика и стратегическое развитие",
+"location": "Тюмень",
+"salary": "",
+"url": "https://hh.ru/vacancy/141165129",
+"date": "2026-12-30T12:12:03+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T12:17:52+00:00",
+"sent": false
+},
+{
+"id": "347875d4c6bcad",
+"title": "Менеджер-аналитик по документообороту",
+"company": "VVP Group",
+"location": "Химки (Московская область)",
+"salary": "",
+"url": "https://hh.ru/vacancy/140107356",
+"date": "2026-12-30T12:03:03+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T12:17:52+00:00",
+"sent": true
+},
+{
+"id": "6c9e6bf793ed28",
+"title": "Бизнес аналитик \"Корпоративные карты\"",
+"company": "МТС Банк. Бизнес и процессы",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141164883",
+"date": "2026-12-30T12:02:36+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T12:17:52+00:00",
+"sent": false
+},
+{
+"id": "15e92c68e3405f",
+"title": "Бизнес-аналитик",
+"company": "АКАДЕМИК",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141164873",
+"date": "2026-12-30T12:02:03+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T12:17:52+00:00",
+"sent": false
+},
+{
+"id": "5bc82dd3665858",
+"title": "Веб-аналитик",
+"company": "ИНВИТРО. ИТ",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141164871",
+"date": "2026-12-30T12:01:55+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T12:17:52+00:00",
+"sent": true
+},
+{
+"id": "855e253199685d",
+"title": "Финансовый аналитик",
+"company": "ФГУП Гидрографическое предприятие",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/141164771",
+"date": "2026-12-30T11:57:00+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T12:17:52+00:00",
+"sent": false
+},
+{
+"id": "e872ede8d49195",
+"title": "Бизнес-аналитик (HR проекты)",
+"company": "ПРОГРЕСС",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140049782",
+"date": "2026-12-30T11:53:01+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T12:17:52+00:00",
+"sent": true
+},
+{
+"id": "45a87c1c7bb67d",
+"title": "Ведущий аналитик (финансы)",
+"company": "ПРОГРЕСС",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139760767",
+"date": "2026-12-30T11:53:01+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T12:17:52+00:00",
+"sent": false
+},
+{
+"id": "dec184bd58c06f",
+"title": "Бизнес-системный аналитик",
+"company": "АНО ЦИСМ",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141164654",
+"date": "2026-12-30T11:50:18+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T12:17:52+00:00",
+"sent": false
+},
+{
+"id": "7a55d748ab0a3f",
+"title": "Актуарий (аналитик данных)",
+"company": "АльфаСтрахование. Страхование",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141164498",
+"date": "2026-12-30T11:42:01+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T12:17:52+00:00",
+"sent": true
+},
+{
+"id": "2f209f0e4eb785",
+"title": "Аналитик 1С (работа в офисе г.Шахты)",
+"company": "Группа компаний БТК",
+"location": "Шахты",
+"salary": "от 135 000 ₽",
+"url": "https://hh.ru/vacancy/140207043",
+"date": "2026-12-30T11:38:49+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T12:17:52+00:00",
+"sent": true
+},
+{
+"id": "c6a261bc059dac",
+"title": "Ведущий менеджер по аналитике",
+"company": "Группа компаний БТК",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/135984581",
+"date": "2026-12-30T11:38:49+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T12:17:52+00:00",
+"sent": false
+},
+{
+"id": "6e6a9d624a1783",
+"title": "Аналитик (IT)",
+"company": "Сбер для экспертов",
+"location": "Самара",
+"salary": "",
+"url": "https://hh.ru/vacancy/141164401",
+"date": "2026-12-30T11:36:40+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T12:17:52+00:00",
+"sent": false
+},
+{
+"id": "9ca21226bc1b6e",
+"title": "Senior Microsoft Power BI Developer",
+"company": "Proxify AB",
+"location": "Anywhere in the World",
+"salary": "",
+"url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-power-bi-developer-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+"date": "2026-12-30T11:36:12+00:00",
+"source": "We Work Remotely",
+"roles": [
+"BI"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Headquarters: Sweden\nURL: http://career.proxify.io\nThe Role:\nWe are looking for a Senior Microsoft Power BI developer for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products and growth features. \nWhat we are lo",
+"small": false,
+"found": "2026-12-30T12:17:52+00:00",
+"sent": false
+},
+{
+"id": "34915df39bb5c7",
+"title": "Senior dbt Developer (Analytics Engineer)",
+"company": "Proxify AB",
+"location": "Anywhere in the World",
+"salary": "",
+"url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-dbt-developer-analytics-engineer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+"date": "2026-12-30T11:30:12+00:00",
+"source": "We Work Remotely",
+"roles": [
+"Данные",
+"BI"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Headquarters: Sweden\nURL: http://career.proxify.io\nThe Role:\nWe are looking for a Senior dbt Developer to lead the transformation of our clients' raw enterprise data into clean, high-performance, business-ready data models. In this role, you will own our clients' dbt architecture, standardizing how data is modeled, tes",
+"small": false,
+"found": "2026-12-30T12:17:52+00:00",
+"sent": false
+},
+{
+"id": "3696bb581f3ca0",
+"title": "Главный бизнес-аналитик CRM (Краснодар)",
+"company": "Кубань Кредит, КБ",
+"location": "Краснодар",
+"salary": "",
+"url": "https://hh.ru/vacancy/136087201",
+"date": "2026-12-30T11:23:11+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес",
+"Маркетинг"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T12:17:52+00:00",
+"sent": false
+},
 {
 "id": "ae8c021d228d4b",
 "title": "Консультант-аналитик 1С:БГУ",
@@ -18160,6 +18534,27 @@
 "exp": "1–3 года",
 "found": "2026-12-24T14:54:23+00:00",
 "sent": true
+},
+{
+"id": "6fed62f6d94f5f",
+"title": "Esports Trading Analyst",
+"company": "Duelbits",
+"location": "52 стран, включая RS",
+"salary": "",
+"url": "https://himalayas.app/companies/duelbits/jobs/esports-trading-analyst",
+"date": "2026-12-24T13:15:35+00:00",
+"source": "Himalayas",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Who we are Duelbits is a crypto-native entertainment platform spanning Casino, Sportsbook, and Predict, where real-world outcomes become tradable markets.",
+"small": false,
+"found": "2026-12-30T12:17:52+00:00",
+"sent": false
 },
 {
 "id": "d33102269c5f71",
