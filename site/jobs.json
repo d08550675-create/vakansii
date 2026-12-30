@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T07:09:27+00:00",
+"updated": "2026-12-30T08:31:16+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 702,
+"count": 700,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -159,7 +159,7 @@
 "error": ""
 },
 "@remocate": {
-"count": 2,
+"count": 3,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,446 @@
 }
 },
 "jobs": [
+{
+"id": "b53d909be52901",
+"title": "Ведущий аналитик / Главный аналитик (отдел метрологической экспертизы ФСО)",
+"company": "ФГБУ НЦЭСМП Минздрава России",
+"location": "Москва",
+"salary": "от 113 000 ₽",
+"url": "https://hh.ru/vacancy/140114867",
+"date": "2026-12-30T08:14:57+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": false
+},
+{
+"id": "090161e83644d9",
+"title": "Аналитик данных (контроль качества)",
+"company": "Газпромнефть-Снабжение",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/140711661",
+"date": "2026-12-30T08:10:32+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": false
+},
+{
+"id": "26103aba1ae0eb",
+"title": "Ведущий системный аналитик RAN",
+"company": "СИГНАЛТЕК",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141158396",
+"date": "2026-12-30T08:01:46+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": false
+},
+{
+"id": "b12d110ca00af2",
+"title": "Аналитик данных",
+"company": "Объединенная Энергетическая Компания",
+"location": "Москва",
+"salary": "от 180 000 до 180 000 ₽",
+"url": "https://hh.ru/vacancy/141158347",
+"date": "2026-12-30T07:59:48+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": false
+},
+{
+"id": "ee1e69e3399a1b",
+"title": "Экономист-аналитик (международные транспортные перевозки)",
+"company": "Буг Транс Континенталь",
+"location": "Брест",
+"salary": "от 2 000 до 2 300 Br",
+"url": "https://hh.ru/vacancy/141158320",
+"date": "2026-12-30T07:58:22+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": true
+},
+{
+"id": "3c0a2ed49e2d0e",
+"title": "Экономист-аналитик C&B",
+"company": "НПЦАП (Научно-производственный центр автоматики и приборостроения имени академик",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141157931",
+"date": "2026-12-30T07:44:40+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": false
+},
+{
+"id": "4beecd7194076b",
+"title": "Аналитик кредитных заявок клиентов",
+"company": "Московский Кредитный Банк. Эксперты",
+"location": "Смоленск",
+"salary": "до 66 000 ₽",
+"url": "https://hh.ru/vacancy/141157799",
+"date": "2026-12-30T07:39:34+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": true
+},
+{
+"id": "442c9c4e4190d8",
+"title": "Senior Financial Control Analyst",
+"company": "Monzo",
+"location": "",
+"salary": "",
+"url": "https://t.me/evacuatejobs/7068",
+"date": "2026-12-30T07:38:09+00:00",
+"source": "@remocate",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Можно работать удалённо.\nПри отклике укажите, что нашли вакансию на Remocate.",
+"small": false,
+"found": "2026-12-30T08:31:16+00:00",
+"sent": false
+},
+{
+"id": "8ef436220eb96a",
+"title": "Аналитик данных (офис)",
+"company": "ИЦ АЙ-ТЕКО",
+"location": "Москва",
+"salary": "до 190 000 ₽",
+"url": "https://hh.ru/vacancy/140603434",
+"date": "2026-12-30T07:36:08+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": false
+},
+{
+"id": "f55ea8e9239a52",
+"title": "Системный аналитик (DWH и расчетная логика) (Москва/Екатеринбург)",
+"company": "ИЦ АЙ-ТЕКО",
+"location": "Москва",
+"salary": "до 180 000 ₽",
+"url": "https://hh.ru/vacancy/141157703",
+"date": "2026-12-30T07:35:40+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный",
+"Данные"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": false
+},
+{
+"id": "1d07cc93c8d917",
+"title": "Бизнес-аналитик в блок Финансы (AI-трансформация)",
+"company": "Сбер для экспертов",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141157636",
+"date": "2026-12-30T07:33:00+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": false
+},
+{
+"id": "7fb3d57a4bb027",
+"title": "Финансовый аналитик (анализ эффективности розничного бизнеса)",
+"company": "Россельхозбанк, Головной офис",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141157635",
+"date": "2026-12-30T07:32:58+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": false
+},
+{
+"id": "134ce32ba23099",
+"title": "Финансовый аналитик (филиал Jacobs)",
+"company": "МОСТРА-ГРУПП",
+"location": "Минск",
+"salary": "",
+"url": "https://hh.ru/vacancy/141157519",
+"date": "2026-12-30T07:26:52+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": true
+},
+{
+"id": "4551c29259b768",
+"title": "Руководитель отдела аналитики дирекции по логистике",
+"company": "Бьюти-ретейлер Золотое Яблоко",
+"location": "Екатеринбург",
+"salary": "",
+"url": "https://hh.ru/vacancy/141157432",
+"date": "2026-12-30T07:22:58+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": false
+},
+{
+"id": "3cfaed841765e7",
+"title": "Менеджер-аналитик отдела закупок",
+"company": "Чингисхан",
+"location": "Хабаровск",
+"salary": "от 90 000 ₽",
+"url": "https://hh.ru/vacancy/141157325",
+"date": "2026-12-30T07:18:25+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": true
+},
+{
+"id": "549b7b9b6754fa",
+"title": "Бизнес-аналитик производственных ИС",
+"company": "Волга-Днепр, Группа компаний",
+"location": "Ульяновск",
+"salary": "",
+"url": "https://hh.ru/vacancy/140286427",
+"date": "2026-12-30T07:15:06+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": false
+},
+{
+"id": "1dd0555dec09ce",
+"title": "Бизнес-аналитик 1С (Документооборот, ЗУП, КЭДО). Офис",
+"company": "Bellerage",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/138460294",
+"date": "2026-12-30T07:13:14+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": true
+},
+{
+"id": "8bb5cf54579648",
+"title": "Бизнес-аналитик 1С",
+"company": "Bellerage",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140456539",
+"date": "2026-12-30T07:13:14+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": true
+},
+{
+"id": "e930e90560affe",
+"title": "Старший бизнес-аналитик 1С (Документооборот, ЗУП, КЭДО)",
+"company": "Bellerage",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/138461558",
+"date": "2026-12-30T07:13:14+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": false
+},
+{
+"id": "10ebf5b7b6368f",
+"title": "Бизнес-аналитик по 1С:ЗУП (офис, м. Серпуховская)",
+"company": "Bellerage",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139019146",
+"date": "2026-12-30T07:13:14+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T08:31:16+00:00",
+"sent": false
+},
 {
 "id": "1cdd8e27b17616",
 "title": "Аналитик-программист 1С",
