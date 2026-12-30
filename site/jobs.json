@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T22:44:33+00:00",
+"updated": "2026-12-30T23:40:27+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 164,
+"count": 167,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 16,
+"count": 7,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,70 @@
 }
 },
 "jobs": [
+{
+"id": "50935c3ee21043",
+"title": "Senior Fullstack Data Analyst (Growth Intelligence)",
+"company": "Pleo",
+"location": "United Kingdom",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/pleo/senior-fullstack-data-analyst-growth-intelligence-united-kingdom-64307",
+"date": "2026-12-30T21:40:12+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Маркетинг",
+"Данные"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-30T23:40:27+00:00",
+"sent": false
+},
+{
+"id": "e4d613f9a256a5",
+"title": "Fraud Analyst",
+"company": "Pleo",
+"location": "United Kingdom",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/pleo/fraud-analyst-united-kingdom-463090",
+"date": "2026-12-30T21:40:12+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": true,
+"text": "",
+"small": false,
+"found": "2026-12-30T23:40:27+00:00",
+"sent": false
+},
+{
+"id": "e4f7d8f4c0a757",
+"title": "Analytics Engineer – Revenue & Fabric (d/f/m)",
+"company": "Cyclomedia Technology",
+"location": "Zaltbommel, Gelderland, Netherlands",
+"salary": "",
+"url": "https://www.arbeitnow.nl/jobs/companies/cyclomedia-technology/analytics-engineer-revenue-fabric-zaltbommel-407361",
+"date": "2026-12-30T21:31:33+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-30T23:40:27+00:00",
+"sent": false
+},
 {
 "id": "fef05bfeddbcaa",
 "title": "Risk Analyst",
