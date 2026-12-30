@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T04:59:11+00:00",
+"updated": "2026-12-30T05:56:14+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 700,
+"count": 698,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -196,6 +196,72 @@
 }
 },
 "jobs": [
+{
+"id": "56ff8da16c4d49",
+"title": "Главный специалист - аналитик ЦИТУ",
+"company": "Удмуртнефть имени В.И. Кудинова",
+"location": "Ижевск",
+"salary": "от 81 000 до 107 806 ₽",
+"url": "https://hh.ru/vacancy/140901682",
+"date": "2026-12-30T05:52:41+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-30T05:56:14+00:00",
+"sent": false
+},
+{
+"id": "3bbb44c68559d9",
+"title": "Аналитик данных",
+"company": "ГКУ ИО Единый Центр Обслуживания в Сфере Образования",
+"location": "Иркутск",
+"salary": "от 70 000 ₽",
+"url": "https://hh.ru/vacancy/141155148",
+"date": "2026-12-30T05:23:21+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T05:56:14+00:00",
+"sent": true
+},
+{
+"id": "3142a86bc3a0e0",
+"title": "Старший кредитный аналитик малого бизнеса",
+"company": "Сбер для экспертов",
+"location": "Челябинск",
+"salary": "от 106 500 ₽",
+"url": "https://hh.ru/vacancy/141154922",
+"date": "2026-12-30T05:08:00+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T05:56:14+00:00",
+"sent": false
+},
 {
 "id": "84e7e85d7a9b6d",
 "title": "Системный аналитик (Биржа)",
