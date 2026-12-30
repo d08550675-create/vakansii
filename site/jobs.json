@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T23:41:00+00:00",
+"updated": "2026-12-30T01:01:05+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -183,10 +183,10 @@
 "error": ""
 },
 "@habr_career": {
-"count": 1,
-"errors": 0,
+"count": 0,
+"errors": 1,
 "requests": 1,
-"error": ""
+"error": "ValueError: канал закрыт или пуст"
 },
 "@datascienceml_jobs": {
 "count": 3,
