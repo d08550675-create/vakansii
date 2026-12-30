@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T03:56:54+00:00",
+"updated": "2026-12-30T04:59:11+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 165,
+"count": 167,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -196,6 +196,72 @@
 }
 },
 "jobs": [
+{
+"id": "84e7e85d7a9b6d",
+"title": "Системный аналитик (Биржа)",
+"company": "ИЦ АЙ-ТЕКО",
+"location": "Москва",
+"salary": "до 190 000 ₽",
+"url": "https://hh.ru/vacancy/139124903",
+"date": "2026-12-30T04:43:44+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-30T04:59:11+00:00",
+"sent": false
+},
+{
+"id": "33b42d9372d7ef",
+"title": "Системный аналитик (Банк)",
+"company": "ИЦ АЙ-ТЕКО",
+"location": "Москва",
+"salary": "до 130 000 ₽",
+"url": "https://hh.ru/vacancy/136674024",
+"date": "2026-12-30T04:43:37+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T04:59:11+00:00",
+"sent": false
+},
+{
+"id": "db494197dc34ea",
+"title": "Аналитик отдела стратегического развития и цифровизации здравоохранения",
+"company": "Региональный кадровый центр здравоохранения Тюменской области",
+"location": "Тюмень",
+"salary": "от 65 000 ₽",
+"url": "https://hh.ru/vacancy/139087948",
+"date": "2026-12-30T04:04:26+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T04:59:11+00:00",
+"sent": true
+},
 {
 "id": "5930cc571a8050",
 "title": "Аналитик 1С",
