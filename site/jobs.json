@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T08:31:16+00:00",
+"updated": "2026-12-30T09:25:49+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 167,
+"count": 168,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -196,6 +196,336 @@
 }
 },
 "jobs": [
+{
+"id": "787f5bcdee72ed",
+"title": "Аналитик по логистике",
+"company": "7 Утра",
+"location": "Воронеж",
+"salary": "",
+"url": "https://hh.ru/vacancy/141160457",
+"date": "2026-12-30T09:19:21+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T09:25:49+00:00",
+"sent": false
+},
+{
+"id": "64b18acc5dc780",
+"title": "Ведущий специалист - аналитик (анализ работы газовых турбин)",
+"company": "ГЭХ Сервис газовых турбин",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/141160435",
+"date": "2026-12-30T09:17:48+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T09:25:49+00:00",
+"sent": false
+},
+{
+"id": "70f3e17f22270a",
+"title": "Менеджер по маркетинговым исследованиям и аналитике",
+"company": "Специальные системы и технологии",
+"location": "Мытищи (Московская область)",
+"salary": "",
+"url": "https://hh.ru/vacancy/140243904",
+"date": "2026-12-30T09:11:06+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T09:25:49+00:00",
+"sent": true
+},
+{
+"id": "fb153ea0fc64b1",
+"title": "Аналитик сетевых средств защиты информации (ССЗИ)",
+"company": "ПАО «Газпром нефть» ИТ",
+"location": "Тюмень",
+"salary": "",
+"url": "https://hh.ru/vacancy/139975985",
+"date": "2026-12-30T09:09:05+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T09:25:49+00:00",
+"sent": true
+},
+{
+"id": "df6a8e6328b5ba",
+"title": "Финансовый аналитик (ППО и себестоимость)",
+"company": "JETOUR",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141160172",
+"date": "2026-12-30T09:05:49+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T09:25:49+00:00",
+"sent": true
+},
+{
+"id": "e9c81dca39dc11",
+"title": "Специалист - аналитик (анализ работы газовых турбин)",
+"company": "ГЭХ Сервис газовых турбин",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/141159992",
+"date": "2026-12-30T09:01:12+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T09:25:49+00:00",
+"sent": true
+},
+{
+"id": "6040dc186da786",
+"title": "Финансовый аналитик",
+"company": "CarMoney (Smart Tech Group)",
+"location": "Орел",
+"salary": "",
+"url": "https://hh.ru/vacancy/141159912",
+"date": "2026-12-30T08:57:39+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T09:25:49+00:00",
+"sent": false
+},
+{
+"id": "33f61ba165853b",
+"title": "Аналитик-исследователь базы знаний",
+"company": "Сбер для экспертов",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141159846",
+"date": "2026-12-30T08:55:00+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T09:25:49+00:00",
+"sent": true
+},
+{
+"id": "9f60f8137211f8",
+"title": "Senior Data Analyst",
+"company": "Adviva",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/141159773",
+"date": "2026-12-30T08:51:51+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T09:25:49+00:00",
+"sent": false
+},
+{
+"id": "4c35396dba4517",
+"title": "Финансовый аналитик по планированию и бюджетированию для обучения нейросетей",
+"company": "Яндекс Крауд: AI-тренеры",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141159768",
+"date": "2026-12-30T08:51:48+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T09:25:49+00:00",
+"sent": false
+},
+{
+"id": "e0f57561b6ee80",
+"title": "Инвестиционный аналитик для обучения нейросетей",
+"company": "Яндекс Крауд: AI-тренеры",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141159764",
+"date": "2026-12-30T08:51:47+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T09:25:49+00:00",
+"sent": false
+},
+{
+"id": "feb3a2f868cbf4",
+"title": "Аналитик 1С (УПП / УХ)",
+"company": "85 Тех",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141159711",
+"date": "2026-12-30T08:49:39+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-30T09:25:49+00:00",
+"sent": false
+},
+{
+"id": "2d84cf94877ed7",
+"title": "Продуктовый аналитик",
+"company": "Ozon Офис и Коммерция",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141159639",
+"date": "2026-12-30T08:47:03+00:00",
+"source": "hh.ru",
+"roles": [
+"Продуктовый"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T09:25:49+00:00",
+"sent": false
+},
+{
+"id": "611248e1d40b61",
+"title": "Ведущий системный аналитик",
+"company": "КБ Уральский банк реконструкции и развития (УБРиР)",
+"location": "Екатеринбург",
+"salary": "до 185 000 ₽",
+"url": "https://hh.ru/vacancy/140100683",
+"date": "2026-12-30T08:39:07+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T09:25:49+00:00",
+"sent": false
+},
+{
+"id": "eda3319fe86b43",
+"title": "Бизнес Аналитик (корпоративное кредитование)",
+"company": "Selecty",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141159397",
+"date": "2026-12-30T08:36:00+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T09:25:49+00:00",
+"sent": false
+},
 {
 "id": "b53d909be52901",
 "title": "Ведущий аналитик / Главный аналитик (отдел метрологической экспертизы ФСО)",
