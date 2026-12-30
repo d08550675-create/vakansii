@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T18:54:04+00:00",
+"updated": "2026-12-30T19:53:47+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -196,6 +196,28 @@
 }
 },
 "jobs": [
+{
+"id": "1ef49ca17a9ad2",
+"title": "Аналитик-консультант 1С:БГУ",
+"company": "Первый Бит",
+"location": "Москва",
+"salary": "от 130 000 ₽",
+"url": "https://hh.ru/vacancy/139374618",
+"date": "2026-12-30T19:01:41+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T19:53:47+00:00",
+"sent": true
+},
 {
 "id": "5d17d7864f3b2b",
 "title": "Staff Pricing Analyst, B2B",
