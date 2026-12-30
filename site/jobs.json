@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T09:25:49+00:00",
+"updated": "2026-12-30T10:24:19+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 700,
+"count": 698,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 168,
+"count": 165,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -153,13 +153,13 @@
 "error": ""
 },
 "@perezvonyu": {
-"count": 5,
+"count": 4,
 "errors": 0,
 "requests": 1,
 "error": ""
 },
 "@remocate": {
-"count": 3,
+"count": 2,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,446 @@
 }
 },
 "jobs": [
+{
+"id": "afd361d16eec8c",
+"title": "Главный кредитный аналитик",
+"company": "Банк ВТБ (ПАО), Средний и малый бизнес",
+"location": "Луганск",
+"salary": "",
+"url": "https://hh.ru/vacancy/136264289",
+"date": "2026-12-30T10:19:29+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": false
+},
+{
+"id": "6de8a1e5c6d823",
+"title": "Ведущий аналитик 1С",
+"company": "АйТи-Сервис",
+"location": "Новокузнецк",
+"salary": "до 200 000 ₽",
+"url": "https://hh.ru/vacancy/138921498",
+"date": "2026-12-30T10:14:37+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": false
+},
+{
+"id": "9da602c8d0207b",
+"title": "Аналитик в отдел коммерции (анализ категорий)",
+"company": "МАГНИТ, Розничная сеть. Магазины продуктов",
+"location": "Краснодар",
+"salary": "",
+"url": "https://hh.ru/vacancy/140955060",
+"date": "2026-12-30T09:55:48+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": true
+},
+{
+"id": "5aa59d1bba75d8",
+"title": "Экономист-аналитик. Категорийный менеджер",
+"company": "Аптека Антей",
+"location": "Вологда",
+"salary": "от 80 000 ₽",
+"url": "https://hh.ru/vacancy/141162063",
+"date": "2026-12-30T09:53:43+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": true
+},
+{
+"id": "309f413bdabd50",
+"title": "Аналитик по учету торговых операций / Analyst Order to Cash",
+"company": "«Филип Моррис Интернэшнл» в России, Офис",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141161971",
+"date": "2026-12-30T09:49:29+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": true
+},
+{
+"id": "c1d2133f4d9e84",
+"title": "Бухгалтер - аналитик 1С",
+"company": "ФТО",
+"location": "Саранск",
+"salary": "",
+"url": "https://hh.ru/vacancy/137937715",
+"date": "2026-12-30T09:49:13+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": true
+},
+{
+"id": "ab099255663325",
+"title": "Аналитик - методолог клиентского сервиса, Ozon Банк",
+"company": "Ozon Банк",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140896920",
+"date": "2026-12-30T09:48:38+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": true
+},
+{
+"id": "07bf7dadf71ec3",
+"title": "Бизнес-аналитик/владелец (внутренние платформы, регуляторный блок), Ozon Банк",
+"company": "Ozon Банк",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140707553",
+"date": "2026-12-30T09:48:35+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": false
+},
+{
+"id": "823fb2acc2fcf3",
+"title": "Ведущий бизнес-аналитик (брокерское направление), Ozon Банк",
+"company": "Ozon Банк",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140375239",
+"date": "2026-12-30T09:48:30+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": false
+},
+{
+"id": "558dfcfeb85f29",
+"title": "Бизнес-аналитик ПОД/ФТ B2B, Ozon Банк",
+"company": "Ozon Банк",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139831783",
+"date": "2026-12-30T09:48:27+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": true
+},
+{
+"id": "757d2009d46c76",
+"title": "Ведущий бизнес-аналитик (кредитование B2C), Ozon Банк",
+"company": "Ozon Банк",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/139007031",
+"date": "2026-12-30T09:48:22+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": false
+},
+{
+"id": "3b2036934251a2",
+"title": "Маркетолог (аналитик)",
+"company": "КРКА ФАРМА",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140018416",
+"date": "2026-12-30T09:45:31+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": true
+},
+{
+"id": "e06088c5e6beb0",
+"title": "Руководитель маркетологов (аналитиков)",
+"company": "КРКА ФАРМА",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140019125",
+"date": "2026-12-30T09:45:31+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": false
+},
+{
+"id": "da83585a8bcf9f",
+"title": "Аналитик",
+"company": "Национальный исследовательский университет Высшая школа экономики",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141161875",
+"date": "2026-12-30T09:44:22+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": true
+},
+{
+"id": "ea6f72a08fd5e2",
+"title": "Системный аналитик промышленной автоматизации",
+"company": "ДКС",
+"location": "Самара",
+"salary": "",
+"url": "https://hh.ru/vacancy/141161865",
+"date": "2026-12-30T09:44:07+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": true
+},
+{
+"id": "ce1fdccd0497c4",
+"title": "Аналитик / Специалист по прогнозированию спроса / Demand Planner",
+"company": "ТД ГраСС",
+"location": "Волгоград",
+"salary": "от 55 000 до 70 000 ₽",
+"url": "https://hh.ru/vacancy/141161800",
+"date": "2026-12-30T09:41:17+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": true
+},
+{
+"id": "3c380c5a28689f",
+"title": "Консультант-аналитик 1С (ERP)",
+"company": "Гигабайт",
+"location": "Новосибирск",
+"salary": "",
+"url": "https://hh.ru/vacancy/140064166",
+"date": "2026-12-30T09:35:56+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": true
+},
+{
+"id": "6796a2286887ef",
+"title": "Аналитик внедрения 1С:ERP (Регламентированный учет)",
+"company": "ФТО",
+"location": "Казань",
+"salary": "",
+"url": "https://hh.ru/vacancy/141161267",
+"date": "2026-12-30T09:32:30+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": false
+},
+{
+"id": "7c523e58da0d93",
+"title": "Системный аналитик (Core)",
+"company": "ЧК TECH LAB LTD.",
+"location": "Кипр",
+"salary": "",
+"url": "https://hh.ru/vacancy/141161149",
+"date": "2026-12-30T09:31:47+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": false
+},
+{
+"id": "a226edcd10e75f",
+"title": "Аналитик внедрения 1С: ЗУП",
+"company": "ФТО",
+"location": "Краснодар",
+"salary": "",
+"url": "https://hh.ru/vacancy/140228975",
+"date": "2026-12-30T09:31:39+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T10:24:19+00:00",
+"sent": false
+},
 {
 "id": "787f5bcdee72ed",
 "title": "Аналитик по логистике",
@@ -10724,6 +11164,27 @@
 "small": false,
 "exp": "3–6 лет",
 "found": "2026-12-25T18:12:48+00:00",
+"sent": false
+},
+{
+"id": "ce245c4b73a8e2",
+"title": "Аналитик 1С (УМФО)",
+"company": "Альфа-Деньги",
+"location": "Москва",
+"salary": "",
+"url": "https://career.habr.com/vacancies/1000169835",
+"date": "2026-12-25T17:37:05+00:00",
+"source": "Хабр Карьера",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Компания «Альфа-Деньги» ищет хорошего специалиста на вакансию «Аналитик 1С (УМФО)». Москва (Россия). Полный рабочий день. Можно удалённо. Требуемые навыки: #middle, #Jira, #Администрирование1С.",
+"small": false,
+"found": "2026-12-30T10:24:19+00:00",
 "sent": false
 },
 {
