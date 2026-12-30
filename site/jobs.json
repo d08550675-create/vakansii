@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T13:38:13+00:00",
+"updated": "2026-12-30T14:56:48+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 692,
+"count": 695,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 7,
+"count": 10,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -129,7 +129,7 @@
 "error": ""
 },
 "@getitrussia": {
-"count": 5,
+"count": 6,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -147,7 +147,7 @@
 "error": ""
 },
 "@remoteit": {
-"count": 0,
+"count": 1,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -183,7 +183,7 @@
 "error": ""
 },
 "@habr_career": {
-"count": 1,
+"count": 0,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,270 @@
 }
 },
 "jobs": [
+{
+"id": "a332208a1d1fbd",
+"title": "HR аналитик (компенсации и льготы)",
+"company": "Группа компаний БТК",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/141167145",
+"date": "2026-12-30T14:45:08+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T14:56:48+00:00",
+"sent": true
+},
+{
+"id": "07e87ca557cc57",
+"title": "Аналитик 1С",
+"company": "Эйч Энерджи",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141167056",
+"date": "2026-12-30T14:28:50+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T14:56:48+00:00",
+"sent": true
+},
+{
+"id": "9aae51d302689b",
+"title": "Лид аналитики 1С — финансовые системы",
+"company": "ADAMAS",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140074155",
+"date": "2026-12-30T14:26:46+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T14:56:48+00:00",
+"sent": false
+},
+{
+"id": "cd540230fc7d14",
+"title": "Продуктовый аналитик в Учи.ру",
+"company": "VK, Учи.ру",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141166626",
+"date": "2026-12-30T14:16:46+00:00",
+"source": "hh.ru",
+"roles": [
+"Продуктовый"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T14:56:48+00:00",
+"sent": false
+},
+{
+"id": "a4ca11be2d11c9",
+"title": "Аналитик 1С (1С:БП)",
+"company": "Датаюниверс",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140342581",
+"date": "2026-12-30T14:11:45+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T14:56:48+00:00",
+"sent": true
+},
+{
+"id": "8fc276804e1fde",
+"title": "Аналитик СМИ и социальных медиа",
+"company": "М13",
+"location": "Москва",
+"salary": "от 71 000 до 71 000 ₽",
+"url": "https://hh.ru/vacancy/141166868",
+"date": "2026-12-30T14:08:12+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T14:56:48+00:00",
+"sent": true
+},
+{
+"id": "7d1c9e807cc7ad",
+"title": "Аналитик-консультант 1С (оперативный контур)",
+"company": "Дакс-Групп",
+"location": "Калининград",
+"salary": "",
+"url": "https://hh.ru/vacancy/141166819",
+"date": "2026-12-30T14:05:22+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T14:56:48+00:00",
+"sent": false
+},
+{
+"id": "fd29457c00baab",
+"title": "Data аналитик",
+"company": "БизнесМатика",
+"location": "Москва",
+"salary": "от 220 000 до 300 000 ₽",
+"url": "https://hh.ru/vacancy/141166762",
+"date": "2026-12-30T14:03:32+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T14:56:48+00:00",
+"sent": false
+},
+{
+"id": "c0f9aa3b148e25",
+"title": "Менеджер по планированию и аналитике",
+"company": "Вичи-Русь",
+"location": "Неман",
+"salary": "до 126 000 ₽",
+"url": "https://hh.ru/vacancy/141166738",
+"date": "2026-12-30T14:02:02+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T14:56:48+00:00",
+"sent": false
+},
+{
+"id": "71ea158b9d6306",
+"title": "Senior Системный аналитик",
+"company": "ПРОКАТТ",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141166619",
+"date": "2026-12-30T13:52:09+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "от 6 лет",
+"found": "2026-12-30T14:56:48+00:00",
+"sent": false
+},
+{
+"id": "a3d40294b915c2",
+"title": "Ведущий менеджер по рыночной аналитике и развитию бизнеса",
+"company": "Алкогольный холдинг Руст",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/137581096",
+"date": "2026-12-30T13:49:05+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T14:56:48+00:00",
+"sent": false
+},
+{
+"id": "485ee3eb0bb868",
+"title": "Бизнес-аналитик роботизации",
+"company": "\"МТС\", Аналитика",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141166479",
+"date": "2026-12-30T13:39:58+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T14:56:48+00:00",
+"sent": false
+},
 {
 "id": "c2eedbda308f7f",
 "title": "Senior Product analyst",
@@ -459,6 +723,69 @@
 "exp": "1–3 года",
 "found": "2026-12-30T13:38:13+00:00",
 "sent": true
+},
+{
+"id": "d2b0c450d72368",
+"title": "Growth Analytics Associate",
+"company": "Cfoinsights",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/cfoinsights/growth-analytics-associate-london-76571",
+"date": "2026-12-30T12:55:16+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-30T14:56:48+00:00",
+"sent": false
+},
+{
+"id": "21f2c86500a858",
+"title": "Go-To-Market Strategy Analyst",
+"company": "Cfoinsights",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/cfoinsights/go-to-market-strategy-analyst-london-465298",
+"date": "2026-12-30T12:55:16+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-30T14:56:48+00:00",
+"sent": false
+},
+{
+"id": "0828470b67aaa9",
+"title": "Go-To-Market Analyst",
+"company": "Cfoinsights",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/cfoinsights/go-to-market-analyst-london-427894",
+"date": "2026-12-30T12:55:16+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-30T14:56:48+00:00",
+"sent": false
 },
 {
 "id": "b1eaf50d086934",
@@ -14884,7 +15211,7 @@
 "Другая"
 ],
 "level": "Senior+",
-"remote": false,
+"remote": true,
 "hybrid": false,
 "relocation": false,
 "text": "",
