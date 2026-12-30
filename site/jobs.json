@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T21:44:09+00:00",
+"updated": "2026-12-30T22:44:33+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 167,
+"count": 164,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -196,6 +196,48 @@
 }
 },
 "jobs": [
+{
+"id": "fef05bfeddbcaa",
+"title": "Risk Analyst",
+"company": "Tabby",
+"location": "Serbia",
+"salary": "",
+"url": "https://himalayas.app/companies/tabby/jobs/risk-analyst-1719616147",
+"date": "2026-12-30T19:32:26+00:00",
+"source": "Himalayas",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "About tabbyTabby is on a mission to give people power over their money.",
+"small": false,
+"found": "2026-12-30T22:44:33+00:00",
+"sent": false
+},
+{
+"id": "af0a35572dd29c",
+"title": "Product Analyst",
+"company": "Novakid School",
+"location": "Georgia",
+"salary": "",
+"url": "https://himalayas.app/companies/novakid-school/jobs/product-analyst",
+"date": "2026-12-30T19:31:19+00:00",
+"source": "Himalayas",
+"roles": [
+"Продуктовый"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Novakid is on a mission to build the best online education platform for kids worldwide.",
+"small": false,
+"found": "2026-12-30T22:44:33+00:00",
+"sent": false
+},
 {
 "id": "1ef49ca17a9ad2",
 "title": "Аналитик-консультант 1С:БГУ",
