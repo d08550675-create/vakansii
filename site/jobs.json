@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T05:56:14+00:00",
+"updated": "2026-12-30T07:09:27+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 698,
+"count": 702,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -196,6 +196,292 @@
 }
 },
 "jobs": [
+{
+"id": "1cdd8e27b17616",
+"title": "Аналитик-программист 1С",
+"company": "ФГУП НПП Гамма",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/140296350",
+"date": "2026-12-30T07:05:44+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T07:09:27+00:00",
+"sent": true
+},
+{
+"id": "810393acbf8e36",
+"title": "Руководитель группы проектного контроля и аналитики",
+"company": "Трест СЗМА",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/141156985",
+"date": "2026-12-30T07:03:40+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T07:09:27+00:00",
+"sent": false
+},
+{
+"id": "044e97ce6721a3",
+"title": "Аналитик группы административной поддержки",
+"company": "PepsiCo",
+"location": "Ступино (Московская область)",
+"salary": "до 101 960 ₽",
+"url": "https://hh.ru/vacancy/140248266",
+"date": "2026-12-30T06:51:12+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T07:09:27+00:00",
+"sent": true
+},
+{
+"id": "7aa61b40da6d97",
+"title": "Ведущий кредитный аналитик",
+"company": "АО «Freedom Bank Kazakhstan»",
+"location": "Астана",
+"salary": "",
+"url": "https://hh.ru/vacancy/140283490",
+"date": "2026-12-30T06:50:48+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T07:09:27+00:00",
+"sent": false
+},
+{
+"id": "c4921a9022e968",
+"title": "Главный кредитный аналитик",
+"company": "АО «Freedom Bank Kazakhstan»",
+"location": "Астана",
+"salary": "",
+"url": "https://hh.ru/vacancy/140283111",
+"date": "2026-12-30T06:50:45+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T07:09:27+00:00",
+"sent": false
+},
+{
+"id": "568f9f4d9aa9bd",
+"title": "Начальник управления аналитики и контроля КПЭ",
+"company": "Росагролизинг",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141156580",
+"date": "2026-12-30T06:46:20+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T07:09:27+00:00",
+"sent": false
+},
+{
+"id": "a052d8cc8ad838",
+"title": "Бизнес-аналитик в Отдел аналитики и поддержки",
+"company": "АО «Freedom Bank Kazakhstan»",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/140491734",
+"date": "2026-12-30T06:45:30+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T07:09:27+00:00",
+"sent": true
+},
+{
+"id": "90c496b44f0da7",
+"title": "Аналитик",
+"company": "Микрофинансовая организация ФРИДОМ ФИНАНС Кредит",
+"location": "Алматы",
+"salary": "от 900 000 до 900 000 ₸",
+"url": "https://hh.ru/vacancy/141156401",
+"date": "2026-12-30T06:37:15+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T07:09:27+00:00",
+"sent": false
+},
+{
+"id": "fe5adb5360cb7e",
+"title": "Маркетинговый аналитик",
+"company": "Деловые Линии. Офис",
+"location": "Самара",
+"salary": "",
+"url": "https://hh.ru/vacancy/141036767",
+"date": "2026-12-30T06:34:27+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T07:09:27+00:00",
+"sent": true
+},
+{
+"id": "ebaef16216851b",
+"title": "Аналитик ЭДО",
+"company": "Деловые Линии. Офис",
+"location": "Самара",
+"salary": "",
+"url": "https://hh.ru/vacancy/141037351",
+"date": "2026-12-30T06:34:27+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T07:09:27+00:00",
+"sent": true
+},
+{
+"id": "b6eddddc6a64a4",
+"title": "Аналитик бизнес-процессов",
+"company": "FESCO (ПАО Дальневосточное морское пароходство)",
+"location": "Владивосток",
+"salary": "от 135 000 до 135 000 ₽",
+"url": "https://hh.ru/vacancy/140468508",
+"date": "2026-12-30T06:26:59+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T07:09:27+00:00",
+"sent": true
+},
+{
+"id": "0efa84c8ff7dab",
+"title": "Старший бизнес-аналитик 1С",
+"company": "Группа компаний БТК",
+"location": "Саратов",
+"salary": "",
+"url": "https://hh.ru/vacancy/138462276",
+"date": "2026-12-30T06:14:54+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2026-12-30T07:09:27+00:00",
+"sent": false
+},
+{
+"id": "e3bbc2d47149c7",
+"title": "Бухгалтер-аналитик (1С:УНФ)",
+"company": "ОсОО «ЛИМИТЕД ГРУПП»",
+"location": "Бишкек",
+"salary": "от 100 000 до 120 000 сом",
+"url": "https://hh.ru/vacancy/141155957",
+"date": "2026-12-30T06:11:52+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T07:09:27+00:00",
+"sent": false
+},
 {
 "id": "56ff8da16c4d49",
 "title": "Главный специалист - аналитик ЦИТУ",
@@ -27403,7 +27689,7 @@
 "Системный"
 ],
 "level": "Middle",
-"remote": false,
+"remote": true,
 "hybrid": false,
 "relocation": false,
 "text": "Компания «Aston» ищет хорошего специалиста на вакансию «Системный аналитик». Минск (Беларусь). Полный рабочий день. Требуемые навыки: #middle, #SQL, #1C:ERP, #MicrosoftSQL, #WMS.",
