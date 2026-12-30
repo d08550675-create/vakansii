@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T17:47:35+00:00",
+"updated": "2026-12-30T18:54:04+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -21,10 +21,10 @@
 "error": ""
 },
 "Работа России": {
-"count": 61,
-"errors": 0,
+"count": 0,
+"errors": 1,
 "requests": 1,
-"error": ""
+"error": "TimeoutError: timed out"
 },
 "Remotive": {
 "count": 0,
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 12,
+"count": 16,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,175 @@
 }
 },
 "jobs": [
+{
+"id": "5d17d7864f3b2b",
+"title": "Staff Pricing Analyst, B2B",
+"company": "Relay",
+"location": "London - Hybrid",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/relay/staff-pricing-analyst-b2b-london-150284",
+"date": "2026-12-30T18:40:14+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": true,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-30T18:54:04+00:00",
+"sent": false
+},
+{
+"id": "5484b18de361e6",
+"title": "Staff Product Analyst, Unit Economics",
+"company": "Relay",
+"location": "London - Hybrid",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/relay/staff-product-analyst-unit-economics-london-396905",
+"date": "2026-12-30T18:40:14+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Продуктовый"
+],
+"level": "",
+"remote": false,
+"hybrid": true,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-30T18:54:04+00:00",
+"sent": false
+},
+{
+"id": "52c801bc6c73d5",
+"title": "Staff Product Analyst, Trust and Safety",
+"company": "Relay",
+"location": "London - Hybrid",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/relay/staff-product-analyst-trust-and-safety-london-331418",
+"date": "2026-12-30T18:40:14+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Продуктовый"
+],
+"level": "",
+"remote": false,
+"hybrid": true,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-30T18:54:04+00:00",
+"sent": false
+},
+{
+"id": "a9ed050c58d4df",
+"title": "Senior Product Analyst, Driver Supply",
+"company": "Relay",
+"location": "London - Hybrid",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/relay/senior-product-analyst-driver-supply-london-391693",
+"date": "2026-12-30T18:40:14+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Продуктовый"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": true,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-30T18:54:04+00:00",
+"sent": false
+},
+{
+"id": "21c9624c5ce12e",
+"title": "Senior Data Analyst, Driver Supply",
+"company": "Relay",
+"location": "London - Hybrid",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/relay/senior-data-analyst-driver-supply-london-210641",
+"date": "2026-12-30T18:40:14+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": true,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-30T18:54:04+00:00",
+"sent": false
+},
+{
+"id": "2ac0c04b07923a",
+"title": "Senior Product Analyst, Marketplace",
+"company": "Relay",
+"location": "London - Hybrid",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/relay/senior-product-analyst-marketplace-london-486404",
+"date": "2026-12-30T18:40:14+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Продуктовый"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": true,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-30T18:54:04+00:00",
+"sent": false
+},
+{
+"id": "debad904f5ccd5",
+"title": "Senior Data Analyst, Marketplace",
+"company": "Relay",
+"location": "London - Hybrid",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/relay/senior-data-analyst-marketplace-london-297907",
+"date": "2026-12-30T18:40:14+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": true,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-30T18:54:04+00:00",
+"sent": false
+},
+{
+"id": "5c82ce679437ac",
+"title": "HR-аналитик",
+"company": "MOOMKIN",
+"location": "Ташкент",
+"salary": "от 8 000 000 до 14 000 000 so'm",
+"url": "https://hh.ru/vacancy/141167691",
+"date": "2026-12-30T18:13:31+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T18:54:04+00:00",
+"sent": false
+},
 {
 "id": "6f6399c5c2caef",
 "title": "B2B-маркетолог/Менеджер по маркетинговой дистрибуции/Маркетинговый аналитик (Uplatforma)",
