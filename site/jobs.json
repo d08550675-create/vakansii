@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T15:53:56+00:00",
+"updated": "2026-12-30T16:51:32+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 695,
+"count": 696,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -21,10 +21,10 @@
 "error": ""
 },
 "Работа России": {
-"count": 61,
-"errors": 0,
+"count": 0,
+"errors": 1,
 "requests": 1,
-"error": ""
+"error": "TimeoutError: timed out"
 },
 "Remotive": {
 "count": 0,
@@ -196,6 +196,51 @@
 }
 },
 "jobs": [
+{
+"id": "6f6399c5c2caef",
+"title": "B2B-маркетолог/Менеджер по маркетинговой дистрибуции/Маркетинговый аналитик (Uplatforma)",
+"company": "Евтеева Алена Владимировна",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141167507",
+"date": "2026-12-30T16:35:52+00:00",
+"source": "hh.ru",
+"roles": [
+"Маркетинг"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T16:51:32+00:00",
+"sent": false
+},
+{
+"id": "c55731699ed198",
+"title": "Senior Разработчик BI/DWH",
+"company": "ПРОКАТТ",
+"location": "Москва",
+"salary": "",
+"url": "https://hh.ru/vacancy/141167489",
+"date": "2026-12-30T16:14:58+00:00",
+"source": "hh.ru",
+"roles": [
+"BI",
+"Данные"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-30T16:51:32+00:00",
+"sent": false
+},
 {
 "id": "5fbcf71f05fa28",
 "title": "Growth Analytics Associate",
