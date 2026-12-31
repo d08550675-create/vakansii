@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T11:24:35+00:00",
+"updated": "2026-12-31T12:21:43+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -9,13 +9,13 @@
 "error": ""
 },
 "Хабр Карьера": {
-"count": 82,
+"count": 83,
 "errors": 0,
 "requests": 3,
 "error": ""
 },
 "Himalayas": {
-"count": 164,
+"count": 163,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -129,7 +129,7 @@
 "error": ""
 },
 "@getitrussia": {
-"count": 6,
+"count": 7,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -171,7 +171,7 @@
 "error": ""
 },
 "@it_vakansii_jobs": {
-"count": 1,
+"count": 2,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,27 @@
 }
 },
 "jobs": [
+{
+"id": "554d5743efc4fd",
+"title": "Business analyst / Бизнес-аналитик",
+"company": "Aston",
+"location": "Санкт-Петербург",
+"salary": "до 340 000 ₽",
+"url": "https://career.habr.com/vacancies/1000170967",
+"date": "2026-12-31T11:27:30+00:00",
+"source": "Хабр Карьера",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Компания «Aston» ищет хорошего специалиста на вакансию «Business analyst / Бизнес-аналитик». Санкт-Петербург (Россия). До 340 000 ₽. Полный рабочий день. Можно удалённо. Требуемые навыки: #middle, #SQL, #Jira, #Confluence.",
+"small": false,
+"found": "2026-12-31T12:21:43+00:00",
+"sent": false
+},
 {
 "id": "7d9feec85af37e",
 "title": "Главный специалист сектора отраслевой и внешнеэкономической аналитики",
