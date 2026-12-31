@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T21:40:49+00:00",
+"updated": "2026-12-31T22:42:34+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -45,7 +45,7 @@
 "error": ""
 },
 "We Work Remotely": {
-"count": 2,
+"count": 3,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 17,
+"count": 14,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,27 @@
 }
 },
 "jobs": [
+{
+"id": "4d94e79211bcb0",
+"title": "Customer Implementation Analyst",
+"company": "POS+",
+"location": "Anywhere in the World",
+"salary": "",
+"url": "https://weworkremotely.com/remote-jobs/pos-customer-implementation-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+"date": "2026-12-31T22:23:37+00:00",
+"source": "We Work Remotely",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": true,
+"hybrid": true,
+"relocation": false,
+"text": "Headquarters: Remote / USA\nURL: https://www.posplus.org/\nLocation: Remote (US Time Zones)\nEmployment Type: Independent Contractor\nSchedule: 8-hour shift w/ breaks (rotating coverage, 7:00 AM – 7:00 PM CT window)\nCompensation: $15 / hour\nReports To: Head of Operations\nCompany: POS+ (posplus.org)\nAbout POS+\nPOS+ separate",
+"small": false,
+"found": "2026-12-31T22:42:34+00:00",
+"sent": false
+},
 {
 "id": "f2218c9a6bcd93",
 "title": "Staff Analytics - Data Analytics Solutions",
