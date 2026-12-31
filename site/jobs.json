@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T23:40:27+00:00",
+"updated": "2026-12-31T00:58:54+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 167,
+"count": 164,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -39,7 +39,7 @@
 "error": ""
 },
 "Jobicy": {
-"count": 2,
+"count": 1,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,27 @@
 }
 },
 "jobs": [
+{
+"id": "2eb2d9bf6defc4",
+"title": "(Senior) China Research Analyst",
+"company": "Datenna BV",
+"location": "Eindhoven, Noord-Brabant, Netherlands",
+"salary": "",
+"url": "https://www.arbeitnow.nl/jobs/companies/datenna-bv/senior-china-research-analyst-eindhoven-273222",
+"date": "2026-12-31T00:31:32+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-31T00:58:54+00:00",
+"sent": false
+},
 {
 "id": "50935c3ee21043",
 "title": "Senior Fullstack Data Analyst (Growth Intelligence)",
