@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T14:56:09+00:00",
+"updated": "2026-12-31T15:51:45+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 694,
+"count": 693,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 4,
+"count": 5,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,27 @@
 }
 },
 "jobs": [
+{
+"id": "7232abcdfa3379",
+"title": "Business Systems & AI Analyst",
+"company": "Full Stack Supply Co",
+"location": "Chamonix, France",
+"salary": "",
+"url": "https://www.arbeitnow.fr/jobs/companies/full-stack-supply-co/business-systems-ai-analyst-chamonix-465554",
+"date": "2026-12-31T14:20:11+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-31T15:51:45+00:00",
+"sent": false
+},
 {
 "id": "0bb7facc511a06",
 "title": "Системный аналитик",
