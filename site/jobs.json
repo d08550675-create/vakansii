@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T05:56:35+00:00",
+"updated": "2026-12-31T07:12:20+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 695,
+"count": 693,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -15,7 +15,7 @@
 "error": ""
 },
 "Himalayas": {
-"count": 164,
+"count": 163,
 "errors": 0,
 "requests": 12,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 5,
+"count": 2,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -153,7 +153,7 @@
 "error": ""
 },
 "@perezvonyu": {
-"count": 4,
+"count": 5,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,27 @@
 }
 },
 "jobs": [
+{
+"id": "713680312c15e3",
+"title": "Старший продуктовый аналитик",
+"company": "VK Реклама, Москва в VK",
+"location": "",
+"salary": "",
+"url": "https://t.me/perezvonyu/9526",
+"date": "2026-12-31T07:00:23+00:00",
+"source": "@perezvonyu",
+"roles": [
+"Продуктовый"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": true,
+"relocation": false,
+"text": "Что предстоит делать:\nИскать точки роста рекламных продуктов, разрабатывать и проверять гипотезы совместно с менеджерами и разработчиками\nПроектировать и анализировать A/B-тесты, применять альтернативные методы оценки продуктовых изменений\nГотовить понятные выводы и рекомендации для продуктовых и кросс-функциональных к",
+"small": false,
+"found": "2026-12-31T07:12:20+00:00",
+"sent": false
+},
 {
 "id": "c6b04600332fc6",
 "title": "Системный аналитик (Senior)",
