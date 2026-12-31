@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T13:40:37+00:00",
+"updated": "2026-12-31T14:56:09+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 692,
+"count": 694,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -196,6 +196,28 @@
 }
 },
 "jobs": [
+{
+"id": "0bb7facc511a06",
+"title": "Системный аналитик",
+"company": "Синьор Софт",
+"location": "Рязань",
+"salary": "",
+"url": "https://hh.ru/vacancy/136903837",
+"date": "2026-12-31T14:03:59+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-31T14:56:09+00:00",
+"sent": false
+},
 {
 "id": "0041d8f986c6fa",
 "title": "Operations Data Analyst",
