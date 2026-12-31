@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T04:58:49+00:00",
+"updated": "2026-12-31T05:56:35+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -196,6 +196,72 @@
 }
 },
 "jobs": [
+{
+"id": "c6b04600332fc6",
+"title": "Системный аналитик (Senior)",
+"company": "Bank RBK",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/141169404",
+"date": "2026-12-31T05:54:10+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-31T05:56:35+00:00",
+"sent": false
+},
+{
+"id": "e8e148ec6b79f2",
+"title": "Ведущий бизнес-аналитик 1С:ERP",
+"company": "ЮКОЛА-ИНФО-Брест",
+"location": "Минск",
+"salary": "",
+"url": "https://hh.ru/vacancy/137062043",
+"date": "2026-12-31T05:29:45+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-31T05:56:35+00:00",
+"sent": false
+},
+{
+"id": "e4619ca4242750",
+"title": "Главный ИТ-разработчик Data Analyst (Senior)",
+"company": "Bank RBK",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/141169316",
+"date": "2026-12-31T05:05:59+00:00",
+"source": "hh.ru",
+"roles": [
+"Данные"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-31T05:56:35+00:00",
+"sent": false
+},
 {
 "id": "c4d43377acb9bb",
 "title": "Системный аналитик 1С (Оптимакрос)",
