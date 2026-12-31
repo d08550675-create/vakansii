@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T03:55:21+00:00",
+"updated": "2026-12-31T04:58:49+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 6,
+"count": 5,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,28 @@
 }
 },
 "jobs": [
+{
+"id": "c4d43377acb9bb",
+"title": "Системный аналитик 1С (Оптимакрос)",
+"company": "РМК Диджитал",
+"location": "Екатеринбург",
+"salary": "",
+"url": "https://hh.ru/vacancy/126070833",
+"date": "2026-12-31T04:06:45+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2026-12-31T04:58:49+00:00",
+"sent": false
+},
 {
 "id": "2eb2d9bf6defc4",
 "title": "(Senior) China Research Analyst",
