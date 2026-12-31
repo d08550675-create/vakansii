@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T19:46:59+00:00",
+"updated": "2026-12-31T20:44:17+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 694,
+"count": 695,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -147,7 +147,7 @@
 "error": ""
 },
 "@remoteit": {
-"count": 1,
+"count": 0,
 "errors": 0,
 "requests": 1,
 "error": ""
