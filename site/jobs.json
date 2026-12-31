@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:50:09+00:00",
+"updated": "2026-12-31T19:46:59+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 11,
+"count": 17,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,90 @@
 }
 },
 "jobs": [
+{
+"id": "f2218c9a6bcd93",
+"title": "Staff Analytics - Data Analytics Solutions",
+"company": "Decathlontechnology",
+"location": "Paris, Paris; Villeneuve-d'Ascq, Nord",
+"salary": "",
+"url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/staff-analytics-data-analytics-solutions-paris-paris-villeneuve-dascq-nord-446255",
+"date": "2026-12-31T18:55:38+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-31T19:46:59+00:00",
+"sent": false
+},
+{
+"id": "e0818846ff306b",
+"title": "Growth Analytics Associate",
+"company": "Privateequityinsights",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/growth-analytics-associate-london-190829",
+"date": "2026-12-31T18:55:34+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-31T19:46:59+00:00",
+"sent": false
+},
+{
+"id": "4e8e777a8af6c6",
+"title": "Go-To-Market Strategy Analyst",
+"company": "Privateequityinsights",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/go-to-market-strategy-analyst-london-438415",
+"date": "2026-12-31T18:55:34+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-31T19:46:59+00:00",
+"sent": false
+},
+{
+"id": "373937c05d0618",
+"title": "Go-To-Market Analyst",
+"company": "Privateequityinsights",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/go-to-market-analyst-london-55548",
+"date": "2026-12-31T18:55:34+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-31T19:46:59+00:00",
+"sent": false
+},
 {
 "id": "855b308d137d4d",
 "title": "KYC/KYB Analyst",
