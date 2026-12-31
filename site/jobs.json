@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T15:51:45+00:00",
+"updated": "2026-12-31T16:53:04+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 693,
+"count": 694,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 5,
+"count": 11,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,133 @@
 }
 },
 "jobs": [
+{
+"id": "855b308d137d4d",
+"title": "KYC/KYB Analyst",
+"company": "Qonto",
+"location": "Paris, France",
+"salary": "",
+"url": "https://www.arbeitnow.fr/jobs/companies/qonto/kyc-kyb-analyst-paris-261783",
+"date": "2026-12-31T15:40:16+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-31T16:53:04+00:00",
+"sent": false
+},
+{
+"id": "11ebd004e173ce",
+"title": "Graduate Technical Business Analyst, London, 2026",
+"company": "Acturis",
+"location": "London, England, United Kingdom",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-london-2026-419884",
+"date": "2026-12-31T15:31:32+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Бизнес"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-31T16:53:04+00:00",
+"sent": false
+},
+{
+"id": "ac5785cb2746cf",
+"title": "Graduate Technical Business Analyst, Birmingham, 2026",
+"company": "Acturis",
+"location": "Birmingham , England, United Kingdom",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-birmingham-2026-birmingham-494893",
+"date": "2026-12-31T15:31:32+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Бизнес"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-31T16:53:04+00:00",
+"sent": false
+},
+{
+"id": "512e347aaf6f08",
+"title": "Technical Business Analyst, Insurance Software, London",
+"company": "Acturis",
+"location": "London, England, United Kingdom",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/acturis/technical-business-analyst-insurance-software-london-199576",
+"date": "2026-12-31T15:31:32+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Бизнес"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-31T16:53:04+00:00",
+"sent": false
+},
+{
+"id": "ade0717dae3ef7",
+"title": "Graduate Technical Business Analyst, Insurance Products, London, 2026",
+"company": "Acturis",
+"location": "London, England, United Kingdom",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-insurance-products-london-2026-292661",
+"date": "2026-12-31T15:31:32+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Бизнес",
+"Продуктовый"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-31T16:53:04+00:00",
+"sent": false
+},
+{
+"id": "7dee5b05d03d7d",
+"title": "Graduate Technical Business Analyst, Application Development, London",
+"company": "Acturis",
+"location": "London, England, United Kingdom",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-application-development-london-426123",
+"date": "2026-12-31T15:31:32+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Бизнес"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2026-12-31T16:53:04+00:00",
+"sent": false
+},
 {
 "id": "7232abcdfa3379",
 "title": "Business Systems & AI Analyst",
