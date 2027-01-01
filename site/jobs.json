@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T02:30:39+00:00",
+"updated": "2027-01-01T03:29:37+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 695,
+"count": 696,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -24,7 +24,7 @@
 "count": 0,
 "errors": 1,
 "requests": 1,
-"error": "URLError: <urlopen error timed out>"
+"error": "TimeoutError: timed out"
 },
 "Remotive": {
 "count": 0,
