@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T20:43:15+00:00",
+"updated": "2027-01-01T21:39:49+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 695,
+"count": 696,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -196,6 +196,28 @@
 }
 },
 "jobs": [
+{
+"id": "0c231c9e9bd2be",
+"title": "Ведущий аналитик товарных запасов",
+"company": "Орлянская Лариса Витальевна",
+"location": "Омск",
+"salary": "от 65 000 до 75 000 ₽",
+"url": "https://hh.ru/vacancy/141171871",
+"date": "2027-01-01T21:18:40+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2027-01-01T21:39:49+00:00",
+"sent": false
+},
 {
 "id": "7482f418d17771",
 "title": "Аналитик продаж и закупок",
