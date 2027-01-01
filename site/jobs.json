@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T04:36:23+00:00",
+"updated": "2027-01-01T05:39:07+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -15,16 +15,16 @@
 "error": ""
 },
 "Himalayas": {
-"count": 163,
+"count": 164,
 "errors": 0,
 "requests": 12,
 "error": ""
 },
 "Работа России": {
-"count": 64,
-"errors": 0,
+"count": 0,
+"errors": 1,
 "requests": 1,
-"error": ""
+"error": "TimeoutError: timed out"
 },
 "Remotive": {
 "count": 0,
@@ -196,6 +196,49 @@
 }
 },
 "jobs": [
+{
+"id": "07d004d10e36ba",
+"title": "Middle Business Analyst",
+"company": "ИТ",
+"location": "Ташкент",
+"salary": "",
+"url": "https://hh.ru/vacancy/136915821",
+"date": "2027-01-01T05:29:25+00:00",
+"source": "hh.ru",
+"roles": [
+"Бизнес"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2027-01-01T05:39:07+00:00",
+"sent": false
+},
+{
+"id": "d2bc574cd4cf5e",
+"title": "Data Analyst",
+"company": "Pavebank",
+"location": "Georgia",
+"salary": "",
+"url": "https://himalayas.app/companies/pavebank/jobs/data-analyst",
+"date": "2027-01-01T04:17:24+00:00",
+"source": "Himalayas",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "About the role Welcome to Pave Bank, where we’re not just redefining banking, we’re shaping the future of global institutional finance.",
+"small": false,
+"found": "2027-01-01T05:39:07+00:00",
+"sent": false
+},
 {
 "id": "fce840fd647551",
 "title": "Аналитик 1С",
