@@ -1,15 +1,15 @@
 {
-"updated": "2027-01-01T07:14:30+00:00",
+"updated": "2027-01-01T08:31:14+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 697,
+"count": 692,
 "errors": 0,
 "requests": 54,
 "error": ""
 },
 "Хабр Карьера": {
-"count": 83,
+"count": 82,
 "errors": 0,
 "requests": 3,
 "error": ""
@@ -196,6 +196,71 @@
 }
 },
 "jobs": [
+{
+"id": "ca8b0035f59eab",
+"title": "Экономист-аналитик на производство",
+"company": "КФК Medservice Plus",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/140070231",
+"date": "2027-01-01T08:03:45+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2027-01-01T08:31:14+00:00",
+"sent": false
+},
+{
+"id": "d7ce011a022877",
+"title": "Аналитик по расследованию компьютерных инцидентов (форензика)",
+"company": "ПАО «Газпром нефть» ИТ",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://hh.ru/vacancy/140067679",
+"date": "2027-01-01T07:44:19+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "1–3 года",
+"found": "2027-01-01T08:31:14+00:00",
+"sent": true
+},
+{
+"id": "4a2fd10d6bd0e0",
+"title": "Аналитик данных (финансовая аналитика) [Junior/Middle]",
+"company": "deeplay",
+"location": "Санкт-Петербург",
+"salary": "",
+"url": "https://career.habr.com/vacancies/1000170974",
+"date": "2027-01-01T07:27:18+00:00",
+"source": "Хабр Карьера",
+"roles": [
+"Данные"
+],
+"level": "Middle",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "Компания «deeplay» ищет хорошего специалиста на вакансию «Аналитик данных (финансовая аналитика) [Junior/Middle]». Санкт-Петербург (Россия). Полный рабочий день. Можно удалённо. Требуемые навыки: #middle, #SQL.",
+"small": false,
+"found": "2027-01-01T08:31:14+00:00",
+"sent": false
+},
 {
 "id": "c66290785396ef",
 "title": "Analytics Manager",
