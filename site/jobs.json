@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T09:29:10+00:00",
+"updated": "2027-01-01T10:27:39+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 689,
+"count": 691,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 9,
+"count": 11,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,90 @@
 }
 },
 "jobs": [
+{
+"id": "04ca81ee93b657",
+"title": "Growth Analytics Associate",
+"company": "Hrtechx",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/growth-analytics-associate-london-281091",
+"date": "2027-01-01T09:55:13+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Маркетинг"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2027-01-01T10:27:39+00:00",
+"sent": false
+},
+{
+"id": "2c84fddbcab05c",
+"title": "Go-To-Market Strategy Analyst",
+"company": "Hrtechx",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/go-to-market-strategy-analyst-london-473695",
+"date": "2027-01-01T09:55:13+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2027-01-01T10:27:39+00:00",
+"sent": false
+},
+{
+"id": "f5ee5cf58efc57",
+"title": "Go-To-Market Analyst",
+"company": "Hrtechx",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/go-to-market-analyst-london-137617",
+"date": "2027-01-01T09:55:13+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2027-01-01T10:27:39+00:00",
+"sent": false
+},
+{
+"id": "acdfdbe8dc7d4a",
+"title": "Fraud, Risk & Payment Analyst",
+"company": "Midnite",
+"location": "United Kingdom",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/midnite/fraud-risk-payment-analyst-united-kingdom-86540",
+"date": "2027-01-01T09:40:09+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2027-01-01T10:27:39+00:00",
+"sent": false
+},
 {
 "id": "3c1f107edec4f7",
 "title": "Data Engineer — аналитика коммерции",
