@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T21:39:49+00:00",
+"updated": "2027-01-01T22:40:32+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 9,
+"count": 8,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,28 @@
 }
 },
 "jobs": [
+{
+"id": "f5b42a99722605",
+"title": "Senior Product Data Analyst (remote from GMT-7 to GMT+4 timezones)",
+"company": "Collectly",
+"location": "150 стран, включая GE",
+"salary": "",
+"url": "https://himalayas.app/companies/collectly/jobs/senior-product-data-analyst-remote-from-gmt-7-to-gmt-4-timezones",
+"date": "2027-01-01T21:24:50+00:00",
+"source": "Himalayas",
+"roles": [
+"Продуктовый",
+"Данные"
+],
+"level": "Senior+",
+"remote": true,
+"hybrid": false,
+"relocation": false,
+"text": "About Collectly Collectly is a fast-growing healthcare technology company transforming revenue cycle management (RCM) through AI-driven automation.",
+"small": false,
+"found": "2027-01-01T22:40:32+00:00",
+"sent": false
+},
 {
 "id": "0c231c9e9bd2be",
 "title": "Ведущий аналитик товарных запасов",
