@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T08:31:14+00:00",
+"updated": "2027-01-01T09:29:10+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 692,
+"count": 689,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -196,6 +196,28 @@
 }
 },
 "jobs": [
+{
+"id": "3c1f107edec4f7",
+"title": "Data Engineer — аналитика коммерции",
+"company": "",
+"location": "Москва, Пресненская набережная",
+"salary": "",
+"url": "https://t.me/datajob/2901",
+"date": "2027-01-01T08:47:02+00:00",
+"source": "@datajob",
+"roles": [
+"Данные",
+"BI"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "Город: Москва, Пресненская набережная\nOzon Офис и Коммерция\nРазработка слоёв данных и витрин для коммерческой аналитики. Предстоит оптимизировать ETL и SQL-запросы, автоматизировать отчётность.\nТребования:\nSQL, Python и DWH\nVertica и ClickHouse\nAirflow, Hadoop, Spark/PySpark, GitLab\nКомандная строка Unix и BI-инструмен",
+"small": false,
+"found": "2027-01-01T09:29:10+00:00",
+"sent": false
+},
 {
 "id": "ca8b0035f59eab",
 "title": "Экономист-аналитик на производство",
