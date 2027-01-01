@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T11:23:48+00:00",
+"updated": "2027-01-01T12:20:50+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 694,
+"count": 695,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -129,7 +129,7 @@
 "error": ""
 },
 "@getitrussia": {
-"count": 7,
+"count": 8,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,28 @@
 }
 },
 "jobs": [
+{
+"id": "7354c422fa15cb",
+"title": "Аналитик ERP Галактика (Омск)",
+"company": "Лига Цифровой Экономики",
+"location": "Омск",
+"salary": "",
+"url": "https://hh.ru/vacancy/137069820",
+"date": "2027-01-01T11:32:40+00:00",
+"source": "hh.ru",
+"roles": [
+"Другая"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2027-01-01T12:20:50+00:00",
+"sent": false
+},
 {
 "id": "2e3fb9673400ed",
 "title": "Системный аналитик (middle)",
