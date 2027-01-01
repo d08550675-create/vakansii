@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T10:27:39+00:00",
+"updated": "2027-01-01T11:23:48+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 691,
+"count": 694,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -196,6 +196,28 @@
 }
 },
 "jobs": [
+{
+"id": "2e3fb9673400ed",
+"title": "Системный аналитик (middle)",
+"company": "«ФИНАНСОВЫЙ ХОЛДИНГ «РЕСПУБЛИКА»",
+"location": "Алматы",
+"salary": "",
+"url": "https://hh.ru/vacancy/140007218",
+"date": "2027-01-01T10:50:56+00:00",
+"source": "hh.ru",
+"roles": [
+"Системный"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2027-01-01T11:23:48+00:00",
+"sent": false
+},
 {
 "id": "04ca81ee93b657",
 "title": "Growth Analytics Associate",
