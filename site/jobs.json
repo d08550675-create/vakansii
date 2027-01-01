@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T05:39:07+00:00",
+"updated": "2027-01-01T07:14:30+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 696,
+"count": 697,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 12,
+"count": 9,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,71 @@
 }
 },
 "jobs": [
+{
+"id": "c66290785396ef",
+"title": "Analytics Manager",
+"company": "Wundermanthompson",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/wundermanthompson/analytics-manager-london-318684",
+"date": "2027-01-01T06:55:17+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Другая"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2027-01-01T07:14:30+00:00",
+"sent": false
+},
+{
+"id": "08853659b3c65d",
+"title": "Senior Growth Product Analyst",
+"company": "Numan",
+"location": "London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/numan/senior-growth-product-analyst-london-293396",
+"date": "2027-01-01T06:07:33+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Продуктовый",
+"Маркетинг"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2027-01-01T07:14:30+00:00",
+"sent": false
+},
+{
+"id": "2b880c97547c96",
+"title": "Продуктовый аналитик (Направление депозитов и FX)",
+"company": "ForteBank",
+"location": "Астана",
+"salary": "",
+"url": "https://hh.ru/vacancy/140062314",
+"date": "2027-01-01T06:05:39+00:00",
+"source": "hh.ru",
+"roles": [
+"Продуктовый"
+],
+"level": "Middle",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"exp": "3–6 лет",
+"found": "2027-01-01T07:14:30+00:00",
+"sent": false
+},
 {
 "id": "07d004d10e36ba",
 "title": "Middle Business Analyst",
