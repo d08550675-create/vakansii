@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T07:56:13+00:00",
+"updated": "2027-01-02T08:47:22+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -105,7 +105,7 @@
 "error": ""
 },
 "@datajob": {
-"count": 8,
+"count": 9,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,27 @@
 }
 },
 "jobs": [
+{
+"id": "16d2c73378b2fc",
+"title": "Инженер данных — Analytics Engineering",
+"company": "",
+"location": "Москва, Москва-Сити",
+"salary": "",
+"url": "https://t.me/datajob/2902",
+"date": "2027-01-02T08:40:12+00:00",
+"source": "@datajob",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "Город: Москва, Москва-Сити\nOzon Банк\nКоманда Analytics Engineering развивает витрины и пайплайны банковских продуктов, мониторинг и качество данных.\nТребования:\nОт 1,5 лет работы дата-инженером в высоконагруженных системах\nSQL и Python\nClickHouse, Spark, Hadoop/Trino и Kafka\nAirflow, тестирование, Git, CI/CD и монитори",
+"small": false,
+"found": "2027-01-02T08:47:22+00:00",
+"sent": false
+},
 {
 "id": "2f336604a4f381",
 "title": "Analyst IT Data Governance",
