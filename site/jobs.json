@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T23:39:14+00:00",
+"updated": "2027-01-02T00:59:05+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -39,7 +39,7 @@
 "error": ""
 },
 "Jobicy": {
-"count": 2,
+"count": 1,
 "errors": 0,
 "requests": 1,
 "error": ""
