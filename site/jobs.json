@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-02T06:56:53+00:00",
+"updated": "2027-01-02T07:56:13+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
-"count": 691,
+"count": 690,
 "errors": 0,
 "requests": 54,
 "error": ""
@@ -153,7 +153,7 @@
 "error": ""
 },
 "@perezvonyu": {
-"count": 3,
+"count": 2,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,27 @@
 }
 },
 "jobs": [
+{
+"id": "2f336604a4f381",
+"title": "Analyst IT Data Governance",
+"company": "coni+partner AG",
+"location": "Zürich",
+"salary": "",
+"url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/analyst-it-data-governance-zurich-72535",
+"date": "2027-01-02T07:00:54+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2027-01-02T07:56:13+00:00",
+"sent": false
+},
 {
 "id": "b1fb6e9844ae43",
 "title": "Senior Data Scientist, Analytics (Risk & Payments)",
