@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T03:49:56+00:00",
+"updated": "2027-01-02T04:50:42+00:00",
 "started": false,
 "sources": {
 "hh.ru": {
@@ -57,7 +57,7 @@
 "error": ""
 },
 "Arbeitnow": {
-"count": 8,
+"count": 7,
 "errors": 0,
 "requests": 1,
 "error": ""
@@ -196,6 +196,27 @@
 }
 },
 "jobs": [
+{
+"id": "b1fb6e9844ae43",
+"title": "Senior Data Scientist, Analytics (Risk & Payments)",
+"company": "Airwallex",
+"location": "UK - London",
+"salary": "",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/senior-data-scientist-analytics-risk-payments-london-375073",
+"date": "2027-01-02T03:40:19+00:00",
+"source": "Arbeitnow",
+"roles": [
+"Данные"
+],
+"level": "Senior+",
+"remote": false,
+"hybrid": false,
+"relocation": false,
+"text": "",
+"small": false,
+"found": "2027-01-02T04:50:42+00:00",
+"sent": false
+},
 {
 "id": "1dbcc780ed38d0",
 "title": "Account Management Analyst",
